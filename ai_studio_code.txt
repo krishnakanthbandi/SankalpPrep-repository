@@ -1,0 +1,43 @@
+name: SankalpPrep Hourly Telegram Alerts (18h IST)
+
+on:
+  schedule:
+    # Exact 18 hours daily in IST (UTC+5:30):
+    # 05:00 AM IST = 23:30 UTC (previous day)
+    - cron: '30 23 * * *'
+    # 06:00 AM IST (00:30 UTC) through 10:00 PM IST (16:30 UTC)
+    - cron: '30 0-16 * * *'
+  workflow_dispatch:
+    inputs:
+      force_send:
+        description: 'Send now even if outside 5:00 AM - 10:00 PM IST'
+        required: false
+        default: 'true'
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  send-hourly-capsule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout private repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate & send hourly study capsule + 2 quiz polls to Telegram
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          EXAM_NAME: 'TGPSC AEE / SSC JE Civil'
+          START_HOUR_IST: '5'
+          HOURS_PER_DAY: '18'
+          FORCE_SEND: ${{ github.event_name == 'workflow_dispatch' && inputs.force_send == 'true' && '1' || '0' }}
+        run: node scripts/hourly-telegram-bot.mjs
