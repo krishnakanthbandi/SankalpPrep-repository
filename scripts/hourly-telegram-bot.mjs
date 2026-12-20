@@ -1,10 +1,25 @@
-#!/usr/bin/env node
-/**
- * SankalpPrep — Standalone Hourly Telegram Study Bot (Zero npm dependencies, Node 20+)
- * Runs 24/7 in a PRIVATE GitHub Actions repo even when your laptop is completely OFF.
- */
+// SankalpPrep hourly Telegram study alerts.
+// Zero npm dependencies: uses the fetch API built into Node.js 20.
 
-const DEFAULT_SUBJECTS = [
+const {
+  GEMINI_API_KEY,
+  TELEGRAM_BOT_TOKEN,
+  TELEGRAM_CHAT_ID,
+  EXAM_NAME = 'TGPSC AEE / SSC JE Civil',
+  START_HOUR_IST = '5',
+  HOURS_PER_DAY = '18',
+  FORCE_SEND = '0',
+} = process.env;
+
+for (const [name, value] of Object.entries({
+  GEMINI_API_KEY,
+  TELEGRAM_BOT_TOKEN,
+  TELEGRAM_CHAT_ID,
+})) {
+  if (!value) throw new Error(`Missing required environment variable: ${name}`);
+}
+
+const TOPICS = [
   'Building Materials & Construction',
   'Strength of Materials',
   'Concrete Technology',
@@ -25,270 +40,243 @@ const DEFAULT_SUBJECTS = [
   'General Science & Current Affairs',
 ];
 
-function getIstClock(now = new Date()) {
-  const istMs = now.getTime() + 5.5 * 60 * 60 * 1000;
-  const d = new Date(istMs);
-  const year = d.getUTCFullYear();
-  const month = String(d.getUTCMonth() + 1).padStart(2, '0');
-  const day = String(d.getUTCDate()).padStart(2, '0');
-  const hour = d.getUTCHours();
-  const minute = d.getUTCMinutes();
-  const period = hour >= 12 ? 'PM' : 'AM';
-  const hr12 = hour % 12 === 0 ? 12 : hour % 12;
+function istNow() {
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Kolkata',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    hourCycle: 'h23',
+  }).formatToParts(new Date());
+  const get = (type) => Number(parts.find((part) => part.type === type)?.value);
   return {
-    dateKey: `${year}-${month}-${day}`,
-    hour,
-    minute,
-    label: `${String(hr12).padStart(2, '0')}:00 ${period} IST`,
+    year: get('year'),
+    month: get('month'),
+    day: get('day'),
+    hour: get('hour'),
+    minute: get('minute'),
   };
 }
 
-function getSlotPosition(hour24, startHour, totalHours) {
-  const offset = ((hour24 - startHour) % 24 + 24) % 24;
-  return offset < totalHours ? offset + 1 : null;
+function escapeHtml(value) {
+  return String(value)
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;');
 }
 
-function escapeHtml(raw) {
-  return String(raw || '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;');
+function cleanText(value, maxLength) {
+  const text = String(value ?? '').replace(/\s+/g, ' ').trim();
+  return text.length <= maxLength ? text : `${text.slice(0, maxLength - 1).trim()}…`;
 }
 
-function extractTextFromInteraction(payload) {
-  if (typeof payload?.output_text === 'string' && payload.output_text.trim()) {
-    return payload.output_text.trim();
-  }
-  const steps = Array.isArray(payload?.steps) ? payload.steps : [];
-  for (let i = steps.length - 1; i >= 0; i--) {
-    const s = steps[i];
-    if (s?.type === 'model_output' && Array.isArray(s.content)) {
-      const joined = s.content
-        .filter((c) => c?.type === 'text' && typeof c.text === 'string')
-        .map((c) => c.text)
-        .join('')
-        .trim();
-      if (joined) return joined;
+async function fetchJson(url, options, label) {
+  let lastError;
+  for (let attempt = 1; attempt <= 3; attempt += 1) {
+    try {
+      const response = await fetch(url, options);
+      const body = await response.json().catch(() => ({}));
+      if (response.ok) return body;
+
+      const detail =
+        body?.error?.message || body?.description || response.statusText || 'Unknown error';
+      lastError = new Error(`${label} failed (${response.status}): ${detail}`);
+      if (response.status !== 429 && response.status < 500) break;
+    } catch (error) {
+      lastError = error;
     }
+    if (attempt < 3) await new Promise((resolve) => setTimeout(resolve, attempt * 2000));
   }
-  const outputs = Array.isArray(payload?.outputs) ? payload.outputs : [];
-  for (let i = outputs.length - 1; i >= 0; i--) {
-    const o = outputs[i];
-    if (typeof o?.text === 'string' && o.text.trim()) return o.text.trim();
-    if (Array.isArray(o?.content)) {
-      const joined = o.content
-        .map((c) => (typeof c?.text === 'string' ? c.text : ''))
-        .join('')
-        .trim();
-      if (joined) return joined;
-    }
-  }
-  return '';
+  throw lastError;
 }
 
-function extractJsonObject(raw) {
-  const clean = String(raw || '').trim();
-  try {
-    return JSON.parse(clean);
-  } catch {
-    const start = clean.indexOf('{');
-    const end = clean.lastIndexOf('}');
-    if (start >= 0 && end > start) {
-      return JSON.parse(clean.slice(start, end + 1));
-    }
-    throw new Error('Could not parse JSON capsule from Gemini output.');
-  }
+function extractGeminiText(data) {
+  const fromSteps = (data?.steps ?? [])
+    .filter((step) => step?.type === 'model_output')
+    .flatMap((step) => step?.content ?? [])
+    .filter((block) => block?.type === 'text' && typeof block?.text === 'string')
+    .map((block) => block.text)
+    .join('\n')
+    .trim();
+  return fromSteps || String(data?.output_text ?? '').trim();
 }
 
-async function generateStudyCapsule({ apiKey, examName, subject, slotNum, totalHours }) {
+function parseStudyJson(text) {
+  const withoutFences = text.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
+  const start = withoutFences.indexOf('{');
+  const end = withoutFences.lastIndexOf('}');
+  if (start === -1 || end <= start) throw new Error('Gemini did not return a JSON object.');
+  return JSON.parse(withoutFences.slice(start, end + 1));
+}
+
+function validateStudy(study) {
+  if (!study || typeof study !== 'object') throw new Error('Gemini returned invalid study data.');
+  if (!Array.isArray(study.points) || study.points.length !== 6) {
+    throw new Error('Gemini must return exactly 6 study points.');
+  }
+  if (!Array.isArray(study.quizzes) || study.quizzes.length !== 2) {
+    throw new Error('Gemini must return exactly 2 quizzes.');
+  }
+  for (const quiz of study.quizzes) {
+    if (!quiz?.question || !Array.isArray(quiz.options) || quiz.options.length !== 4) {
+      throw new Error('Each quiz must have a question and exactly 4 options.');
+    }
+    if (!Number.isInteger(quiz.correct_option_id) || quiz.correct_option_id < 0 || quiz.correct_option_id > 3) {
+      throw new Error('Each quiz must have correct_option_id between 0 and 3.');
+    }
+    if (!quiz.explanation) throw new Error('Each quiz must have an explanation.');
+  }
+  if (!study.topic || !study.memory_hook) {
+    throw new Error('Gemini must return a topic and a memory hook.');
+  }
+  return study;
+}
+
+async function generateStudy(topic, slotLabel) {
   const prompt = [
-    `You are an expert competitive exam mentor for "${examName}".`,
-    `Create Hour ${slotNum}/${totalHours} quick revision capsule for subject: "${subject}".`,
-    'Pick ONE high-yield exam topic (verify every formula, IS code limit, definition, and date accurately!).',
-    'Return ONLY a valid JSON object matching this exact structure (no markdown fences):',
-    '{',
-    '  "topicTitle": "Short clear topic title (4-8 words)",',
-    '  "keyPoints": [',
-    '    "6 concise factual exam points (exact numbers/formulas/IS codes where applicable; point 6 is a Common Exam Trap)"',
-    '  ],',
-    '  "mcqs": [',
-    '    {',
-    '      "question": "Crisp exam-style MCQ (under 240 chars)",',
-    '      "options": ["Option A (under 90 chars)", "Option B", "Option C", "Option D"],',
-    '      "correctIndex": 0,',
-    '      "difficulty": "Easy",',
-    '      "explanation": "Short clear 1-sentence reason (under 180 chars)"',
-    '    }',
-    '  ],',
-    '  "memoryHook": "One memorable short trick or mnemonic"',
-    '}',
-    'Requirements:',
-    '- EXACTLY 6 keyPoints (double-check factual correctness!).',
-    '- EXACTLY 2 mcqs (1 Easy, 1 Moderate), each with 4 distinct options under 90 chars.',
-    '- Double-check correctIndex (0=A, 1=B, 2=C, 3=D) matches the exact true option.',
+    `Create one hourly study alert for ${EXAM_NAME}.`,
+    `Topic: ${topic}`,
+    `Study slot: ${slotLabel} IST.`,
+    '',
+    'Return ONLY valid JSON with this exact shape:',
+    '{"topic":"...","points":["...","...","...","...","...","..."],"memory_hook":"...","quizzes":[{"question":"...","options":["...","...","...","..."],"correct_option_id":0,"explanation":"..."},{"question":"...","options":["...","...","...","..."],"correct_option_id":0,"explanation":"..."}]}',
+    '',
+    'Rules:',
+    '- Exactly 6 concise, accurate, exam-focused points.',
+    '- Use only well-established civil-engineering facts. Do not invent code clause numbers, formulas, limits or numerical values; omit a number if you are not certain of it.',
+    '- Make the memory hook short and genuinely useful.',
+    '- Exactly 2 practice questions, each with 4 distinct options and one unambiguously correct answer.',
+    '- Keep each question under 280 characters, each option under 95 characters, and each explanation under 190 characters.',
+    '- Vary correct_option_id between the two questions where sensible.',
+    '- Do not include markdown, HTML or text outside the JSON object.',
   ].join('\n');
 
-  const res = await fetch('https://generativelanguage.googleapis.com/v1/interactions', {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      'x-goog-api-key': apiKey,
-    },
-    body: JSON.stringify({
-      model: 'gemini-3.5-flash-lite',
-      input: prompt,
-      generation_config: {
-        temperature: 0.35,
-        thinking_level: 'medium',
+  const data = await fetchJson(
+    'https://generativelanguage.googleapis.com/v1/interactions',
+    {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'x-goog-api-key': GEMINI_API_KEY,
       },
-    }),
-  });
+      body: JSON.stringify({
+        model: 'gemini-3.5-flash-lite',
+        input: prompt,
+        system_instruction:
+          'You are a careful civil-engineering exam tutor. Accuracy matters more than novelty.',
+        generation_config: {
+          temperature: 0.4,
+          max_output_tokens: 2048,
+        },
+      }),
+    },
+    'Gemini API',
+  );
 
-  const bodyText = await res.text();
-  if (!res.ok) {
-    throw new Error(`Gemini API HTTP ${res.status}: ${bodyText.slice(0, 300)}`);
-  }
-
-  const parsed = extractJsonObject(extractTextFromInteraction(JSON.parse(bodyText)));
-  const keyPoints = Array.isArray(parsed.keyPoints)
-    ? parsed.keyPoints.map((p) => String(p).trim()).filter(Boolean).slice(0, 6)
-    : [];
-  const mcqs = Array.isArray(parsed.mcqs)
-    ? parsed.mcqs
-        .filter((m) => m && m.question && Array.isArray(m.options) && m.options.length === 4)
-        .slice(0, 2)
-        .map((m) => ({
-          question: String(m.question).trim(),
-          options: m.options.map((o) => String(o).trim()),
-          correctIndex: Math.min(3, Math.max(0, Number(m.correctIndex) || 0)),
-          difficulty: m.difficulty === 'Moderate' || m.difficulty === 'Difficult' ? m.difficulty : 'Easy',
-          explanation: String(m.explanation || '').trim(),
-        }))
-    : [];
-
-  if (keyPoints.length < 5 || mcqs.length < 2) {
-    throw new Error(`Incomplete capsule returned (points=${keyPoints.length}, mcqs=${mcqs.length}).`);
-  }
-
-  return {
-    topicTitle: String(parsed.topicTitle || subject).trim(),
-    keyPoints,
-    mcqs,
-    memoryHook: String(parsed.memoryHook || '').trim(),
-  };
+  return validateStudy(parseStudyJson(extractGeminiText(data)));
 }
 
-async function telegramCall(botToken, method, payload) {
-  const res = await fetch(`https://api.telegram.org/bot${botToken}/${method}`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload),
-  });
-  const data = await res.json();
-  if (!res.ok || !data.ok) {
-    throw new Error(`Telegram ${method} failed: ${data.description || res.status}`);
-  }
-  return data;
+async function telegram(method, payload) {
+  const data = await fetchJson(
+    `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/${method}`,
+    {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    },
+    `Telegram ${method}`,
+  );
+  if (!data?.ok) throw new Error(`Telegram ${method} failed: ${data?.description ?? 'Unknown error'}`);
+  return data.result;
 }
 
-async function main() {
-  const geminiKey = process.env.GEMINI_API_KEY?.trim();
-  const botToken = process.env.TELEGRAM_BOT_TOKEN?.trim();
-  const chatId = process.env.TELEGRAM_CHAT_ID?.trim();
-  const examName = process.env.EXAM_NAME?.trim() || 'TGPSC AEE / SSC JE Civil';
-  const startHourIst = Number.isFinite(Number(process.env.START_HOUR_IST))
-    ? ((Math.round(Number(process.env.START_HOUR_IST)) % 24) + 24) % 24
-    : 5;
-  const hoursPerDay = Number.isFinite(Number(process.env.HOURS_PER_DAY))
-    ? Math.max(1, Math.min(18, Math.round(Number(process.env.HOURS_PER_DAY))))
-    : 18;
-  const forceSend = process.env.FORCE_SEND === '1' || process.env.FORCE_SEND === 'true';
-  const dryRun = process.env.DRY_RUN === '1' || process.env.DRY_RUN === 'true';
-
-  if (!geminiKey) throw new Error('Missing GEMINI_API_KEY secret.');
-  if (!dryRun && (!botToken || !chatId)) throw new Error('Missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID secret.');
-
-  const ist = getIstClock();
-  const slotPos = getSlotPosition(ist.hour, startHourIst, hoursPerDay);
-  if (!slotPos && !forceSend && !dryRun) {
-    console.log(`Outside active IST window (${ist.label}). Skipping.`);
-    return;
-  }
-
-  const effectiveSlot = slotPos ?? 1;
-  const customSubjects = (process.env.SUBJECTS_CSV || '').split(',').map((s) => s.trim()).filter(Boolean);
-  const subjects = customSubjects.length > 0 ? customSubjects : DEFAULT_SUBJECTS;
-  const subject = subjects[(effectiveSlot - 1) % subjects.length];
-
-  console.log(`Generating Hour ${effectiveSlot}/${hoursPerDay} (${ist.label}) — ${subject}...`);
-  const cap = await generateStudyCapsule({
-    apiKey: geminiKey,
-    examName,
-    subject,
-    slotNum: effectiveSlot,
-    totalHours: hoursPerDay,
-  });
-
-  const htmlMessage = [
-    `<b>SankalpPrep · Hour ${effectiveSlot}/${hoursPerDay}</b> (${escapeHtml(ist.label)})`,
-    `<b>${escapeHtml(subject)}</b>`,
-    `<i>${escapeHtml(cap.topicTitle)}</i>`,
-    '',
-    '<b>Top Exam Points:</b>',
-    ...cap.keyPoints.map((pt, i) => `${i + 1}. ${escapeHtml(pt)}`),
-    '',
-    cap.memoryHook ? `<b>Memory Hook:</b> ${escapeHtml(cap.memoryHook)}` : '',
-    '',
-    '<i>AI-generated practice capsule · Tap the 2 quiz polls below!</i>',
-  ]
-    .filter((line, idx, arr) => !(line === '' && arr[idx - 1] === ''))
+async function sendStudyMessage(study, slotLabel) {
+  const points = study.points
+    .map((point, index) => `${index + 1}. ${escapeHtml(cleanText(point, 420))}`)
     .join('\n');
+  const text = [
+    `📚 <b>${escapeHtml(EXAM_NAME)} — Hourly Study Alert</b>`,
+    `🕐 <b>${escapeHtml(slotLabel)} IST</b>`,
+    '',
+    `🎯 <b>${escapeHtml(cleanText(study.topic, 180))}</b>`,
+    '',
+    points,
+    '',
+    `🧠 <b>Memory Hook:</b> ${escapeHtml(cleanText(study.memory_hook, 420))}`,
+    '',
+    '<i>AI-generated practice — please verify important values against your standard textbook/code.</i>',
+  ].join('\n');
 
-  if (dryRun) {
-    console.log(htmlMessage);
-    console.log(`DRY RUN OK: ${cap.keyPoints.length} points, ${cap.mcqs.length} quiz polls ready.`);
-    return;
-  }
-
-  await telegramCall(botToken, 'sendMessage', {
-    chat_id: chatId,
-    text: htmlMessage,
+  await telegram('sendMessage', {
+    chat_id: TELEGRAM_CHAT_ID,
+    text: text.length <= 4096 ? text : `${text.slice(0, 4090)}…`,
     parse_mode: 'HTML',
     disable_web_page_preview: true,
   });
-
-  for (let i = 0; i < cap.mcqs.length; i++) {
-    const m = cap.mcqs[i];
-    const pollFits = m.question.length <= 280 && m.options.every((o) => o.length >= 1 && o.length <= 100);
-    if (pollFits) {
-      await telegramCall(botToken, 'sendPoll', {
-        chat_id: chatId,
-        question: `Q${i + 1} [${m.difficulty}]: ${m.question}`.slice(0, 300),
-        options: m.options,
-        type: 'quiz',
-        correct_option_id: m.correctIndex,
-        explanation: m.explanation.slice(0, 200),
-        is_anonymous: true,
-      });
-    } else {
-      const letters = ['A', 'B', 'C', 'D'];
-      await telegramCall(botToken, 'sendMessage', {
-        chat_id: chatId,
-        text: [
-          `<b>Q${i + 1} [${escapeHtml(m.difficulty)}]:</b> ${escapeHtml(m.question)}`,
-          ...m.options.map((o, j) => `${letters[j]}) ${escapeHtml(o)}`),
-          '',
-          `<tg-spoiler>Answer: <b>${letters[m.correctIndex]}</b> — ${escapeHtml(m.explanation)}</tg-spoiler>`,
-        ].join('\n'),
-        parse_mode: 'HTML',
-      });
-    }
-  }
-
-  console.log(`Sent Hour ${effectiveSlot}/${hoursPerDay} (${cap.topicTitle}) + ${cap.mcqs.length} quiz polls to Telegram.`);
 }
 
-main().catch((err) => {
-  console.error('Hourly Telegram Bot failed:', err instanceof Error ? err.message : err);
-  process.exit(1);
+async function sendQuiz(quiz, number) {
+  const question = cleanText(`Quiz ${number}: ${quiz.question}`, 300);
+  const options = quiz.options.map((option) => String(option).replace(/\s+/g, ' ').trim());
+  const explanation = cleanText(quiz.explanation, 200);
+
+  // Telegram quiz polls reject any option longer than 100 characters.
+  if (options.some((option) => option.length === 0 || option.length > 100)) {
+    const lines = options.map(
+      (option, index) => `${String.fromCharCode(65 + index)}. ${escapeHtml(option)}`,
+    );
+    const answer = String.fromCharCode(65 + quiz.correct_option_id);
+    await telegram('sendMessage', {
+      chat_id: TELEGRAM_CHAT_ID,
+      text: [
+        `❓ <b>${escapeHtml(question)}</b>`,
+        '',
+        ...lines,
+        '',
+        `<tg-spoiler>Answer: ${answer}. ${escapeHtml(explanation)}</tg-spoiler>`,
+      ].join('\n'),
+      parse_mode: 'HTML',
+    });
+    return;
+  }
+
+  await telegram('sendPoll', {
+    chat_id: TELEGRAM_CHAT_ID,
+    question,
+    options,
+    type: 'quiz',
+    correct_option_id: quiz.correct_option_id,
+    explanation,
+    is_anonymous: false,
+  });
+}
+
+async function main() {
+  const now = istNow();
+  const startHour = Number(START_HOUR_IST);
+  const hoursPerDay = Number(HOURS_PER_DAY);
+  const endHour = startHour + hoursPerDay - 1;
+  const slotLabel = `${String(now.hour).padStart(2, '0')}:${String(now.minute).padStart(2, '0')}`;
+
+  if (FORCE_SEND !== '1' && (now.hour < startHour || now.hour > endHour)) {
+    console.log(`Outside the ${startHour}:00-${endHour}:00 IST study window (${slotLabel} IST); skipping.`);
+    return;
+  }
+
+  const daySeed = now.year * 372 + now.month * 31 + now.day;
+  const topic = TOPICS[(daySeed + now.hour) % TOPICS.length];
+  const study = await generateStudy(topic, slotLabel);
+
+  await sendStudyMessage(study, slotLabel);
+  await sendQuiz(study.quizzes[0], 1);
+  await sendQuiz(study.quizzes[1], 2);
+  console.log(`Sent study alert and 2 quiz polls for ${slotLabel} IST: ${study.topic}`);
+}
+
+main().catch((error) => {
+  console.error(error?.message ?? error);
+  process.exitCode = 1;
 });
