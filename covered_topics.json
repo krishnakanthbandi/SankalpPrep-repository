@@ -1,0 +1,250 @@
+{
+  "syllabusVersion": "tgpsc-5in1-v1",
+  "cycle": 1,
+  "totalTopics": 30,
+  "weakAreaWeightPct": 40,
+  "lastUpdated": null,
+  "syllabus": [
+    {
+      "id": "ca_01",
+      "topic": "Telangana Welfare Schemes, Guarantees & Key G.O.s",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": ["G2", "G3", "G4", "TPBO", "AE"],
+      "isWeakArea": true
+    },
+    {
+      "id": "hm_01",
+      "topic": "Asaf Jahis (Nizams) & Salar Jung Reforms",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": ["G2", "G3", "G4"],
+      "isWeakArea": true
+    },
+    {
+      "id": "tp_01",
+      "topic": "Engineering Drawing, Scales, Lines & IS Symbols",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": ["TPBO", "AE"],
+      "isWeakArea": false
+    },
+    {
+      "id": "po_01",
+      "topic": "Indian Constitution: Preamble, Fundamental Rights & DPSP",
+      "subject": "Indian Polity",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": ["G2", "G3", "G4", "TPBO", "AE"],
+      "isWeakArea": false
+    },
+    {
+      "id": "ca_02",
+      "topic": "Telangana State Budget, Economy & Major Policy Updates",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": ["G2", "G3", "G4", "TPBO", "AE"],
+      "isWeakArea": true
+    },
+    {
+      "id": "ae_01",
+      "topic": "Cement, Bricks, Timber & Concrete Tech (IS 456 Basics)",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": ["AE", "TPBO"],
+      "isWeakArea": false
+    },
+    {
+      "id": "hm_02",
+      "topic": "1948 Police Action (Operation Polo) & End of Nizam Rule",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": ["G2", "G3", "G4"],
+      "isWeakArea": true
+    },
+    {
+      "id": "ec_01",
+      "topic": "Indian Economy: RBI, Repo Rate, Inflation & Union Budget",
+      "subject": "Economy",
+      "exam": "G2/G3/G4",
+      "examTags": ["G2", "G3", "G4"],
+      "isWeakArea": false
+    },
+    {
+      "id": "ca_03",
+      "topic": "National Schemes, New Acts, Bills & Cabinet Decisions",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": ["G2", "G3", "G4", "TPBO", "AE"],
+      "isWeakArea": true
+    },
+    {
+      "id": "tp_02",
+      "topic": "Brick Bonds, Stone Masonry & Mortar Ratios",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": ["TPBO", "AE"],
+      "isWeakArea": false
+    },
+    {
+      "id": "hm_03",
+      "topic": "1956 Merger, SRC Report & Gentlemen's Agreement",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": ["G2", "G3", "G4"],
+      "isWeakArea": true
+    },
+    {
+      "id": "ae_02",
+      "topic": "Strength of Materials: Stress, Strain, SFD & BMD Basics",
+      "subject": "AE/AEE Civil",
+      "exam": "AE",
+      "examTags": ["AE"],
+      "isWeakArea": false
+    },
+    {
+      "id": "ge_01",
+      "topic": "Telangana Geography: Districts, Rivers, Soils & Forests",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": ["G2", "G3", "G4", "TPBO", "AE"],
+      "isWeakArea": false
+    },
+    {
+      "id": "ca_04",
+      "topic": "Awards, Sports, Summits & Important Days (Last 6 Months)",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": ["G2", "G3", "G4", "TPBO", "AE"],
+      "isWeakArea": true
+    },
+    {
+      "id": "hm_04",
+      "topic": "1969 Telangana Agitation, Mulki Rules & Six-Point Formula",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": ["G2", "G3", "G4"],
+      "isWeakArea": true
+    },
+    {
+      "id": "tp_03",
+      "topic": "Foundations, Plinth, DPC & Damp-Proofing Basics",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": ["TPBO", "AE"],
+      "isWeakArea": false
+    },
+    {
+      "id": "ae_03",
+      "topic": "Surveying & Levelling: Chain, Compass, Benchmarks & Contours",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": ["AE", "TPBO"],
+      "isWeakArea": false
+    },
+    {
+      "id": "po_02",
+      "topic": "Parliament, State Legislature & 73rd/74th Local Bodies",
+      "subject": "Indian Polity",
+      "exam": "G2/G3/G4/TPBO",
+      "examTags": ["G2", "G3", "G4", "TPBO"],
+      "isWeakArea": false
+    },
+    {
+      "id": "ca_05",
+      "topic": "ISRO Missions, Science, Defence & Climate Updates",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": ["G2", "G3", "G4", "TPBO", "AE"],
+      "isWeakArea": true
+    },
+    {
+      "id": "hm_05",
+      "topic": "Satavahanas, Kakatiyas & Qutb Shahis of Telangana",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": ["G2", "G3", "G4"],
+      "isWeakArea": true
+    },
+    {
+      "id": "ae_04",
+      "topic": "Fluid Mechanics, Hydraulics & Soil Mechanics Basics",
+      "subject": "AE/AEE Civil",
+      "exam": "AE",
+      "examTags": ["AE"],
+      "isWeakArea": false
+    },
+    {
+      "id": "ec_02",
+      "topic": "Telangana Economy, Irrigation Projects & Agriculture",
+      "subject": "Economy",
+      "exam": "G2/G3/G4",
+      "examTags": ["G2", "G3", "G4"],
+      "isWeakArea": false
+    },
+    {
+      "id": "ge_02",
+      "topic": "Telangana Society, Festivals, Art & Social Issues",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4",
+      "examTags": ["G2", "G3", "G4"],
+      "isWeakArea": false
+    },
+    {
+      "id": "tp_04",
+      "topic": "Roofs, Trusses, Stairs, Doors & Municipal Building Rules",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO",
+      "examTags": ["TPBO"],
+      "isWeakArea": false
+    },
+    {
+      "id": "ca_06",
+      "topic": "Appointments, Reports, Indices & Rankings (Last 6 Months)",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": ["G2", "G3", "G4", "TPBO", "AE"],
+      "isWeakArea": true
+    },
+    {
+      "id": "hm_06",
+      "topic": "1971–2014 Telangana Movement to Statehood Formation",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": ["G2", "G3", "G4"],
+      "isWeakArea": true
+    },
+    {
+      "id": "ae_05",
+      "topic": "Water Supply (IS 10500), Sewage, Highways & Estimation",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": ["AE", "TPBO"],
+      "isWeakArea": false
+    },
+    {
+      "id": "ge_03",
+      "topic": "Indian Geography: Monsoon, Rivers, Soils & Minerals",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": ["G2", "G3", "G4", "TPBO", "AE"],
+      "isWeakArea": false
+    },
+    {
+      "id": "sc_01",
+      "topic": "General Science, Human Diseases, Environment & Disasters",
+      "subject": "Science & G4 Aptitude",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": ["G2", "G3", "G4", "TPBO", "AE"],
+      "isWeakArea": false
+    },
+    {
+      "id": "g4_01",
+      "topic": "Secretarial Reasoning, Arithmetic, DI & Basic English",
+      "subject": "Science & G4 Aptitude",
+      "exam": "G4/G2/G3",
+      "examTags": ["G4", "G2", "G3"],
+      "isWeakArea": false
+    }
+  ],
+  "covered": []
+}

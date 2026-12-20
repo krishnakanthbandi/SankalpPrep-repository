@@ -1,282 +1,819 @@
-// SankalpPrep hourly Telegram study alerts.
-// Zero npm dependencies: uses the fetch API built into Node.js 20.
+#!/usr/bin/env node
+/**
+ * SankalpPrep — Standalone Syllabus-Locked Telegram Bot & Plain-HTTP Job Scraper
+ * Zero npm dependencies (Node 20+ built-ins only).
+ * Runs in a PRIVATE GitHub Actions repo even when your laptop is OFF.
+ *
+ * Required GitHub Secrets (for live send):
+ *   TELEGRAM_BOT_TOKEN   - From @BotFather on Telegram
+ *   TELEGRAM_CHAT_ID     - Your numeric chat ID (from @userinfobot)
+ *   GEMINI_API_KEY       - Required ONLY for study_capsule mode (NOT used for job_alert mode!)
+ *
+ * Optional env vars:
+ *   JOB_ALERT_MODE       - Set "1" for daily 7:30 AM IST plain-HTTP govt job scraper (zero Gemini calls)
+ *   START_HOUR_IST       - Default: 5  (5:00 AM IST)
+ *   HOURS_PER_DAY        - Default: 18 (5:00 AM – 10:00 PM IST)
+ *   FORCE_SEND           - Set "1" to send outside active IST hours
+ *   DRY_RUN              - Set "1" to print formatted Telegram messages without calling Telegram API
+ *   WRITE_DRY            - Set "1" (with DRY_RUN=1) to also update JSON state files during a local test
+ */
 
-const {
-  GEMINI_API_KEY,
-  TELEGRAM_BOT_TOKEN,
-  TELEGRAM_CHAT_ID,
-  EXAM_NAME = 'TGPSC AEE / SSC JE Civil',
-  START_HOUR_IST = '5',
-  HOURS_PER_DAY = '18',
-  FORCE_SEND = '0',
-} = process.env;
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { fileURLToPath } from 'node:url';
 
-for (const [name, value] of Object.entries({
-  GEMINI_API_KEY,
-  TELEGRAM_BOT_TOKEN,
-  TELEGRAM_CHAT_ID,
-})) {
-  if (!value) throw new Error(`Missing required environment variable: ${name}`);
-}
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const REPO_ROOT = path.resolve(__dirname, '..');
+const COVERED_FILE = path.join(REPO_ROOT, 'covered_topics.json');
+const SEEN_FILE = path.join(REPO_ROOT, 'seen_notifications.json');
 
-const TOPICS = [
-  'Building Materials & Construction',
-  'Strength of Materials',
-  'Concrete Technology',
-  'Surveying',
-  'Soil Mechanics & Geotechnical Engineering',
-  'Fluid Mechanics & Hydraulics',
-  'Structural Analysis',
-  'RCC Design (IS 456)',
-  'Steel Structures (IS 800)',
-  'Transportation & Highway Engineering',
-  'Environmental Engineering',
-  'Hydrology & Irrigation Engineering',
-  'Estimation, Costing & Valuation',
-  'Construction Planning & Management',
-  'Telangana History & Geography',
-  'Indian Polity & Constitution',
-  'Quantitative Aptitude & Reasoning',
-  'General Science & Current Affairs',
+// 7 Official Government Recruitment Portals (plain HTTP fetch, zero Gemini search dependency)
+const OFFICIAL_PORTALS = [
+  {
+    key: 'tgpsc.gov.in',
+    department: 'TGPSC (Telangana)',
+    urls: ['https://www.tgpsc.gov.in', 'https://tgpsc.gov.in', 'https://websitenew.tgpsc.gov.in'],
+  },
+  {
+    key: 'cdma.telangana.gov.in',
+    department: 'CDMA / MA&UD Telangana',
+    urls: ['https://cdma.telangana.gov.in'],
+  },
+  {
+    key: 'tgslprb.in',
+    department: 'TGSLPRB (Telangana Police)',
+    urls: ['https://www.tgslprb.in', 'https://tgslprb.in'],
+  },
+  {
+    key: 'ssc.gov.in',
+    department: 'Staff Selection Commission (SSC)',
+    urls: ['https://ssc.gov.in', 'https://ssc.gov.in/api/general-website/portal/records?page=1&limit=15&contentType=notice-boards&key=createdAt&order=DESC'],
+  },
+  {
+    key: 'upsc.gov.in',
+    department: 'UPSC',
+    urls: ['https://upsc.gov.in/whats-new', 'https://upsc.gov.in'],
+  },
+  {
+    key: 'ibps.in',
+    department: 'IBPS',
+    urls: ['https://www.ibps.in', 'https://ibps.in'],
+  },
+  {
+    key: 'rrbcdg.gov.in',
+    department: 'RRB Chandigarh (Railways)',
+    urls: ['https://www.rrbcdg.gov.in', 'https://rrbcdg.gov.in'],
+  },
 ];
 
-function istNow() {
-  const parts = new Intl.DateTimeFormat('en-CA', {
-    timeZone: 'Asia/Kolkata',
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-    hour: '2-digit',
-    minute: '2-digit',
-    hourCycle: 'h23',
-  }).formatToParts(new Date());
-  const get = (type) => Number(parts.find((part) => part.type === type)?.value);
+// Fallback 30-topic syllabus (mirrors covered_topics.json — exact 40% weak-area weighting: 12/30)
+const DEFAULT_SYLLABUS = [
+  { id: 'ca_01', topic: 'Telangana Welfare Schemes, Guarantees & Key G.O.s', subject: 'Current Affairs', exam: 'G2/G3/G4/TPBO/AE', examTags: ['G2', 'G3', 'G4', 'TPBO', 'AE'], isWeakArea: true },
+  { id: 'hm_01', topic: 'Asaf Jahis (Nizams) & Salar Jung Reforms', subject: 'History & Telangana Movement', exam: 'G2/G3/G4', examTags: ['G2', 'G3', 'G4'], isWeakArea: true },
+  { id: 'tp_01', topic: 'Engineering Drawing, Scales, Lines & IS Symbols', subject: 'TPBO Paper-II', exam: 'TPBO/AE', examTags: ['TPBO', 'AE'], isWeakArea: false },
+  { id: 'po_01', topic: 'Indian Constitution: Preamble, Fundamental Rights & DPSP', subject: 'Indian Polity', exam: 'G2/G3/G4/TPBO/AE', examTags: ['G2', 'G3', 'G4', 'TPBO', 'AE'], isWeakArea: false },
+  { id: 'ca_02', topic: 'Telangana State Budget, Economy & Major Policy Updates', subject: 'Current Affairs', exam: 'G2/G3/G4/TPBO/AE', examTags: ['G2', 'G3', 'G4', 'TPBO', 'AE'], isWeakArea: true },
+  { id: 'ae_01', topic: 'Cement, Bricks, Timber & Concrete Tech (IS 456 Basics)', subject: 'AE/AEE Civil', exam: 'AE/TPBO', examTags: ['AE', 'TPBO'], isWeakArea: false },
+  { id: 'hm_02', topic: '1948 Police Action (Operation Polo) & End of Nizam Rule', subject: 'History & Telangana Movement', exam: 'G2/G3/G4', examTags: ['G2', 'G3', 'G4'], isWeakArea: true },
+  { id: 'ec_01', topic: 'Indian Economy: RBI, Repo Rate, Inflation & Union Budget', subject: 'Economy', exam: 'G2/G3/G4', examTags: ['G2', 'G3', 'G4'], isWeakArea: false },
+  { id: 'ca_03', topic: 'National Schemes, New Acts, Bills & Cabinet Decisions', subject: 'Current Affairs', exam: 'G2/G3/G4/TPBO/AE', examTags: ['G2', 'G3', 'G4', 'TPBO', 'AE'], isWeakArea: true },
+  { id: 'tp_02', topic: 'Brick Bonds, Stone Masonry & Mortar Ratios', subject: 'TPBO Paper-II', exam: 'TPBO/AE', examTags: ['TPBO', 'AE'], isWeakArea: false },
+  { id: 'hm_03', topic: '1956 Merger, SRC Report & Gentlemen\'s Agreement', subject: 'History & Telangana Movement', exam: 'G2/G3/G4', examTags: ['G2', 'G3', 'G4'], isWeakArea: true },
+  { id: 'ae_02', topic: 'Strength of Materials: Stress, Strain, SFD & BMD Basics', subject: 'AE/AEE Civil', exam: 'AE', examTags: ['AE'], isWeakArea: false },
+  { id: 'ge_01', topic: 'Telangana Geography: Districts, Rivers, Soils & Forests', subject: 'Geography & Society', exam: 'G2/G3/G4/TPBO/AE', examTags: ['G2', 'G3', 'G4', 'TPBO', 'AE'], isWeakArea: false },
+  { id: 'ca_04', topic: 'Awards, Sports, Summits & Important Days (Last 6 Months)', subject: 'Current Affairs', exam: 'G2/G3/G4/TPBO/AE', examTags: ['G2', 'G3', 'G4', 'TPBO', 'AE'], isWeakArea: true },
+  { id: 'hm_04', topic: '1969 Telangana Agitation, Mulki Rules & Six-Point Formula', subject: 'History & Telangana Movement', exam: 'G2/G3/G4', examTags: ['G2', 'G3', 'G4'], isWeakArea: true },
+  { id: 'tp_03', topic: 'Foundations, Plinth, DPC & Damp-Proofing Basics', subject: 'TPBO Paper-II', exam: 'TPBO/AE', examTags: ['TPBO', 'AE'], isWeakArea: false },
+  { id: 'ae_03', topic: 'Surveying & Levelling: Chain, Compass, Benchmarks & Contours', subject: 'AE/AEE Civil', exam: 'AE/TPBO', examTags: ['AE', 'TPBO'], isWeakArea: false },
+  { id: 'po_02', topic: 'Parliament, State Legislature & 73rd/74th Local Bodies', subject: 'Indian Polity', exam: 'G2/G3/G4/TPBO', examTags: ['G2', 'G3', 'G4', 'TPBO'], isWeakArea: false },
+  { id: 'ca_05', topic: 'ISRO Missions, Science, Defence & Climate Updates', subject: 'Current Affairs', exam: 'G2/G3/G4/TPBO/AE', examTags: ['G2', 'G3', 'G4', 'TPBO', 'AE'], isWeakArea: true },
+  { id: 'hm_05', topic: 'Satavahanas, Kakatiyas & Qutb Shahis of Telangana', subject: 'History & Telangana Movement', exam: 'G2/G3/G4', examTags: ['G2', 'G3', 'G4'], isWeakArea: true },
+  { id: 'ae_04', topic: 'Fluid Mechanics, Hydraulics & Soil Mechanics Basics', subject: 'AE/AEE Civil', exam: 'AE', examTags: ['AE'], isWeakArea: false },
+  { id: 'ec_02', topic: 'Telangana Economy, Irrigation Projects & Agriculture', subject: 'Economy', exam: 'G2/G3/G4', examTags: ['G2', 'G3', 'G4'], isWeakArea: false },
+  { id: 'ge_02', topic: 'Telangana Society, Festivals, Art & Social Issues', subject: 'Geography & Society', exam: 'G2/G3/G4', examTags: ['G2', 'G3', 'G4'], isWeakArea: false },
+  { id: 'tp_04', topic: 'Roofs, Trusses, Stairs, Doors & Municipal Building Rules', subject: 'TPBO Paper-II', exam: 'TPBO', examTags: ['TPBO'], isWeakArea: false },
+  { id: 'ca_06', topic: 'Appointments, Reports, Indices & Rankings (Last 6 Months)', subject: 'Current Affairs', exam: 'G2/G3/G4/TPBO/AE', examTags: ['G2', 'G3', 'G4', 'TPBO', 'AE'], isWeakArea: true },
+  { id: 'hm_06', topic: '1971–2014 Telangana Movement to Statehood Formation', subject: 'History & Telangana Movement', exam: 'G2/G3/G4', examTags: ['G2', 'G3', 'G4'], isWeakArea: true },
+  { id: 'ae_05', topic: 'Water Supply (IS 10500), Sewage, Highways & Estimation', subject: 'AE/AEE Civil', exam: 'AE/TPBO', examTags: ['AE', 'TPBO'], isWeakArea: false },
+  { id: 'ge_03', topic: 'Indian Geography: Monsoon, Rivers, Soils & Minerals', subject: 'Geography & Society', exam: 'G2/G3/G4/TPBO/AE', examTags: ['G2', 'G3', 'G4', 'TPBO', 'AE'], isWeakArea: false },
+  { id: 'sc_01', topic: 'General Science, Human Diseases, Environment & Disasters', subject: 'Science & G4 Aptitude', exam: 'G2/G3/G4/TPBO/AE', examTags: ['G2', 'G3', 'G4', 'TPBO', 'AE'], isWeakArea: false },
+  { id: 'g4_01', topic: 'Secretarial Reasoning, Arithmetic, DI & Basic English', subject: 'Science & G4 Aptitude', exam: 'G4/G2/G3', examTags: ['G4', 'G2', 'G3'], isWeakArea: false },
+];
+
+function getIstClock(now = new Date()) {
+  const istMs = now.getTime() + 5.5 * 60 * 60 * 1000;
+  const d = new Date(istMs);
+  const year = d.getUTCFullYear();
+  const month = String(d.getUTCMonth() + 1).padStart(2, '0');
+  const day = String(d.getUTCDate()).padStart(2, '0');
+  const hour = d.getUTCHours();
+  const minute = d.getUTCMinutes();
+  const period = hour >= 12 ? 'PM' : 'AM';
+  const hr12 = hour % 12 === 0 ? 12 : hour % 12;
   return {
-    year: get('year'),
-    month: get('month'),
-    day: get('day'),
-    hour: get('hour'),
-    minute: get('minute'),
+    dateKey: `${year}-${month}-${day}`,
+    isoIst: `${year}-${month}-${day}T${String(hour).padStart(2, '0')}:${String(minute).padStart(2, '0')}:00+05:30`,
+    hour,
+    minute,
+    label: `${String(hr12).padStart(2, '0')}:${String(minute).padStart(2, '0')} ${period} IST`,
   };
 }
 
-function escapeHtml(value) {
-  return String(value)
-    .replaceAll('&', '&amp;')
-    .replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;')
-    .replaceAll('"', '&quot;');
+function getSlotPosition(hour24, startHour, totalHours) {
+  const offset = ((hour24 - startHour) % 24 + 24) % 24;
+  return offset < totalHours ? offset + 1 : null;
 }
 
-function cleanText(value, maxLength) {
-  const text = String(value ?? '').replace(/\s+/g, ' ').trim();
-  return text.length <= maxLength ? text : `${text.slice(0, maxLength - 1).trim()}…`;
+function escapeHtml(raw) {
+  return String(raw || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
 }
 
-async function fetchJson(url, options, label) {
-  let lastError;
-  for (let attempt = 1; attempt <= 3; attempt += 1) {
-    try {
-      const response = await fetch(url, options);
-      const body = await response.json().catch(() => ({}));
-      if (response.ok) return body;
-
-      const detail =
-        body?.error?.message || body?.description || response.statusText || 'Unknown error';
-      lastError = new Error(`${label} failed (${response.status}): ${detail}`);
-      if (response.status !== 429 && response.status < 500) break;
-    } catch (error) {
-      lastError = error;
-    }
-    if (attempt < 3) await new Promise((resolve) => setTimeout(resolve, attempt * 2000));
-  }
-  throw lastError;
-}
-
-function extractGeminiText(data) {
-  const fromSteps = (data?.steps ?? [])
-    .filter((step) => step?.type === 'model_output')
-    .flatMap((step) => step?.content ?? [])
-    .filter((block) => block?.type === 'text' && typeof block?.text === 'string')
-    .map((block) => block.text)
-    .join('\n')
+function decodeEntities(raw) {
+  return String(raw || '')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&amp;/gi, '&')
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&#(\d+);/g, (_m, code) => String.fromCharCode(Number(code) || 32))
+    .replace(/\s+/g, ' ')
     .trim();
-  return fromSteps || String(data?.output_text ?? '').trim();
 }
 
-function parseStudyJson(text) {
-  const withoutFences = text.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
-  const start = withoutFences.indexOf('{');
-  const end = withoutFences.lastIndexOf('}');
-  if (start === -1 || end <= start) throw new Error('Gemini did not return a JSON object.');
-  return JSON.parse(withoutFences.slice(start, end + 1));
+function stripTags(html) {
+  return decodeEntities(String(html || '').replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' '));
 }
 
-function validateStudy(study) {
-  if (!study || typeof study !== 'object') throw new Error('Gemini returned invalid study data.');
-  if (!Array.isArray(study.points) || study.points.length !== 6) {
-    throw new Error('Gemini must return exactly 6 study points.');
+function readJsonSafe(filePath, fallback) {
+  try {
+    if (!fs.existsSync(filePath)) return fallback;
+    return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  } catch (err) {
+    console.warn(`Warning: could not parse ${path.basename(filePath)}, using fallback:`, err instanceof Error ? err.message : err);
+    return fallback;
   }
-  if (!Array.isArray(study.quizzes) || study.quizzes.length !== 2) {
-    throw new Error('Gemini must return exactly 2 quizzes.');
+}
+
+function writeJsonAtomic(filePath, data) {
+  const tmp = `${filePath}.tmp`;
+  fs.writeFileSync(tmp, `${JSON.stringify(data, null, 2)}\n`, 'utf8');
+  fs.renameSync(tmp, filePath);
+}
+
+function extractTextFromInteraction(payload) {
+  if (typeof payload?.output_text === 'string' && payload.output_text.trim()) {
+    return payload.output_text.trim();
   }
-  for (const quiz of study.quizzes) {
-    if (!quiz?.question || !Array.isArray(quiz.options) || quiz.options.length !== 4) {
-      throw new Error('Each quiz must have a question and exactly 4 options.');
+  const steps = Array.isArray(payload?.steps) ? payload.steps : [];
+  for (let i = steps.length - 1; i >= 0; i--) {
+    const s = steps[i];
+    if (s?.type === 'model_output' && Array.isArray(s.content)) {
+      const joined = s.content
+        .filter((c) => c?.type === 'text' && typeof c.text === 'string')
+        .map((c) => c.text)
+        .join('')
+        .trim();
+      if (joined) return joined;
     }
-    if (!Number.isInteger(quiz.correct_option_id) || quiz.correct_option_id < 0 || quiz.correct_option_id > 3) {
-      throw new Error('Each quiz must have correct_option_id between 0 and 3.');
+  }
+  const outputs = Array.isArray(payload?.outputs) ? payload.outputs : [];
+  for (let i = outputs.length - 1; i >= 0; i--) {
+    const o = outputs[i];
+    if (typeof o?.text === 'string' && o.text.trim()) return o.text.trim();
+    if (Array.isArray(o?.content)) {
+      const joined = o.content
+        .map((c) => (typeof c?.text === 'string' ? c.text : ''))
+        .join('')
+        .trim();
+      if (joined) return joined;
     }
-    if (!quiz.explanation) throw new Error('Each quiz must have an explanation.');
   }
-  if (!study.topic || !study.memory_hook) {
-    throw new Error('Gemini must return a topic and a memory hook.');
+  return '';
+}
+
+function extractJsonObject(raw) {
+  const clean = String(raw || '').trim();
+  try {
+    return JSON.parse(clean);
+  } catch {
+    const start = clean.indexOf('{');
+    const end = clean.lastIndexOf('}');
+    if (start >= 0 && end > start) {
+      return JSON.parse(clean.slice(start, end + 1));
+    }
+    throw new Error('Could not parse JSON capsule from Gemini output.');
   }
-  return study;
 }
 
-async function generateStudy(topic, slotLabel) {
-  const prompt = [
-    `Create one hourly study alert for ${EXAM_NAME}.`,
-    `Topic: ${topic}`,
-    `Study slot: ${slotLabel} IST.`,
-    '',
-    'Return ONLY valid JSON with this exact shape:',
-    '{"topic":"...","points":["...","...","...","...","...","..."],"memory_hook":"...","quizzes":[{"question":"...","options":["...","...","...","..."],"correct_option_id":0,"explanation":"..."},{"question":"...","options":["...","...","...","..."],"correct_option_id":0,"explanation":"..."}]}',
-    '',
-    'Rules:',
-    '- Exactly 6 concise, accurate, exam-focused points.',
-    '- Use only well-established civil-engineering facts. Do not invent code clause numbers, formulas, limits or numerical values; omit a number if you are not certain of it.',
-    '- Make the memory hook short and genuinely useful.',
-    '- Exactly 2 practice questions, each with 4 distinct options and one unambiguously correct answer.',
-    '- Keep each question under 280 characters, each option under 95 characters, and each explanation under 190 characters.',
-    '- Vary correct_option_id between the two questions where sensible.',
-    '- Do not include markdown, HTML or text outside the JSON object.',
-  ].join('\n');
-
-  const data = await fetchJson(
-    'https://generativelanguage.googleapis.com/v1/interactions',
-    {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'x-goog-api-key': GEMINI_API_KEY,
-      },
-      body: JSON.stringify({
-        model: 'gemini-3.5-flash-lite',
-        input: prompt,
-        system_instruction:
-          'You are a careful civil-engineering exam tutor. Accuracy matters more than novelty.',
-        generation_config: {
-          temperature: 0.4,
-          max_output_tokens: 2048,
-        },
-      }),
-    },
-    'Gemini API',
-  );
-
-  return validateStudy(parseStudyJson(extractGeminiText(data)));
+function getSixMonthsAgoKey(istDateKey) {
+  const d = new Date(`${istDateKey}T00:00:00Z`);
+  d.setUTCMonth(d.getUTCMonth() - 6);
+  return d.toISOString().slice(0, 10);
 }
 
-async function telegram(method, payload) {
-  const data = await fetchJson(
-    `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/${method}`,
-    {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload),
-    },
-    `Telegram ${method}`,
-  );
-  if (!data?.ok) throw new Error(`Telegram ${method} failed: ${data?.description ?? 'Unknown error'}`);
-  return data.result;
-}
-
-async function sendStudyMessage(study, slotLabel) {
-  const points = study.points
-    .map((point, index) => `${index + 1}. ${escapeHtml(cleanText(point, 420))}`)
-    .join('\n');
-  const text = [
-    `📚 <b>${escapeHtml(EXAM_NAME)} — Hourly Study Alert</b>`,
-    `🕐 <b>${escapeHtml(slotLabel)} IST</b>`,
-    '',
-    `🎯 <b>${escapeHtml(cleanText(study.topic, 180))}</b>`,
-    '',
-    points,
-    '',
-    `🧠 <b>Memory Hook:</b> ${escapeHtml(cleanText(study.memory_hook, 420))}`,
-    '',
-    '<i>AI-generated practice — please verify important values against your standard textbook/code.</i>',
-  ].join('\n');
-
-  await telegram('sendMessage', {
-    chat_id: TELEGRAM_CHAT_ID,
-    text: text.length <= 4096 ? text : `${text.slice(0, 4090)}…`,
-    parse_mode: 'HTML',
-    disable_web_page_preview: true,
+async function telegramCall(botToken, method, payload) {
+  const res = await fetch(`https://api.telegram.org/bot${botToken}/${method}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload),
+    signal: AbortSignal.timeout(15000),
   });
+  const data = await res.json();
+  if (!res.ok || !data.ok) {
+    throw new Error(`Telegram ${method} failed: ${data.description || res.status}`);
+  }
+  return data;
 }
 
-async function sendQuiz(quiz, number) {
-  const question = cleanText(`Quiz ${number}: ${quiz.question}`, 300);
-  const options = quiz.options.map((option) => String(option).replace(/\s+/g, ' ').trim());
-  const explanation = cleanText(quiz.explanation, 200);
+// ---------------------------------------------------------------------------
+// MODE 1: SYLLABUS-LOCKED STUDY CAPSULE + covered_topics.json ROTATION
+// ---------------------------------------------------------------------------
+function loadCoveredState() {
+  const raw = readJsonSafe(COVERED_FILE, null);
+  const syllabus = Array.isArray(raw?.syllabus) && raw.syllabus.length >= 10 ? raw.syllabus : DEFAULT_SYLLABUS;
+  const covered = Array.isArray(raw?.covered) ? raw.covered : [];
+  const cycle = Number.isInteger(raw?.cycle) && raw.cycle >= 1 ? raw.cycle : 1;
+  return {
+    syllabusVersion: raw?.syllabusVersion || 'tgpsc-5in1-v1',
+    cycle,
+    totalTopics: syllabus.length,
+    weakAreaWeightPct: Math.round((syllabus.filter((t) => t.isWeakArea).length / syllabus.length) * 100),
+    lastUpdated: raw?.lastUpdated || null,
+    syllabus,
+    covered,
+  };
+}
 
-  // Telegram quiz polls reject any option longer than 100 characters.
-  if (options.some((option) => option.length === 0 || option.length > 100)) {
-    const lines = options.map(
-      (option, index) => `${String.fromCharCode(65 + index)}. ${escapeHtml(option)}`,
-    );
-    const answer = String.fromCharCode(65 + quiz.correct_option_id);
-    await telegram('sendMessage', {
-      chat_id: TELEGRAM_CHAT_ID,
-      text: [
-        `❓ <b>${escapeHtml(question)}</b>`,
-        '',
-        ...lines,
-        '',
-        `<tg-spoiler>Answer: ${answer}. ${escapeHtml(explanation)}</tg-spoiler>`,
-      ].join('\n'),
-      parse_mode: 'HTML',
-    });
+function selectNextSyllabusTopic(state) {
+  const sentIdsThisCycle = new Set(
+    state.covered
+      .filter((entry) => Number(entry.cycle || 1) === state.cycle)
+      .map((entry) => entry.id)
+  );
+  const remaining = state.syllabus.filter((item) => !sentIdsThisCycle.has(item.id));
+  if (remaining.length > 0) {
+    return { topic: remaining[0], nextCycle: state.cycle, wrapped: false };
+  }
+  // Full cycle completed! Advance cycle and restart from first syllabus topic
+  return { topic: state.syllabus[0], nextCycle: state.cycle + 1, wrapped: true };
+}
+
+async function generateStudyCapsule({ apiKey, item, dateKey, cycle }) {
+  const sixMonthsAgo = getSixMonthsAgoKey(dateKey);
+  const isCurrentAffairs = item.subject === 'Current Affairs';
+  const isHistory = item.subject === 'History & Telangana Movement';
+  const isCivil = item.subject === 'TPBO Paper-II' || item.subject === 'AE/AEE Civil';
+
+  const focusRule = isCurrentAffairs
+    ? `CURRENT AFFAIRS RULE: Only facts from the last 6 months (${sixMonthsAgo} to ${dateKey}) relevant to Telangana, India, or govt schemes. If you are NOT sure of a fact, write "verify" instead of guessing.`
+    : isHistory
+      ? 'HISTORY RULE: Focus strictly on Telangana movement, Asaf Jahis, Salar Jung reforms, 1948 police action, 1956 merger, 1969 agitation, 2014 formation, or exact syllabus dynasty dates, names, places, and acts.'
+      : isCivil
+        ? 'CIVIL/TPBO RULE: Give only exam facts (IS codes, standard values, dimensions, rules, Telangana municipal points). If a technical term is unavoidable, explain it in max 5 words inside brackets, like "DPC (stops wall dampness)".'
+        : 'SYLLABUS RULE: Focus strictly on dates, names, places, articles, acts, numbers, and Telangana-specific points.';
+
+  const prompt = [
+    'You are a Telangana PSC coach for ONE aspirant who needs TGPSC Group-II, III, IV, TPBO (G.O. Ms. No. 150) and Telangana AE/AEE Civil.',
+    'Weak areas: Current Affairs and History/Telangana Movement.',
+    `INPUT TOPIC (use ONLY this syllabus topic, never switch or invent a topic): "${item.topic}" (Subject: ${item.subject}, Cycle #${cycle}).`,
+    `Exam Tag: "${item.exam}".`,
+    'STRICT RULES:',
+    '1. Write in simple English (short sentences, 8th-grade level). Final Telegram message MUST be UNDER 1200 characters.',
+    '2. NO hard-word glossary. NO derivations. NO long theory. If a technical term is unavoidable, explain it in max 5 words inside brackets.',
+    '3. Give only exam-relevant facts: dates, names, places, articles, acts, numbers, Telangana-specific points.',
+    `4. ${focusRule}`,
+    '5. Never include topics outside Group-II/III/IV, TPBO or AE Civil syllabus.',
+    'Return ONLY valid JSON (no markdown fences):',
+    '{',
+    `  "topicTitle": "${item.topic.slice(0, 56)}",`,
+    `  "examTag": "${item.exam}",`,
+    '  "keyPoints": ["5 to 7 short ONE-LINE facts (max 64 chars each)"],',
+    '  "memoryHook": "1 line memory trick (max 68 chars)",',
+    '  "mcqs": [',
+    '    {',
+    '      "question": "Short TGPSC-style question (max 88 chars)",',
+    '      "options": ["opt A (max 20 chars)", "opt B", "opt C", "opt D"],',
+    '      "correctIndex": 0,',
+    '      "explanation": "1-line reason (max 52 chars)"',
+    '    }',
+    '  ]',
+    '}',
+    'Counts: 5-7 keyPoints, 1 memoryHook, EXACTLY 3 mcqs with verified correctIndex (0=A, 1=B, 2=C, 3=D).',
+  ].join('\n');
+
+  const res = await fetch('https://generativelanguage.googleapis.com/v1/interactions', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'x-goog-api-key': apiKey,
+    },
+    body: JSON.stringify({
+      model: 'gemini-3.5-flash-lite',
+      input: prompt,
+      generation_config: {
+        temperature: 0.2,
+        thinking_level: 'medium',
+      },
+    }),
+    signal: AbortSignal.timeout(25000),
+  });
+
+  const bodyText = await res.text();
+  if (!res.ok) {
+    throw new Error(`Gemini API HTTP ${res.status}: ${bodyText.slice(0, 260)}`);
+  }
+
+  const parsed = extractJsonObject(extractTextFromInteraction(JSON.parse(bodyText)));
+  const keyPoints = Array.isArray(parsed.keyPoints)
+    ? parsed.keyPoints.map((p) => String(p).replace(/[*_`]/g, '').trim()).filter(Boolean).slice(0, 7)
+    : [];
+  const mcqs = Array.isArray(parsed.mcqs)
+    ? parsed.mcqs
+        .filter((m) => m && m.question && Array.isArray(m.options) && m.options.length === 4)
+        .slice(0, 3)
+        .map((m) => ({
+          question: String(m.question).trim(),
+          options: m.options.map((o) => String(o).trim()),
+          correctIndex: Math.min(3, Math.max(0, Number(m.correctIndex) || 0)),
+          explanation: String(m.explanation || '').trim(),
+        }))
+    : [];
+
+  if (keyPoints.length < 5 || mcqs.length < 3) {
+    throw new Error(`Incomplete capsule returned (points=${keyPoints.length}, mcqs=${mcqs.length}).`);
+  }
+
+  return {
+    topicTitle: String(parsed.topicTitle || item.topic).trim(),
+    examTag: String(parsed.examTag || item.exam).trim(),
+    keyPoints,
+    mcqs,
+    memoryHook: String(parsed.memoryHook || '').trim(),
+  };
+}
+
+function formatCapsuleMessages(cap) {
+  const letters = ['A', 'B', 'C', 'D'];
+  const buildPlain = (kpList, mcqList, trick) => [
+    `TOPIC: ${cap.topicTitle} | EXAM: ${cap.examTag}`,
+    '',
+    'KEY POINTS:',
+    ...kpList.map((pt, i) => `${i + 1}. ${pt}`),
+    '',
+    `MEMORY TRICK: ${trick}`,
+    '',
+    'MCQs:',
+    ...mcqList.flatMap((m, i) => [
+      `Q${i + 1}. ${m.question}`,
+      m.options.map((o, j) => `${letters[j]}) ${o}`).join(' | '),
+      `Ans: ${letters[m.correctIndex]} — ${m.explanation}`,
+    ]),
+  ].join('\n');
+
+  let kpList = cap.keyPoints.slice(0, 7).map((s) => s.slice(0, 78));
+  let trick = cap.memoryHook.slice(0, 82);
+  let mcqList = cap.mcqs.slice(0, 3).map((m) => ({
+    ...m,
+    question: m.question.slice(0, 92),
+    options: m.options.map((o) => o.slice(0, 22)),
+    explanation: m.explanation.slice(0, 58),
+  }));
+
+  let plainMessage = buildPlain(kpList, mcqList, trick);
+  if (plainMessage.length >= 1200 && kpList.length > 5) {
+    kpList = kpList.slice(0, 5);
+    plainMessage = buildPlain(kpList, mcqList, trick);
+  }
+  if (plainMessage.length >= 1200) {
+    kpList = kpList.map((s) => s.slice(0, 58));
+    trick = trick.slice(0, 60);
+    mcqList = mcqList.map((m) => ({
+      ...m,
+      question: m.question.slice(0, 72),
+      options: m.options.map((o) => o.slice(0, 17)),
+      explanation: m.explanation.slice(0, 42),
+    }));
+    plainMessage = buildPlain(kpList, mcqList, trick);
+  }
+  // Final safety hard cap under 1200 chars
+  if (plainMessage.length > 1195) {
+    plainMessage = `${plainMessage.slice(0, 1192)}...`;
+  }
+
+  const htmlMessage = [
+    `<b>TOPIC:</b> ${escapeHtml(cap.topicTitle)} | <b>EXAM:</b> ${escapeHtml(cap.examTag)}`,
+    '',
+    '<b>KEY POINTS:</b>',
+    ...kpList.map((pt, i) => `${i + 1}. ${escapeHtml(pt)}`),
+    '',
+    `<b>MEMORY TRICK:</b> ${escapeHtml(trick)}`,
+    '',
+    '<b>MCQs:</b>',
+    ...mcqList.flatMap((m, i) => [
+      `<b>Q${i + 1}.</b> ${escapeHtml(m.question)}`,
+      m.options.map((o, j) => `${letters[j]}) ${escapeHtml(o)}`).join(' | '),
+      `<tg-spoiler>Ans: <b>${letters[m.correctIndex]}</b> — ${escapeHtml(m.explanation)}</tg-spoiler>`,
+    ]),
+  ].join('\n');
+
+  return { plainMessage, htmlMessage, kpCount: kpList.length, mcqCount: mcqList.length };
+}
+
+async function runStudyCapsuleMode({ apiKey, botToken, chatId, dryRun, writeDry, forceSend, ist }) {
+  const startHourIst = Number.isFinite(Number(process.env.START_HOUR_IST))
+    ? ((Math.round(Number(process.env.START_HOUR_IST)) % 24) + 24) % 24
+    : 5;
+  const hoursPerDay = Number.isFinite(Number(process.env.HOURS_PER_DAY))
+    ? Math.max(1, Math.min(18, Math.round(Number(process.env.HOURS_PER_DAY))))
+    : 18;
+
+  const slotPos = getSlotPosition(ist.hour, startHourIst, hoursPerDay);
+  if (!slotPos && !forceSend && !dryRun) {
+    console.log(`Outside active IST window (${ist.label}). Skipping.`);
     return;
   }
 
-  await telegram('sendPoll', {
-    chat_id: TELEGRAM_CHAT_ID,
-    question,
-    options,
-    type: 'quiz',
-    correct_option_id: quiz.correct_option_id,
-    explanation,
-    is_anonymous: false,
+  if (!apiKey) {
+    throw new Error('Missing GEMINI_API_KEY secret (required for study_capsule mode).');
+  }
+
+  const state = loadCoveredState();
+  const { topic, nextCycle, wrapped } = selectNextSyllabusTopic(state);
+  const weakCount = state.syllabus.filter((t) => t.isWeakArea).length;
+  console.log(
+    `Selected syllabus topic [${topic.id}] "${topic.topic}" (${topic.subject} · ${topic.exam}) | Cycle ${nextCycle}${wrapped ? ' (new cycle)' : ''} | Weak-area weight: ${weakCount}/${state.syllabus.length} (${Math.round((weakCount / state.syllabus.length) * 100)}%)`
+  );
+
+  const cap = await generateStudyCapsule({
+    apiKey,
+    item: topic,
+    dateKey: ist.dateKey,
+    cycle: nextCycle,
   });
+
+  const { plainMessage, htmlMessage, kpCount, mcqCount } = formatCapsuleMessages(cap);
+
+  if (dryRun) {
+    console.log(`=== DRY RUN CAPSULE (${plainMessage.length} chars) ===`);
+    console.log(plainMessage);
+    console.log(`DRY RUN OK: len=${plainMessage.length} (<1200=${plainMessage.length < 1200}), points=${kpCount}, mcqs=${mcqCount}`);
+    if (!writeDry) return;
+  } else {
+    await telegramCall(botToken, 'sendMessage', {
+      chat_id: chatId,
+      text: htmlMessage,
+      parse_mode: 'HTML',
+      disable_web_page_preview: true,
+    });
+    console.log(`Sent capsule [${topic.id}] "${cap.topicTitle}" (${plainMessage.length} chars) to Telegram.`);
+  }
+
+  // Record sent topic in covered_topics.json so topics never repeat until cycle ends
+  const nowIso = new Date().toISOString();
+  const existingIdx = state.covered.findIndex((c) => c.id === topic.id && Number(c.cycle || 1) === nextCycle);
+  const entry = {
+    id: topic.id,
+    topic: topic.topic,
+    subject: topic.subject,
+    exam: topic.exam,
+    examTags: topic.examTags || [topic.exam],
+    isWeakArea: Boolean(topic.isWeakArea),
+    status: existingIdx >= 0 ? state.covered[existingIdx].status : 'Sent',
+    sentAt: nowIso,
+    cycle: nextCycle,
+    revisedAt: existingIdx >= 0 ? state.covered[existingIdx].revisedAt || null : null,
+    masteredAt: existingIdx >= 0 ? state.covered[existingIdx].masteredAt || null : null,
+    messagePreview: plainMessage.slice(0, 420),
+  };
+
+  if (existingIdx >= 0) {
+    state.covered[existingIdx] = entry;
+  } else {
+    state.covered.push(entry);
+  }
+  state.cycle = nextCycle;
+  state.lastUpdated = nowIso;
+  state.totalTopics = state.syllabus.length;
+  state.weakAreaWeightPct = Math.round((weakCount / state.syllabus.length) * 100);
+  writeJsonAtomic(COVERED_FILE, state);
+  console.log(`Updated covered_topics.json (cycle=${state.cycle}, covered=${state.covered.length}/${state.syllabus.length}).`);
+}
+
+// ---------------------------------------------------------------------------
+// MODE 2: DAILY 7:30 AM IST PLAIN-HTTP JOB ALERT (ZERO GEMINI CALLS)
+// ---------------------------------------------------------------------------
+const NOISE_TITLE_RE = /^(home|about(\s+us)?|contact(\s+us)?|login|sign\s*in|register|skip\s+to|sitemap|disclaimer|privacy|terms|copyright|feedback|faq|help|read\s+more|click\s+here|view\s+all|more|back|next|prev|previous|archive|gallery|tenders?|rti|accessibility|screen\s+reader|hindi|english|telugu|search)$/i;
+const RECRUITMENT_ACTION_RE = /\b(notification|recruitment|recruit|vacancy|vacancies|advt|advertisement|direct\s+recruitment|post|posts|exam|examination|apply\s+online|web\s+note|corrigendum|schedule|calendar|short\s+notice|job|jobs|opening|openings|selection)\b/i;
+const TARGET_ROLE_RE = /\b(civil|a\.?e\.?|a\.?e\.?e\.?|tpbo|overseer|town\s+planning|diploma|engineer|engineering|j\.?e\.?|group[\s-]*(i|ii|iii|iv|1|2|3|4)|degree|graduate|ntpc|cgl|chsl|s\.?i\.?|sub[\s-]*inspector|constable|clerk|p\.?o\.?|probationary|municipal|ward\s+officer|junior\s+assistant|senior\s+assistant|ese|cse|capf|cds|technical|assistant)\b/i;
+
+function makeNotifId(site, title, url) {
+  const norm = `${site}|${title.toLowerCase().replace(/\s+/g, ' ').trim()}|${url.toLowerCase().trim()}`;
+  return crypto.createHash('sha256').update(norm).digest('hex').slice(0, 16);
+}
+
+function extractFieldVacancies(text) {
+  const m = text.match(/\b(\d{1,5})\s*(?:vacancies|vacancy|posts?|openings?|seats?)\b/i);
+  return m ? `${m[1]} posts` : 'VERIFY ON OFFICIAL PDF';
+}
+
+function extractFieldLastDate(text) {
+  const m = text.match(/(?:last\s+date|closing\s+date|apply\s+(?:by|till|upto|before)|deadline)[^0-9]{0,20}(\d{1,2}[\/\-.]\d{1,2}[\/\-.]\d{2,4}|\d{1,2}\s+[A-Za-z]{3,9}\s+\d{2,4})/i);
+  if (m) return m[1].trim();
+  return 'VERIFY ON OFFICIAL PDF';
+}
+
+function inferQualification(text) {
+  const lower = text.toLowerCase();
+  const tags = [];
+  if (/\b(b\.?\s*tech|b\.?\s*e\.?|engineering\s+services|civil\s+eng|ae\b|aee\b|assistant\s+engineer)\b/i.test(lower)) {
+    tags.push('B.Tech Civil / AE / AEE');
+  }
+  if (/\b(diploma|tpbo|overseer|junior\s+engineer|je\b)\b/i.test(lower)) {
+    tags.push('Diploma Civil');
+  }
+  if (/\b(group[\s-]*(i|ii|iii|iv|1|2|3|4)|cgl|ntpc|ibps|clerk|po\b|si\b|sub[\s-]*inspector|degree|graduate|cse|capf|ward\s+officer)\b/i.test(lower)) {
+    tags.push('Any Degree');
+  }
+  if (tags.length === 0) return 'VERIFY ON OFFICIAL PDF';
+  return [...new Set(tags)].join(' / ');
+}
+
+function parseHtmlNotifications(html, baseUrl, portal) {
+  const found = [];
+  const seenLocal = new Set();
+  const anchorRe = /<a\b[^>]*href\s*=\s*(?:"([^"]+)"|'([^']+)'|([^\s>]+))[^>]*>([\s\S]*?)<\/a>/gi;
+  let match;
+  while ((match = anchorRe.exec(html)) !== null) {
+    const rawHref = (match[1] || match[2] || match[3] || '').trim();
+    const rawText = stripTags(match[4]);
+    if (!rawText || rawText.length < 14 || rawText.length > 260) continue;
+    if (NOISE_TITLE_RE.test(rawText)) continue;
+    if (!rawHref || /^(javascript:|mailto:|tel:|#)/i.test(rawHref)) continue;
+
+    // Look at nearby text window (row/list item context) for vacancies & dates
+    const winStart = Math.max(0, match.index - 80);
+    const winEnd = Math.min(html.length, match.index + match[0].length + 220);
+    const context = stripTags(html.slice(winStart, winEnd));
+
+    const combined = `${rawText} ${context}`;
+    if (!RECRUITMENT_ACTION_RE.test(rawText)) continue;
+    if (!TARGET_ROLE_RE.test(combined)) continue;
+
+    let absUrl = baseUrl;
+    try {
+      absUrl = new URL(rawHref, baseUrl).toString();
+    } catch {
+      continue;
+    }
+    const id = makeNotifId(portal.key, rawText, absUrl);
+    if (seenLocal.has(id)) continue;
+    seenLocal.add(id);
+
+    found.push({
+      id,
+      site: portal.key,
+      department: portal.department,
+      title: rawText.slice(0, 180),
+      vacancies: extractFieldVacancies(combined),
+      lastDate: extractFieldLastDate(combined),
+      qualification: inferQualification(combined),
+      url: absUrl,
+    });
+  }
+  return found;
+}
+
+function parseJsonNotifications(jsonText, baseUrl, portal) {
+  try {
+    const payload = JSON.parse(jsonText);
+    const rows = Array.isArray(payload?.data) ? payload.data : Array.isArray(payload) ? payload : [];
+    const found = [];
+    for (const row of rows) {
+      const rawTitle = decodeEntities(String(row?.headline || row?.title || row?.name || row?.content || ''));
+      if (!rawTitle || rawTitle.length < 10) continue;
+      if (!RECRUITMENT_ACTION_RE.test(rawTitle) && !TARGET_ROLE_RE.test(rawTitle)) continue;
+      if (!TARGET_ROLE_RE.test(rawTitle) && !/notification|exam|recruitment|advt/i.test(rawTitle)) continue;
+
+      const rel = String(row?.attachments?.[0]?.filePath || row?.url || row?.link || '');
+      let absUrl = baseUrl;
+      if (rel) {
+        try {
+          absUrl = new URL(rel, 'https://ssc.gov.in').toString();
+        } catch {
+          absUrl = 'https://ssc.gov.in';
+        }
+      }
+      const id = makeNotifId(portal.key, rawTitle, absUrl);
+      found.push({
+        id,
+        site: portal.key,
+        department: portal.department,
+        title: rawTitle.slice(0, 180),
+        vacancies: extractFieldVacancies(rawTitle),
+        lastDate: extractFieldLastDate(rawTitle),
+        qualification: inferQualification(rawTitle),
+        url: absUrl,
+      });
+    }
+    return found;
+  } catch {
+    return [];
+  }
+}
+
+async function fetchPortalWithFallback(portal) {
+  const errors = [];
+  for (const url of portal.urls) {
+    try {
+      const res = await fetch(url, {
+        method: 'GET',
+        redirect: 'follow',
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (compatible; SankalpPrepJobAlert/1.0; +https://github.com)',
+          'Accept': 'text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8',
+          'Accept-Language': 'en-IN,en;q=0.9',
+        },
+        signal: AbortSignal.timeout(12000),
+      });
+      if (!res.ok) {
+        errors.push(`HTTP ${res.status}`);
+        continue;
+      }
+      const contentType = res.headers.get('content-type') || '';
+      const body = await res.text();
+      if (!body || body.length < 40) {
+        errors.push('empty response');
+        continue;
+      }
+      const items = contentType.includes('application/json') || body.trim().startsWith('{')
+        ? parseJsonNotifications(body, url, portal)
+        : parseHtmlNotifications(body, url, portal);
+      return { ok: true, site: portal.key, fetchedUrl: url, items };
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : String(err);
+      const cause = err && typeof err === 'object' && 'cause' in err && err.cause?.code ? ` (${err.cause.code})` : '';
+      errors.push(`${msg.slice(0, 60)}${cause}`);
+    }
+  }
+  return { ok: false, site: portal.key, error: errors[0] || 'connection failed', items: [] };
+}
+
+function formatJobAlertText({ ist, checkedSites, failedSites, newItems }) {
+  const plainLines = [
+    `SankalpPrep · Daily Govt Job Alert (${ist.dateKey} · 07:30 AM IST)`,
+    'Filter: B.Tech Civil | AE/AEE | Diploma Civil | Any Degree',
+    '',
+  ];
+
+  const htmlLines = [
+    `<b>SankalpPrep · Daily Govt Job Alert</b>`,
+    `<i>${escapeHtml(ist.dateKey)} · 07:30 AM IST · B.Tech Civil | AE/AEE | Diploma Civil | Any Degree</i>`,
+    '',
+  ];
+
+  if (newItems.length === 0) {
+    const noNewLine = `No new notification today. Checked: ${checkedSites.join(', ')}`;
+    plainLines.push(noNewLine);
+    htmlLines.push(escapeHtml(noNewLine));
+  } else {
+    plainLines.push(`Found ${newItems.length} NEW matching notification(s):`, '');
+    htmlLines.push(`<b>Found ${newItems.length} NEW matching notification(s):</b>`, '');
+
+    const shown = newItems.slice(0, 10);
+    shown.forEach((item, idx) => {
+      plainLines.push(
+        `${idx + 1}. Post: ${item.title}`,
+        `   Dept: ${item.department}`,
+        `   Vacancies: ${item.vacancies}`,
+        `   Last Date: ${item.lastDate}`,
+        `   Qualification: ${item.qualification}`,
+        `   Link: ${item.url}`,
+        ''
+      );
+      htmlLines.push(
+        `${idx + 1}. <b>Post:</b> ${escapeHtml(item.title)}`,
+        `   Dept: ${escapeHtml(item.department)}`,
+        `   Vacancies: ${escapeHtml(item.vacancies)} | Last Date: ${escapeHtml(item.lastDate)}`,
+        `   Qualification: ${escapeHtml(item.qualification)}`,
+        `   <a href="${escapeHtml(item.url)}">Official link</a>`,
+        ''
+      );
+    });
+    if (newItems.length > shown.length) {
+      plainLines.push(`(+${newItems.length - shown.length} more saved to seen_notifications.json)`);
+      htmlLines.push(`<i>(+${newItems.length - shown.length} more saved to seen_notifications.json)</i>`);
+    }
+    plainLines.push(`Checked: ${checkedSites.join(', ')}`);
+    htmlLines.push(`<i>Checked: ${escapeHtml(checkedSites.join(', '))}</i>`);
+  }
+
+  if (failedSites.length > 0) {
+    const failSummary = failedSites.map((f) => `${f.site} (${f.error})`).join('; ');
+    plainLines.push('', `Failed to load: ${failSummary}`);
+    htmlLines.push('', `<b>Failed to load:</b> ${escapeHtml(failSummary)}`);
+  }
+
+  return {
+    plainMessage: plainLines.join('\n').trim(),
+    htmlMessage: htmlLines.join('\n').trim(),
+  };
+}
+
+async function runJobAlertMode({ botToken, chatId, dryRun, writeDry, ist }) {
+  console.log(`Running plain-HTTP Daily Govt Job Alert (${ist.dateKey} · ${ist.label}) — ZERO Gemini calls...`);
+  const seenState = readJsonSafe(SEEN_FILE, {
+    lastCheckedAt: null,
+    lastStatus: null,
+    lastFailedSites: [],
+    checkedSites: OFFICIAL_PORTALS.map((p) => p.key),
+    seen: [],
+  });
+  const seenArr = Array.isArray(seenState.seen) ? seenState.seen : [];
+  const seenIds = new Set(seenArr.map((x) => x.id));
+
+  const results = await Promise.all(OFFICIAL_PORTALS.map((portal) => fetchPortalWithFallback(portal)));
+  const checkedSites = OFFICIAL_PORTALS.map((p) => p.key);
+  const failedSites = results.filter((r) => !r.ok).map((r) => ({ site: r.site, error: r.error }));
+
+  const newItems = [];
+  const newlyAddedIds = new Set();
+  for (const r of results) {
+    if (!r.ok) continue;
+    for (const item of r.items) {
+      if (seenIds.has(item.id) || newlyAddedIds.has(item.id)) continue;
+      newlyAddedIds.add(item.id);
+      newItems.push(item);
+    }
+  }
+
+  const { plainMessage, htmlMessage } = formatJobAlertText({
+    ist,
+    checkedSites,
+    failedSites,
+    newItems,
+  });
+
+  if (dryRun) {
+    console.log('=== DRY RUN JOB ALERT ===');
+    console.log(plainMessage);
+    console.log(`DRY RUN OK (JOB ALERT): ok=${results.length - failedSites.length}/${results.length}, failed=${failedSites.length}, newItems=${newItems.length}`);
+    if (!writeDry) return;
+  } else {
+    // Telegram hard cap is 4096 chars per message
+    const safeHtml = htmlMessage.length > 4000 ? `${htmlMessage.slice(0, 3990)}...` : htmlMessage;
+    await telegramCall(botToken, 'sendMessage', {
+      chat_id: chatId,
+      text: safeHtml,
+      parse_mode: 'HTML',
+      disable_web_page_preview: true,
+    });
+    console.log(`Sent Job Alert (new=${newItems.length}, failed=${failedSites.length}/${results.length}) to Telegram.`);
+  }
+
+  const nowIso = new Date().toISOString();
+  const nextSeen = [
+    ...seenArr,
+    ...newItems.map((item) => ({ ...item, firstSeenAt: nowIso })),
+  ].slice(-500);
+
+  writeJsonAtomic(SEEN_FILE, {
+    lastCheckedAt: nowIso,
+    lastStatus: newItems.length > 0 ? `Sent ${newItems.length} new notice(s)` : 'No new notification today',
+    lastFailedSites: failedSites,
+    checkedSites,
+    seen: nextSeen,
+  });
+  console.log(`Updated seen_notifications.json (total seen=${nextSeen.length}).`);
 }
 
 async function main() {
-  const now = istNow();
-  const startHour = Number(START_HOUR_IST);
-  const hoursPerDay = Number(HOURS_PER_DAY);
-  const endHour = startHour + hoursPerDay - 1;
-  const slotLabel = `${String(now.hour).padStart(2, '0')}:${String(now.minute).padStart(2, '0')}`;
+  const geminiKey = process.env.GEMINI_API_KEY?.trim() || '';
+  const botToken = process.env.TELEGRAM_BOT_TOKEN?.trim() || '';
+  const chatId = process.env.TELEGRAM_CHAT_ID?.trim() || '';
+  const forceSend = process.env.FORCE_SEND === '1' || process.env.FORCE_SEND === 'true';
+  const dryRun = process.env.DRY_RUN === '1' || process.env.DRY_RUN === 'true';
+  const writeDry = process.env.WRITE_DRY === '1' || process.env.WRITE_DRY === 'true';
+  const jobAlertMode = process.env.JOB_ALERT_MODE === '1' || process.env.JOB_ALERT_MODE === 'true';
 
-  if (FORCE_SEND !== '1' && (now.hour < startHour || now.hour > endHour)) {
-    console.log(`Outside the ${startHour}:00-${endHour}:00 IST study window (${slotLabel} IST); skipping.`);
-    return;
+  if (!dryRun && (!botToken || !chatId)) {
+    throw new Error('Missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID secret.');
   }
 
-  const daySeed = now.year * 372 + now.month * 31 + now.day;
-  const topic = TOPICS[(daySeed + now.hour) % TOPICS.length];
-  const study = await generateStudy(topic, slotLabel);
-
-  await sendStudyMessage(study, slotLabel);
-  await sendQuiz(study.quizzes[0], 1);
-  await sendQuiz(study.quizzes[1], 2);
-  console.log(`Sent study alert and 2 quiz polls for ${slotLabel} IST: ${study.topic}`);
+  const ist = getIstClock();
+  if (jobAlertMode) {
+    await runJobAlertMode({ botToken, chatId, dryRun, writeDry, ist });
+    return;
+  }
+  await runStudyCapsuleMode({ apiKey: geminiKey, botToken, chatId, dryRun, writeDry, forceSend, ist });
 }
 
-main().catch((error) => {
-  console.error(error?.message ?? error);
-  process.exitCode = 1;
+main().catch((err) => {
+  console.error('Hourly Telegram Bot failed:', err instanceof Error ? err.message : err);
+  process.exit(1);
 });
