@@ -63,4 +63,13 @@ jobs:
           START_HOUR_IST: '5'
           HOURS_PER_DAY: '18'
           FORCE_SEND: ${{ github.event_name == 'workflow_dispatch' && inputs.force_send == 'true' && '1' || '0' }}
-        run: node scripts/hourly-telegram-bot.mjs
+        
+        run: |
+          for i in 1 2 3; do
+            node scripts/hourly-telegram-bot.mjs 2>&1 | tee /tmp/bot.log
+            test "${PIPESTATUS[0]}" -eq 0 && exit 0
+            grep -Eq 'JSON|Gemini' /tmp/bot.log || exit 1
+            echo "Invalid Gemini JSON; retrying..."
+            sleep 5
+          done
+          exit 1
