@@ -1,0 +1,40 @@
+name: SankalpPrep Hourly Telegram Alerts
+
+on:
+  schedule:
+    - cron: '30 23 * * *'
+    - cron: '30 0-16 * * *'
+  workflow_dispatch:
+    inputs:
+      force_send:
+        description: 'Send now'
+        required: false
+        default: 'true'
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  send-hourly-capsule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate and send study content
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          EXAM_NAME: 'TGPSC AEE / SSC JE Civil'
+          START_HOUR_IST: '5'
+          HOURS_PER_DAY: '18'
+          FORCE_SEND: ${{ github.event_name == 'workflow_dispatch' && inputs.force_send == 'true' && '1' || '0' }}
+        run: node scripts/hourly-telegram-bot.mjs
