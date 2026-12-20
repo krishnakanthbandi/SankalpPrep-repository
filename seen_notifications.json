@@ -1,7 +1,32 @@
 {
-  "lastCheckedAt": null,
-  "lastStatus": null,
-  "lastFailedSites": [],
+  "lastCheckedAt": "2026-12-20T18:24:41.145Z",
+  "lastStatus": "Sent 1 new notice(s)",
+  "lastFailedSites": [
+    {
+      "site": "tgpsc.gov.in",
+      "error": "HTTP 403"
+    },
+    {
+      "site": "cdma.telangana.gov.in",
+      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+    },
+    {
+      "site": "tgslprb.in",
+      "error": "fetch failed (ENOTFOUND)"
+    },
+    {
+      "site": "ssc.gov.in",
+      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+    },
+    {
+      "site": "upsc.gov.in",
+      "error": "HTTP 403"
+    },
+    {
+      "site": "rrbcdg.gov.in",
+      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+    }
+  ],
   "checkedSites": [
     "tgpsc.gov.in",
     "cdma.telangana.gov.in",
@@ -11,5 +36,17 @@
     "ibps.in",
     "rrbcdg.gov.in"
   ],
-  "seen": []
+  "seen": [
+    {
+      "id": "ea2e6ab4a5069715",
+      "site": "ibps.in",
+      "department": "IBPS",
+      "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+      "vacancies": "VERIFY ON OFFICIAL PDF",
+      "lastDate": "VERIFY ON OFFICIAL PDF",
+      "qualification": "B.Tech Civil / AE / AEE",
+      "url": "https://ibpsreg.ibps.in/dpaaaesep26/",
+      "firstSeenAt": "2026-12-20T18:24:41.145Z"
+    }
+  ]
 }
