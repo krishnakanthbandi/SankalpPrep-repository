@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-21T11:51:16.701Z",
+  "lastUpdated": "2026-12-21T12:51:31.624Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -652,6 +652,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1969 Telangana Agitation, Mulki Rules & Six-Point Formul | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Mulki rules protect local jobs for T-people since Nizam era.\n2. 1969 agitation started for job & funds violation in T-region.\n3. Ravindranath started a fast-unto-death in Khammam in Jan 1969.\n4. Prime Minister Indira Gandhi announced 8-point plan in April 1969.\n5. Marri Chenna Reddy launched Telangana Praja Samithi (TPS) "
+    },
+    {
+      "id": "tp_03",
+      "topic": "Foundations, Plinth, DPC & Damp-Proofing Basics",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-21T12:51:31.624Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Foundations, Plinth, DPC & Damp-Proofing Basics | EXAM: TPBO/AE\n\nKEY POINTS:\n1. Foundation transfers dead and live loads safely to soil.\n2. Plinth level is kept 450 mm above ground level usually.\n3. DPC (Damp Proof Course) stops moisture rising up walls.\n4. IS 3060 guides selection of damp-proofing materials.\n5. Bitumen felt is commonly used as a flexible DPC layer.\n6. Minimum thickness of concrete DPC is gene"
     }
   ]
 }
