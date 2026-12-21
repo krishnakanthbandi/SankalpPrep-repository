@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-21T01:52:00.045Z",
+  "lastUpdated": "2026-12-21T02:30:01.964Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -450,6 +450,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Indian Constitution: Preamble, Fundamental Rights & DPSP | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Preamble adopted on Nov 26, 1949 by Constituent Assembly.\n2. 42nd Amendment 1976 added Socialist, Secular, Integrity.\n3. Fundamental Rights borrowed from USA, Part III, Articles 12-35.\n4. Right to Property removed by 44th Amendment Act 1978.\n5. DPSP borrowed from Ireland, Part IV, Articles 36-51.\n6. Article 32 is "
+    },
+    {
+      "id": "ca_02",
+      "topic": "Telangana State Budget, Economy & Major Policy Updates",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-21T02:30:01.964Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana State Budget, Economy & Major Policy Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. TS Govt allocated major funds for Mahalakshmi free bus scheme.\n2. Rythu Bharosa provides investment support to farmers annually.\n3. Indiramma Indlu scheme focuses on building houses for poor.\n4. TS economy growth rate crossed national average recently.\n5. Special funds allotted for Musi river rejuvenation project.\n\n"
     }
   ]
 }
