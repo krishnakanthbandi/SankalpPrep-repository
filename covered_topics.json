@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-21T17:55:42.845Z",
+  "lastUpdated": "2026-12-21T23:55:44.055Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -705,6 +705,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Parliament, State Legislature & 73rd/74th Local Bodies | EXAM: G2/G3/G4/TPBO\n\nKEY POINTS:\n1. Article 79: Parliament has Lok Sabha, Rajya Sabha & President.\n2. Article 168: State Legislature has Assembly & Council (if any).\n3. Telangana Legislative Council has 40 members.\n4. 73rd Amendment (1992) added Part IX for Rural Panchayats.\n5. 74th Amendment (1992) added Part IX-A for Urban Municipalities.\n6. Article 24"
+    },
+    {
+      "id": "ca_05",
+      "topic": "ISRO Missions, Science, Defence & Climate Updates",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-21T23:55:44.055Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: ISRO Missions, Science, Defence & Climate Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Skyroot Aerospace is based in Hyderabad, Telangana.\n2. NISAR is a joint Earth-imaging radar by NASA & ISRO.\n3. INSAT-3DS was launched by GSLV-F14 for weather studies.\n4. India tested Agni-5 missile with MIRV technology.\n5. Gaganyaan mission aims to send humans to space.\n\nMEMORY TRICK: Skyroot (Hyd) rockets high, NISAR ma"
     }
   ]
 }
