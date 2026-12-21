@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-21T02:30:01.964Z",
+  "lastUpdated": "2026-12-21T03:51:30.403Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -470,6 +470,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Telangana State Budget, Economy & Major Policy Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. TS Govt allocated major funds for Mahalakshmi free bus scheme.\n2. Rythu Bharosa provides investment support to farmers annually.\n3. Indiramma Indlu scheme focuses on building houses for poor.\n4. TS economy growth rate crossed national average recently.\n5. Special funds allotted for Musi river rejuvenation project.\n\n"
+    },
+    {
+      "id": "ae_01",
+      "topic": "Cement, Bricks, Timber & Concrete Tech (IS 456 Basics)",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-21T03:51:30.403Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Cement, Bricks, Timber & Concrete Tech (IS 456 Basics) | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 456:2000 is the main code for plain and reinforced concrete.\n2. Standard brick size is 19x9x9 cm (without mortar).\n3. Initial setting time of OPC cement is minimum 30 minutes.\n4. Final setting time of OPC cement is maximum 10 hours.\n5. M20 grade concrete has a nominal mix ratio of 1:1.5:3.\n6. Concrete curing must be done "
     }
   ]
 }
