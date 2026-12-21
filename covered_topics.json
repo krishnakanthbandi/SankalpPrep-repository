@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-21T08:54:11.378Z",
+  "lastUpdated": "2026-12-21T09:51:07.960Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -594,6 +594,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Strength of Materials: Stress, Strain, SFD & BMD Basics | EXAM: AE\n\nKEY POINTS:\n1. Stress is internal resistance (force per unit area).\n2. Strain is deformation ratio (change in length to original).\n3. Hooke's law says stress is proportional to strain.\n4. Young's modulus (stress to strain ratio) unit is MPa.\n5. SFD (Shear Force Diagram) shows internal sliding forces.\n6. BMD (Bending Moment Diagram) shows inter"
+    },
+    {
+      "id": "ge_01",
+      "topic": "Telangana Geography: Districts, Rivers, Soils & Forests",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-21T09:51:07.960Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana Geography: Districts, Rivers, Soils & Forests | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Telangana has 33 districts as of current reorganization.\n2. Godavari and Krishna are the two major river basins.\n3. Red soils (Chalka and Dubba) cover most of the state.\n4. Bhadradri Kothagudem has the largest forest cover area.\n5. The state symbol tree is Jammi Chettu (Prosopis cineraria).\n6. Nagarjuna Sagar proje"
     }
   ]
 }
