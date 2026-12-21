@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-20T23:52:21.516Z",
+  "lastUpdated": "2026-12-21T00:51:33.648Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -413,6 +413,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Asaf Jahis (Nizams) & Salar Jung Reforms | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Nizam-ul-Mulk founded Asaf Jahi dynasty in Hyderabad in 1724.\n2. Salar Jung I was Prime Minister from 1853 to 1883.\n3. Salar Jung divided Hyderabad state into 5 districts (Subas).\n4. He introduced paper currency and postal system in Hyderabad.\n5. Salar Jung abolished the oppressive revenue farming system.\n6. He set up Anglo-Vernacular sc"
+    },
+    {
+      "id": "tp_01",
+      "topic": "Engineering Drawing, Scales, Lines & IS Symbols",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-21T00:51:33.648Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Engineering Drawing, Scales, Lines & IS Symbols | EXAM: TPBO/AE\n\nKEY POINTS:\n1. SP 46:2003 is the BIS code for Engineering Drawing practice.\n2. R.F. (Representative Factor) = Drawing Size / Actual Size.\n3. Continuous thick line is used for visible outlines.\n4. Dashed narrow lines show hidden edges or boundaries.\n5. First-angle projection places the object before planes.\n6. Third-angle projection puts the plane"
     }
   ]
 }
