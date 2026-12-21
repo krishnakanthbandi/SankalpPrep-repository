@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-21T06:53:21.084Z",
+  "lastUpdated": "2026-12-21T07:51:22.766Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -560,6 +560,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Brick Bonds, Stone Masonry & Mortar Ratios | EXAM: TPBO/AE\n\nKEY POINTS:\n1. English bond uses alternate headers and stretchers.\n2. Flemish bond has alternate header/stretcher per row.\n3. Standard nominal brick size with mortar is 20x10x10cm.\n4. Ashlar masonry uses finely dressed stone blocks.\n5. Rubble masonry uses undressed or roughly dressed stones.\n6. General cement mortar ratio for brickwork is 1:6.\n\nMEMORY"
+    },
+    {
+      "id": "hm_03",
+      "topic": "1956 Merger, SRC Report & Gentlemen's Agreement",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-21T07:51:22.766Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: 1956 Merger, SRC Report & Gentlemen's Agreement | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. SRC (States Reorganization Commission) formed in 1953.\n2. SRC opposed immediate merger of Telangana with Andhra.\n3. Gentlemen's Agreement signed on Feb 20, 1956.\n4. Key leaders: Burgula, B. Gopala Reddy, K.V. Ranga Reddy.\n5. State of Andhra Pradesh formed on Nov 1, 1956.\n6. Safeguards provided for Telangana jobs and education.\n\nME"
     }
   ]
 }
