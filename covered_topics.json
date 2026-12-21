@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-21T06:02:04.458Z",
+  "lastUpdated": "2026-12-21T06:53:21.084Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -543,6 +543,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: National Schemes, New Acts, Bills & Cabinet Decisions | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Union Cabinet approved 12 new industrial smart cities.\n2. PM E-Drive scheme launched with ₹10,900 cr for EVs.\n3. Telangana launched Indiramma Indlu housing scheme.\n4. New criminal laws (BNS) replaced IPC nationwide.\n5. Cabinet approved Viksit Bharat 2047 roadmap goals.\n\nMEMORY TRICK: INDustry, E-Drive, Indiramma & BN"
+    },
+    {
+      "id": "tp_02",
+      "topic": "Brick Bonds, Stone Masonry & Mortar Ratios",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-21T06:53:21.084Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Brick Bonds, Stone Masonry & Mortar Ratios | EXAM: TPBO/AE\n\nKEY POINTS:\n1. English bond uses alternate headers and stretchers.\n2. Flemish bond has alternate header/stretcher per row.\n3. Standard nominal brick size with mortar is 20x10x10cm.\n4. Ashlar masonry uses finely dressed stone blocks.\n5. Rubble masonry uses undressed or roughly dressed stones.\n6. General cement mortar ratio for brickwork is 1:6.\n\nMEMORY"
     }
   ]
 }
