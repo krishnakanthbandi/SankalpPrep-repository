@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-21T03:51:30.403Z",
+  "lastUpdated": "2026-12-21T04:51:42.266Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -487,6 +487,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Cement, Bricks, Timber & Concrete Tech (IS 456 Basics) | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 456:2000 is the main code for plain and reinforced concrete.\n2. Standard brick size is 19x9x9 cm (without mortar).\n3. Initial setting time of OPC cement is minimum 30 minutes.\n4. Final setting time of OPC cement is maximum 10 hours.\n5. M20 grade concrete has a nominal mix ratio of 1:1.5:3.\n6. Concrete curing must be done "
+    },
+    {
+      "id": "hm_02",
+      "topic": "1948 Police Action (Operation Polo) & End of Nizam Rule",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-21T04:51:42.266Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: 1948 Police Action (Operation Polo) & End of Nizam Rule | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Operation Polo started on September 13, 1948.\n2. Led by Major General J.N. Chaudhuri.\n3. Last Nizam Mir Osman Ali Khan surrendered.\n4. Hyderabad state merged with Indian Union.\n5. M.K. Vellodi became the first Chief Minister.\n6. Razakars (private militia) were defeated.\n\nMEMORY TRICK: Polo in Sept 48: Chaudhuri defeated Ra"
     }
   ]
 }
