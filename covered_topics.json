@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-21T12:51:31.624Z",
+  "lastUpdated": "2026-12-21T13:54:01.426Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -669,6 +669,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Foundations, Plinth, DPC & Damp-Proofing Basics | EXAM: TPBO/AE\n\nKEY POINTS:\n1. Foundation transfers dead and live loads safely to soil.\n2. Plinth level is kept 450 mm above ground level usually.\n3. DPC (Damp Proof Course) stops moisture rising up walls.\n4. IS 3060 guides selection of damp-proofing materials.\n5. Bitumen felt is commonly used as a flexible DPC layer.\n6. Minimum thickness of concrete DPC is gene"
+    },
+    {
+      "id": "ae_03",
+      "topic": "Surveying & Levelling: Chain, Compass, Benchmarks & Contours",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-21T13:54:01.426Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Surveying & Levelling: Chain, Compass, Benchmarks & Cont | EXAM: AE/TPBO\n\nKEY POINTS:\n1. Metric chain length is 20m (100 links) or 30m (150 links).\n2. Tally is fixed every 10m in a metric chain for fast reading.\n3. Prismatic compass reads Whole Circle Bearing (0 to 360 deg).\n4. Benchmarks (known elevation points) use GTS (Great Trig Survey).\n5. Contours are imaginary lines joining points of equal elevation.\n6."
     }
   ]
 }
