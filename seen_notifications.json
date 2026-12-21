@@ -1,6 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-20T18:24:41.145Z",
-  "lastStatus": "Sent 1 new notice(s)",
+  "lastCheckedAt": "2026-12-21T07:59:12.778Z",
+  "lastStatus": "No new notification today",
   "lastFailedSites": [
     {
       "site": "tgpsc.gov.in",
@@ -8,7 +8,7 @@
     },
     {
       "site": "cdma.telangana.gov.in",
-      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "error": "fetch failed (EAI_AGAIN)"
     },
     {
       "site": "tgslprb.in",
