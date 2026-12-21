@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-21T05:51:55.904Z",
+  "lastUpdated": "2026-12-21T06:02:04.458Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -523,6 +523,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Indian Economy: RBI, Repo Rate, Inflation & Union Budget | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. RBI set up on April 1, 1935, under RBI Act 1934.\n2. RBI Headquarters moved to Mumbai in 1937.\n3. Repo rate is the rate at which RBI lends to banks.\n4. Inflation is measured by CPI (Consumer Price Index).\n5. Union Budget presented on Feb 1 every year.\n6. First RBI Governor was Osborne Smith.\n\nMEMORY TRICK: RBI = 1935 Mumba"
+    },
+    {
+      "id": "ca_03",
+      "topic": "National Schemes, New Acts, Bills & Cabinet Decisions",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-21T06:02:04.458Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: National Schemes, New Acts, Bills & Cabinet Decisions | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Union Cabinet approved 12 new industrial smart cities.\n2. PM E-Drive scheme launched with ₹10,900 cr for EVs.\n3. Telangana launched Indiramma Indlu housing scheme.\n4. New criminal laws (BNS) replaced IPC nationwide.\n5. Cabinet approved Viksit Bharat 2047 roadmap goals.\n\nMEMORY TRICK: INDustry, E-Drive, Indiramma & BN"
     }
   ]
 }
