@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-21T00:51:33.648Z",
+  "lastUpdated": "2026-12-21T01:52:00.045Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -430,6 +430,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Engineering Drawing, Scales, Lines & IS Symbols | EXAM: TPBO/AE\n\nKEY POINTS:\n1. SP 46:2003 is the BIS code for Engineering Drawing practice.\n2. R.F. (Representative Factor) = Drawing Size / Actual Size.\n3. Continuous thick line is used for visible outlines.\n4. Dashed narrow lines show hidden edges or boundaries.\n5. First-angle projection places the object before planes.\n6. Third-angle projection puts the plane"
+    },
+    {
+      "id": "po_01",
+      "topic": "Indian Constitution: Preamble, Fundamental Rights & DPSP",
+      "subject": "Indian Polity",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-21T01:52:00.045Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Constitution: Preamble, Fundamental Rights & DPSP | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Preamble adopted on Nov 26, 1949 by Constituent Assembly.\n2. 42nd Amendment 1976 added Socialist, Secular, Integrity.\n3. Fundamental Rights borrowed from USA, Part III, Articles 12-35.\n4. Right to Property removed by 44th Amendment Act 1978.\n5. DPSP borrowed from Ireland, Part IV, Articles 36-51.\n6. Article 32 is "
     }
   ]
 }
