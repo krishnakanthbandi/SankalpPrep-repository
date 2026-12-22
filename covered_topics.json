@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-22T08:00:00.639Z",
+  "lastUpdated": "2026-12-22T09:33:30.702Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -866,6 +866,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Water Supply (IS 10500), Sewage, Highways & Estimation | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 10500 sets drinking water standards for India.\n2. Max permissible TDS limit is 2000 mg/l in absence of alt.\n3. BOD (oxygen used by bacteria) standard is 30 mg/l for sewage.\n4. Camber (cross slope on road) helps rainwater run off fast.\n5. IRC (Indian Roads Congress) fixes highway design standards.\n6. Plinth area estimation"
+    },
+    {
+      "id": "ge_03",
+      "topic": "Indian Geography: Monsoon, Rivers, Soils & Minerals",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-22T09:33:30.702Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Geography: Monsoon, Rivers, Soils & Minerals | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Southwest monsoon hits Kerala coast on June 1 every year.\n2. Godavari is India's 2nd longest river, starts at Trimbakeshwar.\n3. Krishna river flows through Maharashtra, Karnataka, AP, and TS.\n4. Regur (black cotton soil) is best for growing cotton in TS.\n5. Singareni in TS holds massive coal reserves in Godavari valley"
     }
   ]
 }
