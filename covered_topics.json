@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-22T09:52:00.399Z",
+  "lastUpdated": "2026-12-22T11:51:32.259Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -906,6 +906,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: General Science, Human Diseases, Environment & Disasters | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Vitamin A deficiency causes Night Blindness in humans.\n2. Rabies is a viral disease spread by dog bites.\n3. Chipko Movement (1973) protected trees in Himalayas.\n4. Wildlife Protection Act in India was passed in 1972.\n5. Bhopal Gas Tragedy occurred in the year 1984.\n6. Mission Kakatiya in TS restored minor irrigati"
+    },
+    {
+      "id": "g4_01",
+      "topic": "Secretarial Reasoning, Arithmetic, DI & Basic English",
+      "subject": "Science & G4 Aptitude",
+      "exam": "G4/G2/G3",
+      "examTags": [
+        "G4",
+        "G2",
+        "G3"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-22T11:51:32.259Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Secretarial Reasoning, Arithmetic, DI & Basic English | EXAM: G4/G2/G3\n\nKEY POINTS:\n1. Arithmetic includes percentages, profit, loss, and ratio.\n2. DI questions test reading of bar charts and pie diagrams.\n3. Basic English covers grammar, active/passive, and spelling.\n4. Reasoning tests coding-decoding, blood relations, series.\n5. Time and work problems use LCM method for fast results.\n6. Speed, distance, and "
     }
   ]
 }
