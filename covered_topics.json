@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-22T00:51:37.953Z",
+  "lastUpdated": "2026-12-22T01:51:31.558Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -743,6 +743,22 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Satavahanas, Kakatiyas & Qutb Shahis of Telangana | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Satavahana early capital was Kotilingala in Karimnagar.\n2. Gautamiputra Satakarni was the greatest Satavahana king.\n3. Kakatiya rule started from Warangal (Orugallu).\n4. Rudramadevi was the famous queen of the Kakatiya dynasty.\n5. Ramappa Temple was built by Kakatiyas in Mulugu district.\n6. Qutb Shahis founded Golconda and later"
+    },
+    {
+      "id": "ae_04",
+      "topic": "Fluid Mechanics, Hydraulics & Soil Mechanics Basics",
+      "subject": "AE/AEE Civil",
+      "exam": "AE",
+      "examTags": [
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-22T01:51:31.558Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Fluid Mechanics, Hydraulics & Soil Mechanics Basics | EXAM: AE\n\nKEY POINTS:\n1. Specific gravity of soil is generally around 2.65.\n2. Porosity (ratio of voids to total volume) is below 100%.\n3. Void ratio (ratio of void volume to soil solids) can exceed 1.\n4. Reynolds number under 2000 means laminar flow.\n5. Pascal's law states pressure acts equally in all directions.\n6. Dynamic viscosity unit is Pascal-second "
     }
   ]
 }
