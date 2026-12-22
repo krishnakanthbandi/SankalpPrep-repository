@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-22T09:33:30.702Z",
+  "lastUpdated": "2026-12-22T09:52:00.399Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -886,6 +886,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Indian Geography: Monsoon, Rivers, Soils & Minerals | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Southwest monsoon hits Kerala coast on June 1 every year.\n2. Godavari is India's 2nd longest river, starts at Trimbakeshwar.\n3. Krishna river flows through Maharashtra, Karnataka, AP, and TS.\n4. Regur (black cotton soil) is best for growing cotton in TS.\n5. Singareni in TS holds massive coal reserves in Godavari valley"
+    },
+    {
+      "id": "sc_01",
+      "topic": "General Science, Human Diseases, Environment & Disasters",
+      "subject": "Science & G4 Aptitude",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-22T09:52:00.399Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: General Science, Human Diseases, Environment & Disasters | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Vitamin A deficiency causes Night Blindness in humans.\n2. Rabies is a viral disease spread by dog bites.\n3. Chipko Movement (1973) protected trees in Himalayas.\n4. Wildlife Protection Act in India was passed in 1972.\n5. Bhopal Gas Tragedy occurred in the year 1984.\n6. Mission Kakatiya in TS restored minor irrigati"
     }
   ]
 }
