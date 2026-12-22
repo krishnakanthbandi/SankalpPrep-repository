@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-22T16:51:42.414Z",
+  "lastUpdated": "2026-12-22T23:51:37.494Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -999,6 +999,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Indian Constitution: Preamble, Fundamental Rights & DPSP | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Preamble amended once by 42nd Amendment in 1976.\n2. Fundamental Rights borrowed from US Constitution, Part III.\n3. Article 21 guarantees Right to Life and Personal Liberty.\n4. DPSP borrowed from Ireland, listed in Part IV of Constitution.\n5. Article 40 deals with organization of Village Panchayats.\n6. Right to Pro"
+    },
+    {
+      "id": "ca_02",
+      "topic": "Telangana State Budget, Economy & Major Policy Updates",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-22T23:51:37.494Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana State Budget, Economy & Major Policy Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. TS budget prioritizes welfare and agrarian growth.\n2. Mahalakshmi scheme offers free bus travel for women.\n3. Rythu Bharosa provides direct cash aid to farmers.\n4. Indiramma Indlu scheme builds houses for the poor.\n5. TGIIC drives industrial parks in all districts.\n\nMEMORY TRICK: BUDGET: Bus(Mahalakshmi) + Farm(Ryth"
     }
   ]
 }
