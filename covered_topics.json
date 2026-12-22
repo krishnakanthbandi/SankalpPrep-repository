@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-22T06:55:50.767Z",
+  "lastUpdated": "2026-12-22T08:00:00.639Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -849,6 +849,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1971–2014 Telangana Movement to Statehood Formation | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. 1969-72 agitation saw huge student sacrifices for Telangana.\n2. Jai Andhra movement started in 1972 against safeguards.\n3. TRS party formed by KCR on 27 April 2001 at Huzurabad.\n4. Srikrishna Committee submitted report on Dec 30, 2010.\n5. Joint Action Committee (JAC) led protests in 2009-2014.\n6. AP Reorganization Bill passed "
+    },
+    {
+      "id": "ae_05",
+      "topic": "Water Supply (IS 10500), Sewage, Highways & Estimation",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-22T08:00:00.639Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Water Supply (IS 10500), Sewage, Highways & Estimation | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 10500 sets drinking water standards for India.\n2. Max permissible TDS limit is 2000 mg/l in absence of alt.\n3. BOD (oxygen used by bacteria) standard is 30 mg/l for sewage.\n4. Camber (cross slope on road) helps rainwater run off fast.\n5. IRC (Indian Roads Congress) fixes highway design standards.\n6. Plinth area estimation"
     }
   ]
 }
