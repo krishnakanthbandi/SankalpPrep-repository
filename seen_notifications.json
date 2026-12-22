@@ -1,6 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-21T07:59:12.778Z",
-  "lastStatus": "No new notification today",
+  "lastCheckedAt": "2026-12-22T08:05:29.940Z",
+  "lastStatus": "Sent 1 new notice(s)",
   "lastFailedSites": [
     {
       "site": "tgpsc.gov.in",
@@ -8,7 +8,7 @@
     },
     {
       "site": "cdma.telangana.gov.in",
-      "error": "fetch failed (EAI_AGAIN)"
+      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "site": "tgslprb.in",
@@ -47,6 +47,17 @@
       "qualification": "B.Tech Civil / AE / AEE",
       "url": "https://ibpsreg.ibps.in/dpaaaesep26/",
       "firstSeenAt": "2026-12-20T18:24:41.145Z"
+    },
+    {
+      "id": "acbb361ef55d2a2a",
+      "site": "ibps.in",
+      "department": "IBPS",
+      "title": "Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis",
+      "vacancies": "VERIFY ON OFFICIAL PDF",
+      "lastDate": "VERIFY ON OFFICIAL PDF",
+      "qualification": "VERIFY ON OFFICIAL PDF",
+      "url": "https://www.ibps.in/index.php/careers/",
+      "firstSeenAt": "2026-12-22T08:05:29.940Z"
     }
   ]
 }
