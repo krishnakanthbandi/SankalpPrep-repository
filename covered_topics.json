@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-22T03:53:43.378Z",
+  "lastUpdated": "2026-12-22T04:51:39.733Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -795,6 +795,22 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Telangana Society, Festivals, Art & Social Issues | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Bathukamma is a 9-day floral festival in September.\n2. Bonalu festival honors Goddess Mahankali in Ashada.\n3. Cheriyal Scroll Painting belongs to Siddipet district.\n4. Perini Thandavam is the ancient dance of warriors.\n5. Medaram Jatara is held biennially in Mulugu district.\n\nMEMORY TRICK: B-B-S-P: Bathukamma, Bonalu, Samakka, P"
+    },
+    {
+      "id": "tp_04",
+      "topic": "Roofs, Trusses, Stairs, Doors & Municipal Building Rules",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO",
+      "examTags": [
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-22T04:51:39.733Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Roofs, Trusses, Stairs, Doors & Municipal Building Rules | EXAM: TPBO\n\nKEY POINTS:\n1. King post truss is used for spans up to 8 meters.\n2. Queen post truss is used for spans 8 to 12 meters.\n3. Stair riser height is max 150mm in public buildings.\n4. Stair tread width is min 300mm for public use.\n5. Minimum width of stairs in apartments is 1.25m.\n6. Door height should be at least 2.1 meters.\n7. TS-bPASS allows f"
     }
   ]
 }
