@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-21T23:55:44.055Z",
+  "lastUpdated": "2026-12-22T00:51:37.953Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -725,6 +725,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: ISRO Missions, Science, Defence & Climate Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Skyroot Aerospace is based in Hyderabad, Telangana.\n2. NISAR is a joint Earth-imaging radar by NASA & ISRO.\n3. INSAT-3DS was launched by GSLV-F14 for weather studies.\n4. India tested Agni-5 missile with MIRV technology.\n5. Gaganyaan mission aims to send humans to space.\n\nMEMORY TRICK: Skyroot (Hyd) rockets high, NISAR ma"
+    },
+    {
+      "id": "hm_05",
+      "topic": "Satavahanas, Kakatiyas & Qutb Shahis of Telangana",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-22T00:51:37.953Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Satavahanas, Kakatiyas & Qutb Shahis of Telangana | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Satavahana early capital was Kotilingala in Karimnagar.\n2. Gautamiputra Satakarni was the greatest Satavahana king.\n3. Kakatiya rule started from Warangal (Orugallu).\n4. Rudramadevi was the famous queen of the Kakatiya dynasty.\n5. Ramappa Temple was built by Kakatiyas in Mulugu district.\n6. Qutb Shahis founded Golconda and later"
     }
   ]
 }
