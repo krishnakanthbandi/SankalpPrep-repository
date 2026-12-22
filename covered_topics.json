@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-22T02:51:48.008Z",
+  "lastUpdated": "2026-12-22T03:53:43.378Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -777,6 +777,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Telangana Economy, Irrigation Projects & Agriculture | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Kaleshwaram is world's largest lift irrigation project.\n2. Mission Kakatiya revived 46,531 minor irrigation tanks.\n3. Rythu Bandhu gives Rs. 10k per acre per year to farmers.\n4. Palamuru-Ranga Reddy lift scheme irrigates Mahabubnagar.\n5. Mission Bhagiratha supplies safe drinking water to homes.\n6. Sitarama Lift Irrigation Pro"
+    },
+    {
+      "id": "ge_02",
+      "topic": "Telangana Society, Festivals, Art & Social Issues",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-22T03:53:43.378Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana Society, Festivals, Art & Social Issues | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Bathukamma is a 9-day floral festival in September.\n2. Bonalu festival honors Goddess Mahankali in Ashada.\n3. Cheriyal Scroll Painting belongs to Siddipet district.\n4. Perini Thandavam is the ancient dance of warriors.\n5. Medaram Jatara is held biennially in Mulugu district.\n\nMEMORY TRICK: B-B-S-P: Bathukamma, Bonalu, Samakka, P"
     }
   ]
 }
