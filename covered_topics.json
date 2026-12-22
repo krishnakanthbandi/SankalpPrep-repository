@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-22T14:54:37.766Z",
+  "lastUpdated": "2026-12-22T15:53:34.056Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -962,6 +962,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Asaf Jahis (Nizams) & Salar Jung Reforms | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Nizam-ul-Mulk founded Asaf Jahi dynasty in 1724 AD.\n2. Hyderabad was the capital of Asaf Jahi rulers.\n3. Salar Jung I was the Prime Minister from 1853 to 1883.\n4. Salar Jung divided Hyderabad state into districts.\n5. He introduced paper currency and postal system.\n6. Salar Jung abolished oppressive farming tax systems.\n\nMEMORY TRICK: Niz"
+    },
+    {
+      "id": "tp_01",
+      "topic": "Engineering Drawing, Scales, Lines & IS Symbols",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-22T15:53:34.056Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Engineering Drawing, Scales, Lines & IS Symbols | EXAM: TPBO/AE\n\nKEY POINTS:\n1. IS 9609 is the standard for Engineering Drawing layout.\n2. Representative Fraction (RF) = Drawing size / Actual size.\n3. Plain scale shows two units, diagonal scale shows three.\n4. Continuous thick line (Type A) is used for visible edges.\n5. Dashed thin lines (Type F) show hidden edges or parts.\n6. IS 10711 specifies sizes of drawi"
     }
   ]
 }
