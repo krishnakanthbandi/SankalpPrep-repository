@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-22T01:51:31.558Z",
+  "lastUpdated": "2026-12-22T02:51:48.008Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -759,6 +759,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Fluid Mechanics, Hydraulics & Soil Mechanics Basics | EXAM: AE\n\nKEY POINTS:\n1. Specific gravity of soil is generally around 2.65.\n2. Porosity (ratio of voids to total volume) is below 100%.\n3. Void ratio (ratio of void volume to soil solids) can exceed 1.\n4. Reynolds number under 2000 means laminar flow.\n5. Pascal's law states pressure acts equally in all directions.\n6. Dynamic viscosity unit is Pascal-second "
+    },
+    {
+      "id": "ec_02",
+      "topic": "Telangana Economy, Irrigation Projects & Agriculture",
+      "subject": "Economy",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-22T02:51:48.008Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana Economy, Irrigation Projects & Agriculture | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Kaleshwaram is world's largest lift irrigation project.\n2. Mission Kakatiya revived 46,531 minor irrigation tanks.\n3. Rythu Bandhu gives Rs. 10k per acre per year to farmers.\n4. Palamuru-Ranga Reddy lift scheme irrigates Mahabubnagar.\n5. Mission Bhagiratha supplies safe drinking water to homes.\n6. Sitarama Lift Irrigation Pro"
     }
   ]
 }
