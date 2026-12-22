@@ -3,7 +3,7 @@
   "cycle": 1,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-22T04:51:39.733Z",
+  "lastUpdated": "2026-12-22T05:51:54.275Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -811,6 +811,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Roofs, Trusses, Stairs, Doors & Municipal Building Rules | EXAM: TPBO\n\nKEY POINTS:\n1. King post truss is used for spans up to 8 meters.\n2. Queen post truss is used for spans 8 to 12 meters.\n3. Stair riser height is max 150mm in public buildings.\n4. Stair tread width is min 300mm for public use.\n5. Minimum width of stairs in apartments is 1.25m.\n6. Door height should be at least 2.1 meters.\n7. TS-bPASS allows f"
+    },
+    {
+      "id": "ca_06",
+      "topic": "Appointments, Reports, Indices & Rankings (Last 6 Months)",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-22T05:51:54.275Z",
+      "cycle": 1,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Appointments, Reports, Indices & Rankings (Last 6 Months) | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. NITI Aayog India Innovation Index: Karnataka ranked 1st.\n2. RBI Governor policy rates updated in latest review.\n3. Telangana ranks top in e-Panchayat digital awards.\n4. UNDP Human Development Index 2025: India ranks 134.\n5. CBI Director newly appointed in recent orders (verify).\n\nMEMORY TRICK: NITI Innovates, RBI"
     }
   ]
 }
