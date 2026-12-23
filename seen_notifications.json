@@ -1,6 +1,6 @@
 {
-  "lastCheckedAt": "2026-12-22T08:05:29.940Z",
-  "lastStatus": "Sent 1 new notice(s)",
+  "lastCheckedAt": "2026-12-23T07:57:41.397Z",
+  "lastStatus": "Sent 2 new notice(s)",
   "lastFailedSites": [
     {
       "site": "tgpsc.gov.in",
@@ -58,6 +58,28 @@
       "qualification": "VERIFY ON OFFICIAL PDF",
       "url": "https://www.ibps.in/index.php/careers/",
       "firstSeenAt": "2026-12-22T08:05:29.940Z"
+    },
+    {
+      "id": "e0b1b3fad90f8eed",
+      "site": "ibps.in",
+      "department": "IBPS",
+      "title": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
+      "vacancies": "VERIFY ON OFFICIAL PDF",
+      "lastDate": "VERIFY ON OFFICIAL PDF",
+      "qualification": "VERIFY ON OFFICIAL PDF",
+      "url": "https://ibpsreg.ibps.in/nabrdamdec26/",
+      "firstSeenAt": "2026-12-23T07:57:41.397Z"
+    },
+    {
+      "id": "42646a085889cbab",
+      "site": "ibps.in",
+      "department": "IBPS",
+      "title": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
+      "vacancies": "VERIFY ON OFFICIAL PDF",
+      "lastDate": "VERIFY ON OFFICIAL PDF",
+      "qualification": "VERIFY ON OFFICIAL PDF",
+      "url": "https://ibpsreg.ibps.in/ippblmay26/",
+      "firstSeenAt": "2026-12-23T07:57:41.397Z"
     }
   ]
 }
