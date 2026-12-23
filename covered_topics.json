@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-23T12:53:45.181Z",
+  "lastUpdated": "2026-12-23T13:51:19.459Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1274,6 +1274,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: ISRO Missions, Science, Defence & Climate Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. ISRO launched PSLV-C60 rocket in July 2026.\n2. India tested Agni-6 missile in August 2026.\n3. NRSC Hyderabad mapped forest fires in Sept 2026.\n4. India joined COP31 climate updates in Nov 2026.\n5. DRDO tested new laser defence tech in Oct 2026.\n\nMEMORY TRICK: ISRO rocket, Agni missile, NRSC Hyderabad, COP31 climate meet!"
+    },
+    {
+      "id": "hm_05",
+      "topic": "Satavahanas, Kakatiyas & Qutb Shahis of Telangana",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-23T13:51:19.459Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Satavahanas, Kakatiyas & Qutb Shahis of Telangana | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Satavahana capital was Kotilingala in Karimnagar.\n2. Gautamiputra Satakarni was the greatest Satavahana king.\n3. Kakatiya dynasty capital was Orugallu (Warangal).\n4. Rudramadevi ruled the Kakatiyas as a warrior king.\n5. Qutb Shahi dynasty was founded by Sultan Quli.\n6. Golconda fort was built by the Qutb Shahi rulers.\n7. Hyderab"
     }
   ]
 }
