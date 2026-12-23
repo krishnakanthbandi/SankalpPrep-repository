@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-23T06:24:12.066Z",
+  "lastUpdated": "2026-12-23T06:51:44.879Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1143,6 +1143,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Strength of Materials: Stress, Strain, SFD & BMD Basics | EXAM: AE\n\nKEY POINTS:\n1. Stress (force per unit area) unit is N/mm² or MPa.\n2. Hooke's Law: Stress is directly proportional to strain.\n3. Young's Modulus (ratio of stress to strain) E = σ/ε.\n4. SFD (Shear Force Diagram) jump happens at point loads.\n5. BMD (Bending Moment Diagram) is zero at free ends.\n6. Point of contraflexure is where BM changes its si"
+    },
+    {
+      "id": "ge_01",
+      "topic": "Telangana Geography: Districts, Rivers, Soils & Forests",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-23T06:51:44.879Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana Geography: Districts, Rivers, Soils & Forests | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Telangana has 33 districts as of current reorganization.\n2. Godavari and Krishna are the two major river basins.\n3. Red soils (Chalka) cover nearly 48% of total area.\n4. Kaleshwaram project is built on the Godavari River.\n5. Mulugu district has the maximum forest cover percentage.\n6. Tandur and Adilabad are rich in"
     }
   ]
 }
