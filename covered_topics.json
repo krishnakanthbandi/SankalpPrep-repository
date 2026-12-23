@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-23T05:51:29.699Z",
+  "lastUpdated": "2026-12-23T06:24:12.066Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1127,6 +1127,22 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1956 Merger, SRC Report & Gentlemen's Agreement | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. SRC (States Reorganization Commission) formed in 1953.\n2. Fazal Ali was the chairman of the SRC.\n3. SRC advised keeping Hyderabad state separate initially.\n4. Gentlemen's Agreement signed on Feb 20, 1956.\n5. Burgula Ramakrishna Rao was first Hyderabad CM.\n6. Andhra Pradesh formed on Nov 1, 1956.\n\nMEMORY TRICK: SRC said stay apart,"
+    },
+    {
+      "id": "ae_02",
+      "topic": "Strength of Materials: Stress, Strain, SFD & BMD Basics",
+      "subject": "AE/AEE Civil",
+      "exam": "AE",
+      "examTags": [
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-23T06:24:12.066Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Strength of Materials: Stress, Strain, SFD & BMD Basics | EXAM: AE\n\nKEY POINTS:\n1. Stress (force per unit area) unit is N/mm² or MPa.\n2. Hooke's Law: Stress is directly proportional to strain.\n3. Young's Modulus (ratio of stress to strain) E = σ/ε.\n4. SFD (Shear Force Diagram) jump happens at point loads.\n5. BMD (Bending Moment Diagram) is zero at free ends.\n6. Point of contraflexure is where BM changes its si"
     }
   ]
 }
