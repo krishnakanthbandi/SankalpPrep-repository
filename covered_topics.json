@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-23T03:32:34.803Z",
+  "lastUpdated": "2026-12-23T04:52:05.102Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1092,6 +1092,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: National Schemes, New Acts, Bills & Cabinet Decisions | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. PM Surya Ghar Muft Bijli Yojana gives free solar rooftop power.\n2. National Litigation Policy 2024 aims to reduce court cases.\n3. Telecommunications Act 2023 replaced old 1885 telegraph law.\n4. Digital Personal Data Protection Act 2023 protects user data.\n5. PM-JANMAN scheme focuses on vulnerable tribal groups welfar"
+    },
+    {
+      "id": "tp_02",
+      "topic": "Brick Bonds, Stone Masonry & Mortar Ratios",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-23T04:52:05.102Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Brick Bonds, Stone Masonry & Mortar Ratios | EXAM: TPBO/AE\n\nKEY POINTS:\n1. English bond has alternate header and stretcher courses.\n2. Stretcher bond used for half-brick thick partition walls.\n3. Standard brick size with mortar is 20cm x 10cm x 10cm.\n4. Ashlar masonry uses finely dressed stone blocks.\n5. Rubble masonry uses undressed or rough-shaped stones.\n6. Masonry mortar ratio for general brickwork is 1:6."
     }
   ]
 }
