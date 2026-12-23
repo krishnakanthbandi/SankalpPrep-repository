@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-23T11:51:49.284Z",
+  "lastUpdated": "2026-12-23T12:53:45.181Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1254,6 +1254,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Parliament, State Legislature & 73rd/74th Local Bodies | EXAM: G2/G3/G4/TPBO\n\nKEY POINTS:\n1. Article 79: Parliament has Lok Sabha, Rajya Sabha & President.\n2. Article 168: State Legislature has Vidhan Sabha & Parishad.\n3. 73rd Amendment 1992 added Part IX for Panchayats (3 tiers).\n4. 74th Amendment 1992 added Part IX-A for Municipalities.\n5. Telangana Legislative Council has 40 members.\n6. Telangana Legislativ"
+    },
+    {
+      "id": "ca_05",
+      "topic": "ISRO Missions, Science, Defence & Climate Updates",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-23T12:53:45.181Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: ISRO Missions, Science, Defence & Climate Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. ISRO launched PSLV-C60 rocket in July 2026.\n2. India tested Agni-6 missile in August 2026.\n3. NRSC Hyderabad mapped forest fires in Sept 2026.\n4. India joined COP31 climate updates in Nov 2026.\n5. DRDO tested new laser defence tech in Oct 2026.\n\nMEMORY TRICK: ISRO rocket, Agni missile, NRSC Hyderabad, COP31 climate meet!"
     }
   ]
 }
