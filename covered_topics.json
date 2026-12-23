@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-23T14:11:56.672Z",
+  "lastUpdated": "2026-12-23T14:51:16.318Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1308,6 +1308,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Fluid Mechanics, Hydraulics & Soil Mechanics Basics | EXAM: AE\n\nKEY POINTS:\n1. Specific weight of water is 9.81 kN/m³ at 4°C.\n2. Dynamic viscosity unit is Pascal-second (Pa·s).\n3. Reynolds number for pipe flow laminar is < 2000.\n4. Void ratio is volume of voids to soil solids.\n5. Porosity is volume of voids to total volume.\n6. Liquid limit tested using Casagrande apparatus.\n\nMEMORY TRICK: Water weight is 9.81;"
+    },
+    {
+      "id": "ec_02",
+      "topic": "Telangana Economy, Irrigation Projects & Agriculture",
+      "subject": "Economy",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-23T14:51:16.318Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana Economy, Irrigation Projects & Agriculture | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Kaleshwaram is world's largest multi-stage lift scheme.\n2. Mission Kakatiya revived 46,531 village tanks in TS.\n3. Rythu Bandhu gives investment support to farmers.\n4. Rythu Bima offers ₹5 lakh insurance for farmers.\n5. Palamuru-Ranga Reddy lift scheme irrigates Mahabubnagar.\n6. Mission Bhagiratha supplies safe drinking tap w"
     }
   ]
 }
