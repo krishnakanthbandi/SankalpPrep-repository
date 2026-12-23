@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-23T09:51:16.546Z",
+  "lastUpdated": "2026-12-23T10:51:39.563Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1218,6 +1218,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Foundations, Plinth, DPC & Damp-Proofing Basics | EXAM: TPBO/AE\n\nKEY POINTS:\n1. Foundation transfers dead and live loads safely to soil.\n2. Plinth level (floor above ground) prevents rain entry.\n3. DPC (stops wall dampness) is laid at plinth level.\n4. IS 306 specifies bitumen felt for damp-proofing.\n5. Minimum DPC thickness is usually 25mm for mortar.\n6. Bituminous DPC thickness is generally 3mm thick.\n\nMEMORY"
+    },
+    {
+      "id": "ae_03",
+      "topic": "Surveying & Levelling: Chain, Compass, Benchmarks & Contours",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-23T10:51:39.563Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Surveying & Levelling: Chain, Compass, Benchmarks & Contours | EXAM: AE/TPBO\n\nKEY POINTS:\n1. Metric chain length is 20m or 30m with 100 or 150 links.\n2. Tally marks are fixed at every 10m length in chains.\n3. Whole Circle Bearing (WCB) measures angles from North 0 to 360.\n4. Benchmarks (BM) [known elevation points] use GTS benchmarks.\n5. Contour lines [lines of equal elevation] never cross.\n6. Closely spaced c"
     }
   ]
 }
