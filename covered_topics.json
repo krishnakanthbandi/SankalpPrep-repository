@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-23T16:58:38.914Z",
+  "lastUpdated": "2026-12-23T23:51:27.760Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1360,6 +1360,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Roofs, Trusses, Stairs, Doors & Municipal Building Rules | EXAM: TPBO\n\nKEY POINTS:\n1. King post truss spans up to 8 meters efficiently.\n2. Queen post truss spans 8 to 12 meters.\n3. Stair riser height maximum is 150mm in public buildings.\n4. Stair tread width minimum is 300mm for public buildings.\n5. Minimum width of main door is 1.0 meter for residences.\n6. TS Building Rules set max FAR (floor area ratio) limi"
+    },
+    {
+      "id": "ca_06",
+      "topic": "Appointments, Reports, Indices & Rankings (Last 6 Months)",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-23T23:51:27.760Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Appointments, Reports, Indices & Rankings (Last 6 Months) | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. NITI Aayog released Export Preparedness Index.\n2. Telangana ranked top in IT sector job growth (verify).\n3. New Chief Secretary of Telangana appointed (verify).\n4. RBI Governor's term reviewed recently (verify).\n5. India's rank in Global Innovation Index is 39.\n6. Telangana launched new industrial policy report.\n"
     }
   ]
 }
