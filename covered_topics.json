@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-23T01:51:19.650Z",
+  "lastUpdated": "2026-12-23T02:51:56.381Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1054,6 +1054,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1948 Police Action (Operation Polo) & End of Nizam Rule | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Operation Polo started on Sept 13, 1948.\n2. Last Nizam was Mir Osman Ali Khan.\n3. Indian Army led by General J.N. Chaudhuri.\n4. Operation lasted for 5 days until Sept 17.\n5. Razakars [private militia of Kasim Razvi] surrendered.\n6. M.K. Vellodi became first Chief Civil Administrator.\n\nMEMORY TRICK: P-O-L-O: Police action O"
+    },
+    {
+      "id": "ec_01",
+      "topic": "Indian Economy: RBI, Repo Rate, Inflation & Union Budget",
+      "subject": "Economy",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-23T02:51:56.381Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Economy: RBI, Repo Rate, Inflation & Union Budget | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. RBI established on April 1, 1935, under RBI Act 1934.\n2. RBI HQ shifted from Calcutta to Mumbai in 1937.\n3. Current RBI Governor is Shaktikanta Das (25th).\n4. Repo rate is the rate at which RBI lends to banks.\n5. CPI measures retail inflation for general public.\n6. Union Budget is presented under Article 112.\n\nMEMORY TRIC"
     }
   ]
 }
