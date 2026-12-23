@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-23T02:51:56.381Z",
+  "lastUpdated": "2026-12-23T03:32:34.803Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1072,6 +1072,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Indian Economy: RBI, Repo Rate, Inflation & Union Budget | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. RBI established on April 1, 1935, under RBI Act 1934.\n2. RBI HQ shifted from Calcutta to Mumbai in 1937.\n3. Current RBI Governor is Shaktikanta Das (25th).\n4. Repo rate is the rate at which RBI lends to banks.\n5. CPI measures retail inflation for general public.\n6. Union Budget is presented under Article 112.\n\nMEMORY TRIC"
+    },
+    {
+      "id": "ca_03",
+      "topic": "National Schemes, New Acts, Bills & Cabinet Decisions",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-23T03:32:34.803Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: National Schemes, New Acts, Bills & Cabinet Decisions | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. PM Surya Ghar Muft Bijli Yojana gives free solar rooftop power.\n2. National Litigation Policy 2024 aims to reduce court cases.\n3. Telecommunications Act 2023 replaced old 1885 telegraph law.\n4. Digital Personal Data Protection Act 2023 protects user data.\n5. PM-JANMAN scheme focuses on vulnerable tribal groups welfar"
     }
   ]
 }
