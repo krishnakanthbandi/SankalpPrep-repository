@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-23T00:52:00.395Z",
+  "lastUpdated": "2026-12-23T01:51:19.650Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1036,6 +1036,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Cement, Bricks, Timber & Concrete Tech (IS 456 Basics) | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 456:2000 is the main code for plain and reinforced concrete.\n2. Standard brick size is 19cm x 9cm x 9cm (with mortar: 20x10x10).\n3. OPC 43 grade cement achieves 43 MPa strength in 28 days.\n4. Initial setting time of ordinary cement is minimum 30 minutes.\n5. Concrete mix M20 has a nominal mix ratio of 1:1.5:3.\n6. Timber se"
+    },
+    {
+      "id": "hm_02",
+      "topic": "1948 Police Action (Operation Polo) & End of Nizam Rule",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-23T01:51:19.650Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: 1948 Police Action (Operation Polo) & End of Nizam Rule | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Operation Polo started on Sept 13, 1948.\n2. Last Nizam was Mir Osman Ali Khan.\n3. Indian Army led by General J.N. Chaudhuri.\n4. Operation lasted for 5 days until Sept 17.\n5. Razakars [private militia of Kasim Razvi] surrendered.\n6. M.K. Vellodi became first Chief Civil Administrator.\n\nMEMORY TRICK: P-O-L-O: Police action O"
     }
   ]
 }
