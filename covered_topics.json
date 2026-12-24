@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-24T06:33:45.088Z",
+  "lastUpdated": "2026-12-24T07:52:12.696Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1511,6 +1511,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Asaf Jahis (Nizams) & Salar Jung Reforms | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Nizam-ul-Mulk founded Asaf Jahi dynasty in 1724 AD.\n2. Hyderabad was the capital of Asaf Jahi rulers.\n3. Salar Jung I was Prime Minister from 1853 to 1883.\n4. Salar Jung divided Hyderabad into 5 districts (subas).\n5. He introduced paper currency and postal system.\n6. Salar Jung replaced Persian with Urdu in courts.\n\nMEMORY TRICK: Nizam 1"
+    },
+    {
+      "id": "tp_01",
+      "topic": "Engineering Drawing, Scales, Lines & IS Symbols",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-24T07:52:12.696Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Engineering Drawing, Scales, Lines & IS Symbols | EXAM: TPBO/AE\n\nKEY POINTS:\n1. RF is drawing size divided by actual object size.\n2. Plain scale shows two units like meters and decimeters.\n3. Diagonal scale shows three units using small triangles.\n4. Continuous thick lines (Type A) show visible outlines.\n5. Dashed lines (Type E) are used for hidden edges.\n6. IS SP 46 is the official Indian Standard for drawing"
     }
   ]
 }
