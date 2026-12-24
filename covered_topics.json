@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-24T01:51:43.374Z",
+  "lastUpdated": "2026-12-24T02:53:50.973Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1415,6 +1415,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Water Supply (IS 10500), Sewage, Highways & Estimation | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 10500 sets drinking water quality standards.\n2. Max permissible TDS (total dissolved solids) is 2000 mg/l.\n3. BOD (oxygen for waste decay) standard is 30 mg/l.\n4. Camber (cross slope) on highways drains rainwater fast.\n5. IRC specifies highway geometric design standards.\n6. Plinth area estimation includes external walls.\n"
+    },
+    {
+      "id": "ge_03",
+      "topic": "Indian Geography: Monsoon, Rivers, Soils & Minerals",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-24T02:53:50.973Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Geography: Monsoon, Rivers, Soils & Minerals | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Godavari is India's 2nd longest river (1465 km).\n2. Krishna river originates at Mahabaleshwar in Maharashtra.\n3. Singareni Collieries (SCCL) mines coal in Telangana.\n4. Black soils (Regur) cover much of western Telangana.\n5. Southwest monsoon brings over 80% rain to Telangana.\n6. Ramagundam is a major thermal power hub"
     }
   ]
 }
