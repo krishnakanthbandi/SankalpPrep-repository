@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-24T03:37:44.232Z",
+  "lastUpdated": "2026-12-24T04:51:48.522Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1455,6 +1455,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: General Science, Human Diseases, Environment & Disasters | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Rabies virus causes hydrophobia [fear of water].\n2. Bhopal Gas Tragedy occurred in 1984 (MIC gas).\n3. TS-bhorta scheme for waste management in Telangana.\n4. Vitamin C deficiency causes scurvy disease.\n5. Wildlife Protection Act was enacted in 1972.\n6. KBR National Park is located in Hyderabad.\n\nMEMORY TRICK: Rabie"
+    },
+    {
+      "id": "g4_01",
+      "topic": "Secretarial Reasoning, Arithmetic, DI & Basic English",
+      "subject": "Science & G4 Aptitude",
+      "exam": "G4/G2/G3",
+      "examTags": [
+        "G4",
+        "G2",
+        "G3"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-24T04:51:48.522Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Secretarial Reasoning, Arithmetic, DI & Basic English | EXAM: G4/G2/G3\n\nKEY POINTS:\n1. BODMAS order: Brackets, Division, Multiplication, Add, Subtract.\n2. Percentage means parts per hundred (x% = x/100).\n3. Simple Interest formula: SI = (P x R x T) / 100.\n4. Average = Sum of all given values divided by total count.\n5. Data Interpretation uses bar graphs, pie charts, and tables.\n6. Basic English grammar tests a"
     }
   ]
 }
