@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-24T09:51:19.092Z",
+  "lastUpdated": "2026-12-24T10:51:31.897Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1568,6 +1568,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Telangana State Budget, Economy & Major Policy Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. TS 2026 budget focused heavily on welfare and irrigation.\n2. Rythu Bharosa scheme allotted major funds in TS budget.\n3. Indiramma Indlu housing scheme got high priority funds.\n4. Mahalakshmi free bus travel scheme extended fully.\n5. TG-bico policy launched for industrial growth in districts.\n\nMEMORY TRICK: TS Budget"
+    },
+    {
+      "id": "ae_01",
+      "topic": "Cement, Bricks, Timber & Concrete Tech (IS 456 Basics)",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-24T10:51:31.897Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Cement, Bricks, Timber & Concrete Tech (IS 456 Basics) | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 456:2000 guides plain and reinforced concrete.\n2. Standard cement bag weight is 50 kg.\n3. Initial setting time of OPC is minimum 30 mins.\n4. Final setting time of OPC is maximum 10 hours.\n5. Standard brick size is 19cm x 9cm x 9cm.\n6. M20 grade concrete ratio is 1:1.5:3.\n\nMEMORY TRICK: IS 456 for concrete, 50kg cement bag"
     }
   ]
 }
