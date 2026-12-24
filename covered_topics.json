@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-24T15:00:21.179Z",
+  "lastUpdated": "2026-12-24T15:51:51.288Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1676,6 +1676,22 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1956 Merger, SRC Report & Gentlemen's Agreement | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. SRC (States Reorganization Commission) formed in 1953.\n2. SRC recommended keeping Hyderabad state separate initially.\n3. Gentlemen's Agreement signed on Feb 20, 1956.\n4. It had 14 points to protect Telangana interests.\n5. Andhra Pradesh formed on Nov 1, 1956.\n6. Leaders signed it to safeguard jobs and funds.\n\nMEMORY TRICK: SRC sai"
+    },
+    {
+      "id": "ae_02",
+      "topic": "Strength of Materials: Stress, Strain, SFD & BMD Basics",
+      "subject": "AE/AEE Civil",
+      "exam": "AE",
+      "examTags": [
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-24T15:51:51.288Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Strength of Materials: Stress, Strain, SFD & BMD Basics | EXAM: AE\n\nKEY POINTS:\n1. Stress is internal resisting force per unit area (N/mm²).\n2. Strain is the ratio of change in length to original length.\n3. Hooke’s law: Stress is directly proportional to strain.\n4. Young’s Modulus (E) is the ratio of stress to strain.\n5. SFD (Shear Force Diagram) shows internal sliding forces.\n6. BMD (Bending Moment Diagram) s"
     }
   ]
 }
