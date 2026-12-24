@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-24T07:52:12.696Z",
+  "lastUpdated": "2026-12-24T08:51:25.362Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1528,6 +1528,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Engineering Drawing, Scales, Lines & IS Symbols | EXAM: TPBO/AE\n\nKEY POINTS:\n1. RF is drawing size divided by actual object size.\n2. Plain scale shows two units like meters and decimeters.\n3. Diagonal scale shows three units using small triangles.\n4. Continuous thick lines (Type A) show visible outlines.\n5. Dashed lines (Type E) are used for hidden edges.\n6. IS SP 46 is the official Indian Standard for drawing"
+    },
+    {
+      "id": "po_01",
+      "topic": "Indian Constitution: Preamble, Fundamental Rights & DPSP",
+      "subject": "Indian Polity",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-24T08:51:25.362Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Constitution: Preamble, Fundamental Rights & DPSP | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Preamble adopted on Nov 26, 1949 by Constituent Assembly.\n2. 42nd Amendment 1976 added Socialist, Secular, Integrity.\n3. Fundamental Rights (FRs) are in Part III, Articles 12-35.\n4. Right to Property removed by 44th Amendment in 1978.\n5. DPSP is in Part IV, Articles 36-51, borrowed from Ireland.\n6. Article 32 is t"
     }
   ]
 }
