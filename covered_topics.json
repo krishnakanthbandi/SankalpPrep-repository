@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-24T13:51:21.630Z",
+  "lastUpdated": "2026-12-24T14:51:16.930Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1641,6 +1641,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: National Schemes, New Acts, Bills & Cabinet Decisions | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Union Cabinet passed PM-Surya Ghar free electricity scheme.\n2. Telangana govt launched Indiramma Indlu housing scheme.\n3. Digital Personal Data Protection Act fully notified in 2026.\n4. National Green Hydrogen Mission got extra fund in late 2026.\n5. New criminal laws (BNS) completed one year of rollout.\n6. TGPSC adop"
+    },
+    {
+      "id": "tp_02",
+      "topic": "Brick Bonds, Stone Masonry & Mortar Ratios",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-24T14:51:16.930Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Brick Bonds, Stone Masonry & Mortar Ratios | EXAM: TPBO/AE\n\nKEY POINTS:\n1. English bond uses alternating headers and stretchers.\n2. Flemish bond uses alternate header and stretcher in a course.\n3. Mortar ratio for brick masonry is usually 1:6 cement-sand.\n4. Ashlar stone masonry uses finely dressed square stones.\n5. Rubble masonry uses uncoursed or coursed rough stones.\n6. DPC (stops wall dampness) is applied "
     }
   ]
 }
