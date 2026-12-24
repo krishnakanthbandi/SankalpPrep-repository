@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-24T08:51:25.362Z",
+  "lastUpdated": "2026-12-24T09:51:19.092Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1548,6 +1548,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Indian Constitution: Preamble, Fundamental Rights & DPSP | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Preamble adopted on Nov 26, 1949 by Constituent Assembly.\n2. 42nd Amendment 1976 added Socialist, Secular, Integrity.\n3. Fundamental Rights (FRs) are in Part III, Articles 12-35.\n4. Right to Property removed by 44th Amendment in 1978.\n5. DPSP is in Part IV, Articles 36-51, borrowed from Ireland.\n6. Article 32 is t"
+    },
+    {
+      "id": "ca_02",
+      "topic": "Telangana State Budget, Economy & Major Policy Updates",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-24T09:51:19.092Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana State Budget, Economy & Major Policy Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. TS 2026 budget focused heavily on welfare and irrigation.\n2. Rythu Bharosa scheme allotted major funds in TS budget.\n3. Indiramma Indlu housing scheme got high priority funds.\n4. Mahalakshmi free bus travel scheme extended fully.\n5. TG-bico policy launched for industrial growth in districts.\n\nMEMORY TRICK: TS Budget"
     }
   ]
 }
