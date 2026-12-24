@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-24T02:53:50.973Z",
+  "lastUpdated": "2026-12-24T03:37:44.232Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1435,6 +1435,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Indian Geography: Monsoon, Rivers, Soils & Minerals | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Godavari is India's 2nd longest river (1465 km).\n2. Krishna river originates at Mahabaleshwar in Maharashtra.\n3. Singareni Collieries (SCCL) mines coal in Telangana.\n4. Black soils (Regur) cover much of western Telangana.\n5. Southwest monsoon brings over 80% rain to Telangana.\n6. Ramagundam is a major thermal power hub"
+    },
+    {
+      "id": "sc_01",
+      "topic": "General Science, Human Diseases, Environment & Disasters",
+      "subject": "Science & G4 Aptitude",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-24T03:37:44.232Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: General Science, Human Diseases, Environment & Disasters | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Rabies virus causes hydrophobia [fear of water].\n2. Bhopal Gas Tragedy occurred in 1984 (MIC gas).\n3. TS-bhorta scheme for waste management in Telangana.\n4. Vitamin C deficiency causes scurvy disease.\n5. Wildlife Protection Act was enacted in 1972.\n6. KBR National Park is located in Hyderabad.\n\nMEMORY TRICK: Rabie"
     }
   ]
 }
