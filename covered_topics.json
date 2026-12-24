@@ -3,7 +3,7 @@
   "cycle": 2,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-24T00:51:22.570Z",
+  "lastUpdated": "2026-12-24T01:51:43.374Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1398,6 +1398,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1971–2014 Telangana Movement to Statehood Formation | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. 1969-2001 phase saw silent cultural resistance and JACs.\n2. TRS party was founded by KCR on April 27, 2001.\n3. 2009 fast-unto-death by KCR forced a central Govt announcement.\n4. Srikrishna Committee submitted its report in Dec 2010.\n5. Million March (Telangana Maha Garjana) held on March 10, 2011.\n6. AP Reorganization Bill pas"
+    },
+    {
+      "id": "ae_05",
+      "topic": "Water Supply (IS 10500), Sewage, Highways & Estimation",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-24T01:51:43.374Z",
+      "cycle": 2,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Water Supply (IS 10500), Sewage, Highways & Estimation | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 10500 sets drinking water quality standards.\n2. Max permissible TDS (total dissolved solids) is 2000 mg/l.\n3. BOD (oxygen for waste decay) standard is 30 mg/l.\n4. Camber (cross slope) on highways drains rainwater fast.\n5. IRC specifies highway geometric design standards.\n6. Plinth area estimation includes external walls.\n"
     }
   ]
 }
