@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-24T15:51:51.288Z",
+  "lastUpdated": "2026-12-24T16:51:31.609Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1692,6 +1692,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Strength of Materials: Stress, Strain, SFD & BMD Basics | EXAM: AE\n\nKEY POINTS:\n1. Stress is internal resisting force per unit area (N/mm²).\n2. Strain is the ratio of change in length to original length.\n3. Hooke’s law: Stress is directly proportional to strain.\n4. Young’s Modulus (E) is the ratio of stress to strain.\n5. SFD (Shear Force Diagram) shows internal sliding forces.\n6. BMD (Bending Moment Diagram) s"
+    },
+    {
+      "id": "ge_01",
+      "topic": "Telangana Geography: Districts, Rivers, Soils & Forests",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-24T16:51:31.609Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana Geography: Districts, Rivers, Soils & Forests | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Telangana has 33 districts with Hyderabad as the smallest.\n2. Godavari is the longest river in Telangana flowing 555 km.\n3. Krishna river enters Telangana at Narayanpet district.\n4. Red soils (Chalka soils) cover about 48% of Telangana.\n5. Tropical dry deciduous forests dominate the state vegetation.\n6. Kaleshwaram"
     }
   ]
 }
