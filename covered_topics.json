@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-24T10:51:31.897Z",
+  "lastUpdated": "2026-12-24T11:51:46.908Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1585,6 +1585,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Cement, Bricks, Timber & Concrete Tech (IS 456 Basics) | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 456:2000 guides plain and reinforced concrete.\n2. Standard cement bag weight is 50 kg.\n3. Initial setting time of OPC is minimum 30 mins.\n4. Final setting time of OPC is maximum 10 hours.\n5. Standard brick size is 19cm x 9cm x 9cm.\n6. M20 grade concrete ratio is 1:1.5:3.\n\nMEMORY TRICK: IS 456 for concrete, 50kg cement bag"
+    },
+    {
+      "id": "hm_02",
+      "topic": "1948 Police Action (Operation Polo) & End of Nizam Rule",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-24T11:51:46.908Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: 1948 Police Action (Operation Polo) & End of Nizam Rule | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Operation Polo started on Sept 13, 1948.\n2. Last Nizam was Mir Osman Ali Khan.\n3. Major General J.N. Chaudhuri led the army.\n4. Operation lasted for 5 days (Sept 13-17).\n5. Hyderabad merged with Indian Union in 1948.\n6. K.M. Munshi was India's agent-general in Hyderabad.\n\nMEMORY TRICK: Polo in Sept 48: Chaudhuri acted, Niz"
     }
   ]
 }
