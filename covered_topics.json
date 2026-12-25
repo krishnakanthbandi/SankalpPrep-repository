@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-25T08:51:43.362Z",
+  "lastUpdated": "2026-12-25T09:58:57.686Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1909,6 +1909,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Roofs, Trusses, Stairs, Doors & Municipal Building Rules | EXAM: TPBO\n\nKEY POINTS:\n1. Minimum width of stairs in residential buildings is 90 cm.\n2. Rise of a stair (step height) should be max 15 cm.\n3. Tread of a stair (step width) should be min 30 cm.\n4. King post truss is ideal for spans up to 8 meters.\n5. TS Building Rules: Max permissible FAR depends on road width.\n6. Minimum set-back for plots up to 100 s"
+    },
+    {
+      "id": "ca_06",
+      "topic": "Appointments, Reports, Indices & Rankings (Last 6 Months)",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-25T09:58:57.686Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Appointments, Reports, Indices & Rankings (Last 6 Months) | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Telangana CS: Santhi Kumari holds the top state post.\n2. RBI Governor: Shaktikanta Das leads Indian banking.\n3. NITI Aayog CEO: B.V.R. Subrahmanyam heads the body.\n4. India ranks 38th in World Bank Logistics Index.\n5. CAG of India: Girish Chandra Murmu audits accounts.\n\nMEMORY TRICK: CS Santhi, RBI Das, NITI Subb"
     }
   ]
 }
