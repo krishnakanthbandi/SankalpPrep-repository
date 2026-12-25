@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-25T13:51:06.876Z",
+  "lastUpdated": "2026-12-25T14:51:25.581Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2004,6 +2004,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: General Science, Human Diseases, Environment & Disasters | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Rabies virus attacks the central nervous system.\n2. Vitamin C deficiency causes scurvy disease.\n3. Chipko Movement started in Chamoli district, 1973.\n4. Bhopal Gas Tragedy occurred on Dec 3, 1984.\n5. Mission Kakatiya revived 46,531 tanks in Telangana.\n6. Kawal Tiger Reserve is located in Adilabad, TS.\n\nMEMORY TRIC"
+    },
+    {
+      "id": "g4_01",
+      "topic": "Secretarial Reasoning, Arithmetic, DI & Basic English",
+      "subject": "Science & G4 Aptitude",
+      "exam": "G4/G2/G3",
+      "examTags": [
+        "G4",
+        "G2",
+        "G3"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-25T14:51:25.581Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Secretarial Reasoning, Arithmetic, DI & Basic English | EXAM: G4/G2/G3\n\nKEY POINTS:\n1. BODMAS rule fixes the order of math operations.\n2. Percentage means parts per hundred (x/100).\n3. Average = Sum of all terms divided by total count.\n4. Coding-Decoding uses letter position numbers (A=1).\n5. Data Interpretation (DI) uses bar graphs and tables.\n6. Basic English covers active voice and direct speech.\n\nMEMORY TR"
     }
   ]
 }
