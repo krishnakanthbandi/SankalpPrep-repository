@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-25T01:51:24.072Z",
+  "lastUpdated": "2026-12-25T02:51:48.751Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1767,6 +1767,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Foundations, Plinth, DPC & Damp-Proofing Basics | EXAM: TPBO/AE\n\nKEY POINTS:\n1. Foundation transfers dead and live loads to the soil safely.\n2. Shallow foundations are used when top soil is strong.\n3. Plinth level is kept generally 450 mm above ground level.\n4. DPC (Damp Proof Course) stops moisture rising up walls.\n5. Standard DPC thickness is usually 25 mm (1 inch) thick.\n6. Bitumen is commonly used as a dam"
+    },
+    {
+      "id": "ae_03",
+      "topic": "Surveying & Levelling: Chain, Compass, Benchmarks & Contours",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-25T02:51:48.751Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Surveying & Levelling: Chain, Compass, Benchmarks & Cont | EXAM: AE/TPBO\n\nKEY POINTS:\n1. Metric chain length is 20m or 30m with 100 links.\n2. Compass uses Magnetic North as reference meridian.\n3. Bench Mark (BM) is a point of known elevation.\n4. GTS benchmarks in India are set by Survey of India.\n5. Contour lines connect points of equal elevation.\n6. Closely spaced contours show steep slopes clearly.\n\nMEMORY T"
     }
   ]
 }
