@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-25T03:51:54.048Z",
+  "lastUpdated": "2026-12-25T04:51:33.538Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1823,6 +1823,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: ISRO Missions, Science, Defence & Climate Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. ISRO launched NVS-02 navigation satellite successfully.\n2. Gaganyaan uncrewed test flight held in August 2026.\n3. India tested Agni-P ballistic missile in Oct 2026.\n4. COP31 climate summit held in late 2026.\n5. DRDO test-fired Pinaka rocket system in Sept 2026.\n6. India launched Earth Observation Satellite EOS-08.\n\nMEMOR"
+    },
+    {
+      "id": "hm_05",
+      "topic": "Satavahanas, Kakatiyas & Qutb Shahis of Telangana",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-25T04:51:33.538Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Satavahanas, Kakatiyas & Qutb Shahis of Telangana | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Satavahanas capital was Kotilingala in Karimnagar.\n2. Simukha was the founder of the Satavahana dynasty.\n3. Kakatiya capital shifted from Hanumakonda to Warangal.\n4. Rudramadevi was the famous Kakatiya queen who ruled.\n5. Qutb Shahi dynasty founded Golconda by Sultan Quli.\n6. Hyderabad city was built by Muhammad Quli Qutb Shah.\n"
     }
   ]
 }
