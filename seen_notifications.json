@@ -1,11 +1,7 @@
 {
-  "lastCheckedAt": "2026-12-24T07:58:04.646Z",
-  "lastStatus": "No new notification today",
+  "lastCheckedAt": "2026-12-25T08:15:00.481Z",
+  "lastStatus": "Sent 2 new notice(s)",
   "lastFailedSites": [
-    {
-      "site": "tgpsc.gov.in",
-      "error": "HTTP 403"
-    },
     {
       "site": "cdma.telangana.gov.in",
       "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
@@ -80,6 +76,28 @@
       "qualification": "VERIFY ON OFFICIAL PDF",
       "url": "https://ibpsreg.ibps.in/ippblmay26/",
       "firstSeenAt": "2026-12-23T07:57:41.397Z"
+    },
+    {
+      "id": "48968f46fcc8b5bd",
+      "site": "tgpsc.gov.in",
+      "department": "TGPSC (Telangana)",
+      "title": "APPLICATION FOR VARIOUS TECHNICAL POSTS (08/G/MS/2026)",
+      "vacancies": "VERIFY ON OFFICIAL PDF",
+      "lastDate": "VERIFY ON OFFICIAL PDF",
+      "qualification": "VERIFY ON OFFICIAL PDF",
+      "url": "https://application.tgpsc.gov.in/CandidateEntryG082026",
+      "firstSeenAt": "2026-12-25T08:15:00.481Z"
+    },
+    {
+      "id": "1bb8bd77a8c2836e",
+      "site": "ibps.in",
+      "department": "IBPS",
+      "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
+      "vacancies": "VERIFY ON OFFICIAL PDF",
+      "lastDate": "VERIFY ON OFFICIAL PDF",
+      "qualification": "Any Degree",
+      "url": "https://www.ibps.in/index.php/management-trainees-xvi/",
+      "firstSeenAt": "2026-12-25T08:15:00.481Z"
     }
   ]
 }
