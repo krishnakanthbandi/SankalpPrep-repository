@@ -28,6 +28,7 @@ const __dirname = path.dirname(__filename);
 const REPO_ROOT = path.resolve(__dirname, '..');
 const COVERED_FILE = path.join(REPO_ROOT, 'covered_topics.json');
 const SEEN_FILE = path.join(REPO_ROOT, 'seen_notifications.json');
+const ASKED_FILE = path.join(REPO_ROOT, 'asked_questions.json');
 
 // 7 Official Government Recruitment Portals (plain HTTP fetch, zero Gemini search dependency)
 const OFFICIAL_PORTALS = [
@@ -164,6 +165,21 @@ function writeJsonAtomic(filePath, data) {
   const tmp = `${filePath}.tmp`;
   fs.writeFileSync(tmp, `${JSON.stringify(data, null, 2)}\n`, 'utf8');
   fs.renameSync(tmp, filePath);
+}
+
+function normalizeQuestionText(q) {
+  return String(q || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+}
+function questionHash(q) {
+  return crypto.createHash('sha256').update(normalizeQuestionText(q)).digest('hex').slice(0, 16);
+}
+function loadAskedState() {
+  const raw = readJsonSafe(ASKED_FILE, null);
+  const asked = Array.isArray(raw?.asked) ? raw.asked : [];
+  return { asked };
+}
+function saveAskedState(asked) {
+  writeJsonAtomic(ASKED_FILE, { asked: asked.slice(-2000), lastUpdated: new Date().toISOString() });
 }
 
 function extractTextFromInteraction(payload) {
@@ -304,39 +320,65 @@ async function generateStudyCapsule({ apiKey, item, dateKey, cycle }) {
     '    }',
     '  ]',
     '}',
-    'Counts: 5-7 keyPoints, 1 memoryHook, EXACTLY 3 mcqs with verified correctIndex (0=A, 1=B, 2=C, 3=D).',
+    'Counts: 5-7 keyPoints, 1 memoryHook, EXACTLY 5 mcqs with verified correctIndex (0=A, 1=B, 2=C, 3=D). Make sure all 5 questions are distinct.',
   ].join('\n');
 
-  const res = await fetch('https://generativelanguage.googleapis.com/v1/interactions', {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      'x-goog-api-key': apiKey,
-    },
-    body: JSON.stringify({
-      model: 'gemini-3.5-flash-lite',
-      input: prompt,
-      generation_config: {
-        temperature: 0.2,
-        thinking_level: 'medium',
-      },
-    }),
-    signal: AbortSignal.timeout(25000),
-  });
-
-  const bodyText = await res.text();
-  if (!res.ok) {
-    throw new Error(`Gemini API HTTP ${res.status}: ${bodyText.slice(0, 260)}`);
+  const models = ['gemini-3.5-flash-lite', 'gemini-2.5-flash', 'gemini-2.0-flash'];
+  let parsed;
+  let lastErr = null;
+  for (const model of models) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        const res = await fetch('https://generativelanguage.googleapis.com/v1/interactions', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'x-goog-api-key': apiKey,
+          },
+          body: JSON.stringify({
+            model,
+            input: prompt,
+            generation_config: {
+              temperature: 0.2,
+              thinking_level: 'medium',
+            },
+          }),
+          signal: AbortSignal.timeout(25000),
+        });
+        bodyText = await res.text();
+        if (!res.ok) {
+          if (res.status === 503 || res.status === 429) {
+            lastErr = new Error(`Gemini API HTTP ${res.status}: ${bodyText.slice(0, 260)}`);
+            await new Promise((r) => setTimeout(r, 1500));
+            continue;
+          }
+          throw new Error(`Gemini API HTTP ${res.status}: ${bodyText.slice(0, 260)}`);
+        }
+        try {
+          parsed = extractJsonObject(extractTextFromInteraction(JSON.parse(bodyText)));
+          lastErr = null;
+          break;
+        } catch (e) {
+          lastErr = e;
+          await new Promise((r) => setTimeout(r, 800));
+          continue;
+        }
+      } catch (e) {
+        lastErr = e;
+        await new Promise((r) => setTimeout(r, 800));
+        continue;
+      }
+    }
+    if (lastErr === null) break;
   }
-
-  const parsed = extractJsonObject(extractTextFromInteraction(JSON.parse(bodyText)));
+  if (lastErr) throw lastErr;
   const keyPoints = Array.isArray(parsed.keyPoints)
     ? parsed.keyPoints.map((p) => String(p).replace(/[*_`]/g, '').trim()).filter(Boolean).slice(0, 7)
     : [];
   const mcqs = Array.isArray(parsed.mcqs)
     ? parsed.mcqs
         .filter((m) => m && m.question && Array.isArray(m.options) && m.options.length === 4)
-        .slice(0, 3)
+        .slice(0, 5)
         .map((m) => ({
           question: String(m.question).trim(),
           options: m.options.map((o) => String(o).trim()),
@@ -345,7 +387,7 @@ async function generateStudyCapsule({ apiKey, item, dateKey, cycle }) {
         }))
     : [];
 
-  if (keyPoints.length < 5 || mcqs.length < 3) {
+  if (keyPoints.length < 5 || mcqs.length < 5) {
     throw new Error(`Incomplete capsule returned (points=${keyPoints.length}, mcqs=${mcqs.length}).`);
   }
 
@@ -378,7 +420,7 @@ function formatCapsuleMessages(cap) {
 
   let kpList = cap.keyPoints.slice(0, 7).map((s) => s.slice(0, 78));
   let trick = cap.memoryHook.slice(0, 82);
-  let mcqList = cap.mcqs.slice(0, 3).map((m) => ({
+  let mcqList = cap.mcqs.slice(0, 5).map((m) => ({
     ...m,
     question: m.question.slice(0, 92),
     options: m.options.map((o) => o.slice(0, 22)),
@@ -450,12 +492,34 @@ async function runStudyCapsuleMode({ apiKey, botToken, chatId, dryRun, writeDry,
     `Selected syllabus topic [${topic.id}] "${topic.topic}" (${topic.subject} · ${topic.exam}) | Cycle ${nextCycle}${wrapped ? ' (new cycle)' : ''} | Weak-area weight: ${weakCount}/${state.syllabus.length} (${Math.round((weakCount / state.syllabus.length) * 100)}%)`
   );
 
-  const cap = await generateStudyCapsule({
-    apiKey,
-    item: topic,
-    dateKey: ist.dateKey,
-    cycle: nextCycle,
-  });
+  const askedState = loadAskedState();
+  const askedHashes = new Set(askedState.asked.map((a) => a.hash));
+  let cap;
+  let attempts = 0;
+  while (true) {
+    attempts++;
+    const candidate = await generateStudyCapsule({
+      apiKey,
+      item: topic,
+      dateKey: ist.dateKey,
+      cycle: nextCycle,
+    });
+    const newHashes = candidate.mcqs.map((m) => questionHash(m.question));
+    const allNew = newHashes.every((h) => !askedHashes.has(h));
+    const distinct = new Set(newHashes).size === newHashes.length;
+    if (allNew && distinct) {
+      cap = candidate;
+      cap.mcqs.forEach((m, i) => {
+        askedHashes.add(newHashes[i]);
+        askedState.asked.push({ hash: newHashes[i], text: normalizeQuestionText(m.question), askedAt: new Date().toISOString() });
+      });
+      break;
+    }
+    if (attempts >= 5) {
+      throw new Error('Could not generate 5 non-duplicate questions after 5 attempts.');
+    }
+  }
+  saveAskedState(askedState.asked);
 
   const { plainMessage, htmlMessage, kpCount, mcqCount } = formatCapsuleMessages(cap);
 
