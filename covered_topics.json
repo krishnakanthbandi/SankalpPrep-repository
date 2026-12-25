@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-25T12:51:07.354Z",
+  "lastUpdated": "2026-12-25T13:51:06.876Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1984,6 +1984,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Indian Geography: Monsoon, Rivers, Soils & Minerals | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Southwest monsoon hits Kerala coast around June 1.\n2. Godavari is India's second longest river after Ganga.\n3. Krishna river originates at Mahabaleshwar in Maharashtra.\n4. Regur (Black cotton soil) covers parts of Telangana.\n5. Singareni Collieries in TS mines rich coal reserves.\n6. Ramagundam is famous for thermal pow"
+    },
+    {
+      "id": "sc_01",
+      "topic": "General Science, Human Diseases, Environment & Disasters",
+      "subject": "Science & G4 Aptitude",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-25T13:51:06.876Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: General Science, Human Diseases, Environment & Disasters | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Rabies virus attacks the central nervous system.\n2. Vitamin C deficiency causes scurvy disease.\n3. Chipko Movement started in Chamoli district, 1973.\n4. Bhopal Gas Tragedy occurred on Dec 3, 1984.\n5. Mission Kakatiya revived 46,531 tanks in Telangana.\n6. Kawal Tiger Reserve is located in Adilabad, TS.\n\nMEMORY TRIC"
     }
   ]
 }
