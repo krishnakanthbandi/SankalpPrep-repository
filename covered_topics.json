@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-25T02:51:48.751Z",
+  "lastUpdated": "2026-12-25T03:19:03.288Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1784,6 +1784,25 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Surveying & Levelling: Chain, Compass, Benchmarks & Cont | EXAM: AE/TPBO\n\nKEY POINTS:\n1. Metric chain length is 20m or 30m with 100 links.\n2. Compass uses Magnetic North as reference meridian.\n3. Bench Mark (BM) is a point of known elevation.\n4. GTS benchmarks in India are set by Survey of India.\n5. Contour lines connect points of equal elevation.\n6. Closely spaced contours show steep slopes clearly.\n\nMEMORY T"
+    },
+    {
+      "id": "po_02",
+      "topic": "Parliament, State Legislature & 73rd/74th Local Bodies",
+      "subject": "Indian Polity",
+      "exam": "G2/G3/G4/TPBO",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-25T03:19:03.288Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Parliament, State Legislature & 73rd/74th Local Bodies | EXAM: G2/G3/G4/TPBO\n\nKEY POINTS:\n1. Art 79: Parliament has Lok Sabha, Rajya Sabha & President.\n2. Art 168: State Legislature has Vidhan Sabha & Parishad.\n3. 73rd Amendment (1992): Added Part IX for Panchayats.\n4. 74th Amendment (1992): Added Part IX-A for Municipalities.\n5. Telangana has 33 Districts and 129 ULBs for local rule.\n6. 11th Schedule has 29 m"
     }
   ]
 }
