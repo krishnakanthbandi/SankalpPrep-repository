@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-25T11:51:23.444Z",
+  "lastUpdated": "2026-12-25T12:51:07.354Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1964,6 +1964,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Water Supply (IS 10500), Sewage, Highways & Estimation | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 10500 drinking water pH limit is 6.5 to 8.5.\n2. Max permissible TDS limit is 500 mg/l.\n3. BOD5 test at 20°C measures organic sewage.\n4. IRC recommends camber of 2% for heavy rain.\n5. Plinth area estimate is a rough cost method.\n6. Residual chlorine in water supply is 0.2 mg/l.\n\nMEMORY TRICK: IS pH 6-8, TDS 500, BOD 20C, I"
+    },
+    {
+      "id": "ge_03",
+      "topic": "Indian Geography: Monsoon, Rivers, Soils & Minerals",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-25T12:51:07.354Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Geography: Monsoon, Rivers, Soils & Minerals | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Southwest monsoon hits Kerala coast around June 1.\n2. Godavari is India's second longest river after Ganga.\n3. Krishna river originates at Mahabaleshwar in Maharashtra.\n4. Regur (Black cotton soil) covers parts of Telangana.\n5. Singareni Collieries in TS mines rich coal reserves.\n6. Ramagundam is famous for thermal pow"
     }
   ]
 }
