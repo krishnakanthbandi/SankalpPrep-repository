@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-25T04:51:33.538Z",
+  "lastUpdated": "2026-12-25T05:52:54.202Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1841,6 +1841,22 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Satavahanas, Kakatiyas & Qutb Shahis of Telangana | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Satavahanas capital was Kotilingala in Karimnagar.\n2. Simukha was the founder of the Satavahana dynasty.\n3. Kakatiya capital shifted from Hanumakonda to Warangal.\n4. Rudramadevi was the famous Kakatiya queen who ruled.\n5. Qutb Shahi dynasty founded Golconda by Sultan Quli.\n6. Hyderabad city was built by Muhammad Quli Qutb Shah.\n"
+    },
+    {
+      "id": "ae_04",
+      "topic": "Fluid Mechanics, Hydraulics & Soil Mechanics Basics",
+      "subject": "AE/AEE Civil",
+      "exam": "AE",
+      "examTags": [
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-25T05:52:54.202Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Fluid Mechanics, Hydraulics & Soil Mechanics Basics | EXAM: AE\n\nKEY POINTS:\n1. Specific weight of water is 9.81 kN/m³ at 4°C.\n2. Reynolds number < 2000 means laminar flow in pipes.\n3. Darcy's law governs water flow speed in soils.\n4. Void ratio is volume of voids to soil solids.\n5. Bulk modulus measures fluid compression resistance.\n6. IS 2720 covers standard laboratory soil tests.\n\nMEMORY TRICK: Darcy loves s"
     }
   ]
 }
