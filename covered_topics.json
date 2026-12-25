@@ -1,9 +1,9 @@
 {
   "syllabusVersion": "tgpsc-5in1-v1",
-  "cycle": 3,
+  "cycle": 4,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-25T14:51:25.581Z",
+  "lastUpdated": "2026-12-25T15:51:08.521Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2022,6 +2022,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Secretarial Reasoning, Arithmetic, DI & Basic English | EXAM: G4/G2/G3\n\nKEY POINTS:\n1. BODMAS rule fixes the order of math operations.\n2. Percentage means parts per hundred (x/100).\n3. Average = Sum of all terms divided by total count.\n4. Coding-Decoding uses letter position numbers (A=1).\n5. Data Interpretation (DI) uses bar graphs and tables.\n6. Basic English covers active voice and direct speech.\n\nMEMORY TR"
+    },
+    {
+      "id": "ca_01",
+      "topic": "Telangana Welfare Schemes, Guarantees & Key G.O.s",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-25T15:51:08.521Z",
+      "cycle": 4,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana Welfare Schemes, Guarantees & Key G.O.s | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Mahalakshmi scheme gives free bus travel for women in TS.\n2. Rythu Bharosa provides financial aid to farmers per acre.\n3. Indiramma Indlu scheme offers financial aid for house building.\n4. Cheyutha pension provides financial support to vulnerable groups.\n5. Gruha Jyoti scheme gives free electricity up to 200 units.\n\nMEMO"
     }
   ]
 }
