@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-25T07:53:14.159Z",
+  "lastUpdated": "2026-12-25T08:51:43.362Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1893,6 +1893,22 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Telangana Society, Festivals, Art & Social Issues | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Bathukamma festival is celebrated for 9 days during Durgashtami.\n2. Bonalu is a state festival celebrated in Ashada masam.\n3. Cherial Scroll Painting is a traditional art of Jangaon dist.\n4. Nirmal toys are famous wooden crafts from Adilabad district.\n5. Sammakka Saralamma Jatara is held every 2 years in Medaram.\n6. Perini Thand"
+    },
+    {
+      "id": "tp_04",
+      "topic": "Roofs, Trusses, Stairs, Doors & Municipal Building Rules",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO",
+      "examTags": [
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-25T08:51:43.362Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Roofs, Trusses, Stairs, Doors & Municipal Building Rules | EXAM: TPBO\n\nKEY POINTS:\n1. Minimum width of stairs in residential buildings is 90 cm.\n2. Rise of a stair (step height) should be max 15 cm.\n3. Tread of a stair (step width) should be min 30 cm.\n4. King post truss is ideal for spans up to 8 meters.\n5. TS Building Rules: Max permissible FAR depends on road width.\n6. Minimum set-back for plots up to 100 s"
     }
   ]
 }
