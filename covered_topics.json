@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-25T00:51:27.471Z",
+  "lastUpdated": "2026-12-25T01:51:24.072Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1750,6 +1750,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1969 Telangana Agitation, Mulki Rules & Six-Point Formula | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Mulki rules protect local jobs for permanent residents.\n2. 1969 agitation started for job and fund violations.\n3. Ravindranath began a fast unto death on Jan 8, 1969.\n4. Telangana Praja Samithi (TPS) led the 1969 political fight.\n5. Prime Minister Indira Gandhi announced the 8-Point Plan.\n6. Six-Point Formula came in 197"
+    },
+    {
+      "id": "tp_03",
+      "topic": "Foundations, Plinth, DPC & Damp-Proofing Basics",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-25T01:51:24.072Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Foundations, Plinth, DPC & Damp-Proofing Basics | EXAM: TPBO/AE\n\nKEY POINTS:\n1. Foundation transfers dead and live loads to the soil safely.\n2. Shallow foundations are used when top soil is strong.\n3. Plinth level is kept generally 450 mm above ground level.\n4. DPC (Damp Proof Course) stops moisture rising up walls.\n5. Standard DPC thickness is usually 25 mm (1 inch) thick.\n6. Bitumen is commonly used as a dam"
     }
   ]
 }
