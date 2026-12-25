@@ -3,7 +3,7 @@
   "cycle": 3,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-25T10:51:22.229Z",
+  "lastUpdated": "2026-12-25T11:51:23.444Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -1947,6 +1947,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1971–2014 Telangana Movement to Statehood Formation | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. 1972 Jai Andhra movement opposed Telangana safeguards.\n2. 2001 KCR founded TRS party for separate statehood.\n3. 2009 KCR fast-unto-death forced a govt announcement.\n4. Srikrishna Committee submitted its report in Dec 2010.\n5. Dec 9, 2009: Centre announced state formation steps.\n6. 2014 AP Reorganisation Act created Telangana s"
+    },
+    {
+      "id": "ae_05",
+      "topic": "Water Supply (IS 10500), Sewage, Highways & Estimation",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-25T11:51:23.444Z",
+      "cycle": 3,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Water Supply (IS 10500), Sewage, Highways & Estimation | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 10500 drinking water pH limit is 6.5 to 8.5.\n2. Max permissible TDS limit is 500 mg/l.\n3. BOD5 test at 20°C measures organic sewage.\n4. IRC recommends camber of 2% for heavy rain.\n5. Plinth area estimate is a rough cost method.\n6. Residual chlorine in water supply is 0.2 mg/l.\n\nMEMORY TRICK: IS pH 6-8, TDS 500, BOD 20C, I"
     }
   ]
 }
