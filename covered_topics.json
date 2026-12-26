@@ -3,7 +3,7 @@
   "cycle": 4,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-26T03:31:22.437Z",
+  "lastUpdated": "2026-12-26T03:35:39.876Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2097,6 +2097,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Indian Constitution: Preamble, Fundamental Rights & DPSP | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Preamble amended once by 42nd Amendment Act, 1976.\n2. Fundamental Rights borrowed from US Constitution (Part III\n3. Right to Property removed by 44th Amendment Act, 1978.\n4. DPSP borrowed from Ireland (Part IV, Articles 36-51).\n5. Article 32 is the heart and soul of the Constitution.\n\nMEMORY TRICK: US gives Rights"
+    },
+    {
+      "id": "ca_02",
+      "topic": "Telangana State Budget, Economy & Major Policy Updates",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-26T03:35:39.876Z",
+      "cycle": 4,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana State Budget, Economy & Major Policy Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. TS Budget focus: Agri & Irrigation [verify]\n2. Mahalakshmi scheme allocation increased [verify]\n3. Rythu Bharosa aid sent via DBT [verify]\n4. Indiramma Indlu housing targets poor [verify]\n5. TS IT exports crossed 2.5 lakh crore [verify]\n\nMEMORY TRICK: TS Budget 2026: Agri, Women & Housing are top 3 pillars!\n\nMCQs:\nQ"
     }
   ]
 }
