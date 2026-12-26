@@ -3,7 +3,7 @@
   "cycle": 4,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-26T07:35:41.962Z",
+  "lastUpdated": "2026-12-26T08:36:04.706Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2207,6 +2207,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Brick Bonds, Stone Masonry & Mortar Ratios | EXAM: TPBO/AE\n\nKEY POINTS:\n1. English bond has alternate headers and stretchers.\n2. Flemish bond uses alternate header/stretcher per course.\n3. King closer cuts a brick diagonally from corner to center.\n4. Ashlar stone masonry uses finely dressed stone blocks.\n5. General brick masonry mortar ratio is usually 1:6.\n\nMEMORY TRICK: English alternates full rows, Flemish "
+    },
+    {
+      "id": "hm_03",
+      "topic": "1956 Merger, SRC Report & Gentlemen's Agreement",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-26T08:36:04.706Z",
+      "cycle": 4,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: 1956 Merger, SRC Report & Gentlemen's Agreement | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. SRC (States Reorganization Commission) formed in Dec 1953.\n2. SRC recommended keeping Hyderabad state separate initially\n3. Gentlemen's Agreement signed on Feb 20, 1956.\n4. Burgula Ramakrishna Rao was the last Hyderabad CM.\n5. Andhra Pradesh state formed on Nov 1, 1956.\n\nMEMORY TRICK: SRC said stay separate, Feb 56 pact forced mer"
     }
   ]
 }
