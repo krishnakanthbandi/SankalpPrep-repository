@@ -3,7 +3,7 @@
   "cycle": 4,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-26T13:35:18.748Z",
+  "lastUpdated": "2026-12-26T14:36:18.602Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2316,6 +2316,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Foundations, Plinth, DPC & Damp-Proofing Basics | EXAM: TPBO/AE\n\nKEY POINTS:\n1. DPC (stops wall dampness) is laid at plinth level.\n2. Standard thickness of DPC is usually 2.5 cm.\n3. Bitumen is commonly used as a damp-proof material.\n4. Plinth height is generally 450 mm above ground level.\n5. Shallow foundations depth is less than width.\n\nMEMORY TRICK: DP-45: DPC stops water, Plinth is 450mm high!\n\nMCQs:\nQ1. St"
+    },
+    {
+      "id": "ae_03",
+      "topic": "Surveying & Levelling: Chain, Compass, Benchmarks & Contours",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-26T14:36:18.602Z",
+      "cycle": 4,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Surveying & Levelling: Chain, Compass, Benchmarks & Cont | EXAM: AE/TPBO\n\nKEY POINTS:\n1. Metric chain length is 20m or 30m with 100 or 150 links.\n2. Tally is fixed every 10m in metric chains for easy reading\n3. Prismatic compass uses 0 to 360 degree whole circle bearin\n4. Bench mark (fixed reference point) finds unknown elevation\n5. Contour lines (lines of equal elevation) never cross.\n\nMEMORY TRICK: Metric ch"
     }
   ]
 }
