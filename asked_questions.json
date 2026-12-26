@@ -1,4 +1,30 @@
 {
-  "asked": [],
-  "lastUpdated": null
+  "asked": [
+    {
+      "hash": "6eaf4d26659c8e4a",
+      "text": "which is code governs engineering drawing practice in india",
+      "askedAt": "2026-12-26T03:26:59.639Z"
+    },
+    {
+      "hash": "759b3eb3197b78dd",
+      "text": "what does r f stand for in engineering scales",
+      "askedAt": "2026-12-26T03:26:59.639Z"
+    },
+    {
+      "hash": "391d510ffc7fbef1",
+      "text": "a diagonal scale is used to measure up to how many units",
+      "askedAt": "2026-12-26T03:26:59.639Z"
+    },
+    {
+      "hash": "6248a017f3072668",
+      "text": "which line type is used for visible outlines in drawings",
+      "askedAt": "2026-12-26T03:26:59.639Z"
+    },
+    {
+      "hash": "f2f3ea1162b4654f",
+      "text": "dashed thin lines in engineering drawings indicate what",
+      "askedAt": "2026-12-26T03:26:59.639Z"
+    }
+  ],
+  "lastUpdated": "2026-12-26T03:26:59.639Z"
 }

@@ -3,7 +3,7 @@
   "cycle": 4,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-25T16:51:27.323Z",
+  "lastUpdated": "2026-12-26T03:27:00.652Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2060,6 +2060,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Asaf Jahis (Nizams) & Salar Jung Reforms | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Nizam-ul-Mulk founded Asaf Jahi dynasty in 1724 AD.\n2. Hyderabad became independent from the Mughal Empire.\n3. Salar Jung I served as Prime Minister from 1853 to 1883.\n4. Salar Jung divided Hyderabad state into 5 districts.\n5. Introduced paper currency and postal system.\n6. Replaced Persian with Urdu as official court language in 1884.\n\n"
+    },
+    {
+      "id": "tp_01",
+      "topic": "Engineering Drawing, Scales, Lines & IS Symbols",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-26T03:27:00.652Z",
+      "cycle": 4,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Engineering Drawing, Scales, Lines & IS Symbols | EXAM: TPBO/AE\n\nKEY POINTS:\n1. BIS SP 46 is standard code for engineering drawing practic\n2. R.F. (Representative Fraction) = Drawing size / Actual siz\n3. Plain scale shows two units or a unit and its fraction.\n4. Diagonal scale shows three continuous units (e.g., m, dm, \n5. Continuous thick line (Type A) is used for visible outline\n\nMEMORY TRICK: Plain = 2 unit"
     }
   ]
 }
