@@ -3,7 +3,7 @@
   "cycle": 4,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-26T14:36:18.602Z",
+  "lastUpdated": "2026-12-26T15:34:51.108Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2333,6 +2333,25 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Surveying & Levelling: Chain, Compass, Benchmarks & Cont | EXAM: AE/TPBO\n\nKEY POINTS:\n1. Metric chain length is 20m or 30m with 100 or 150 links.\n2. Tally is fixed every 10m in metric chains for easy reading\n3. Prismatic compass uses 0 to 360 degree whole circle bearin\n4. Bench mark (fixed reference point) finds unknown elevation\n5. Contour lines (lines of equal elevation) never cross.\n\nMEMORY TRICK: Metric ch"
+    },
+    {
+      "id": "po_02",
+      "topic": "Parliament, State Legislature & 73rd/74th Local Bodies",
+      "subject": "Indian Polity",
+      "exam": "G2/G3/G4/TPBO",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-26T15:34:51.108Z",
+      "cycle": 4,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Parliament, State Legislature & 73rd/74th Local Bodies | EXAM: G2/G3/G4/TPBO\n\nKEY POINTS:\n1. Article 79: Parliament includes Lok Sabha and Rajya Sabha.\n2. Article 168: Telangana has a Bicameral Legislature.\n3. 73rd Amendment 1992 added Part IX for Panchayats.\n4. 74th Amendment 1992 added Part IX-A for Municipalities.\n5. Telangana Panchayat Raj Act was passed in year 2018.\n\nMEMORY TRICK: 73 for Gram (villages),"
     }
   ]
 }
