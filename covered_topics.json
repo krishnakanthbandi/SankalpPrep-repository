@@ -3,7 +3,7 @@
   "cycle": 4,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-26T03:35:39.876Z",
+  "lastUpdated": "2026-12-26T03:39:07.585Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2117,6 +2117,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Telangana State Budget, Economy & Major Policy Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. TS Budget focus: Agri & Irrigation [verify]\n2. Mahalakshmi scheme allocation increased [verify]\n3. Rythu Bharosa aid sent via DBT [verify]\n4. Indiramma Indlu housing targets poor [verify]\n5. TS IT exports crossed 2.5 lakh crore [verify]\n\nMEMORY TRICK: TS Budget 2026: Agri, Women & Housing are top 3 pillars!\n\nMCQs:\nQ"
+    },
+    {
+      "id": "ae_01",
+      "topic": "Cement, Bricks, Timber & Concrete Tech (IS 456 Basics)",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-26T03:39:07.585Z",
+      "cycle": 4,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Cement, Bricks, Timber & Concrete Tech (IS 456 Basics) | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 456:2000 is the code for plain and reinforced concrete.\n2. Standard brick size is 19cm x 9cm x 9cm (without mortar).\n3. OPC 53 grade cement achieves 53 MPa strength in 28 days.\n4. Initial setting time of OPC cement is minimum 30 minutes.\n5. Concrete mix M20 means proportion of 1:1.5:3 by volume.\n\nMEMORY TRICK: IS 456 code"
     }
   ]
 }
