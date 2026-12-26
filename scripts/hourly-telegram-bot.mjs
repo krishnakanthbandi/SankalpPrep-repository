@@ -345,7 +345,7 @@ async function generateStudyCapsule({ apiKey, item, dateKey, cycle }) {
           }),
           signal: AbortSignal.timeout(25000),
         });
-        bodyText = await res.text();
+        const bodyText = await res.text();
         if (!res.ok) {
           if (res.status === 503 || res.status === 429) {
             lastErr = new Error(`Gemini API HTTP ${res.status}: ${bodyText.slice(0, 260)}`);
