@@ -3,7 +3,7 @@
   "cycle": 4,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-26T03:27:00.652Z",
+  "lastUpdated": "2026-12-26T03:31:22.437Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2077,6 +2077,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Engineering Drawing, Scales, Lines & IS Symbols | EXAM: TPBO/AE\n\nKEY POINTS:\n1. BIS SP 46 is standard code for engineering drawing practic\n2. R.F. (Representative Fraction) = Drawing size / Actual siz\n3. Plain scale shows two units or a unit and its fraction.\n4. Diagonal scale shows three continuous units (e.g., m, dm, \n5. Continuous thick line (Type A) is used for visible outline\n\nMEMORY TRICK: Plain = 2 unit"
+    },
+    {
+      "id": "po_01",
+      "topic": "Indian Constitution: Preamble, Fundamental Rights & DPSP",
+      "subject": "Indian Polity",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-26T03:31:22.437Z",
+      "cycle": 4,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Constitution: Preamble, Fundamental Rights & DPSP | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Preamble amended once by 42nd Amendment Act, 1976.\n2. Fundamental Rights borrowed from US Constitution (Part III\n3. Right to Property removed by 44th Amendment Act, 1978.\n4. DPSP borrowed from Ireland (Part IV, Articles 36-51).\n5. Article 32 is the heart and soul of the Constitution.\n\nMEMORY TRICK: US gives Rights"
     }
   ]
 }
