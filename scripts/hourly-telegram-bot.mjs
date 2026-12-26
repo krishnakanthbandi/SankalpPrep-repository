@@ -29,6 +29,7 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 const COVERED_FILE = path.join(REPO_ROOT, 'covered_topics.json');
 const SEEN_FILE = path.join(REPO_ROOT, 'seen_notifications.json');
 const ASKED_FILE = path.join(REPO_ROOT, 'asked_questions.json');
+const SENT_SLOTS_FILE = path.join(REPO_ROOT, 'sent_slots.json');
 
 // 7 Official Government Recruitment Portals (plain HTTP fetch, zero Gemini search dependency)
 const OFFICIAL_PORTALS = [
@@ -181,6 +182,20 @@ function loadAskedState() {
 function saveAskedState(asked) {
   writeJsonAtomic(ASKED_FILE, { asked: asked.slice(-2000), lastUpdated: new Date().toISOString() });
 }
+function getSlotId(ist) { return `${ist.dateKey}-${String(ist.hour).padStart(2, '0')}`; }
+function loadSentSlots() {
+  const raw = readJsonSafe(SENT_SLOTS_FILE, null);
+  const slots = Array.isArray(raw?.slots) ? raw.slots.filter((x) => typeof x === 'string') : [];
+  return { slots };
+}
+function saveSentSlots(slots) {
+  writeJsonAtomic(SENT_SLOTS_FILE, { slots: slots.slice(-500), lastUpdated: new Date().toISOString() });
+}
+function shouldSkipSlot({ slotId, sentSlots, forceSend, dryRun }) {
+  if (forceSend || dryRun) return false;
+  return sentSlots.includes(slotId);
+}
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 function extractTextFromInteraction(payload) {
   if (typeof payload?.output_text === 'string' && payload.output_text.trim()) {
@@ -233,18 +248,39 @@ function getSixMonthsAgoKey(istDateKey) {
   return d.toISOString().slice(0, 10);
 }
 
-async function telegramCall(botToken, method, payload) {
-  const res = await fetch(`https://api.telegram.org/bot${botToken}/${method}`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload),
-    signal: AbortSignal.timeout(15000),
-  });
-  const data = await res.json();
-  if (!res.ok || !data.ok) {
-    throw new Error(`Telegram ${method} failed: ${data.description || res.status}`);
+function telegramRetryDelayMs({ status, data, attempt }) {
+  const retryAfter = Number(data?.parameters?.retry_after);
+  if (status === 429 && Number.isFinite(retryAfter) && retryAfter >= 0) {
+    return Math.min(60000, Math.max(1000, retryAfter * 1000));
   }
-  return data;
+  return Math.min(15000, 1000 * 2 ** attempt);
+}
+async function telegramCall(botToken, method, payload, fetchImpl = fetch) {
+  let lastErr = null;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const res = await fetchImpl(`https://api.telegram.org/bot${botToken}/${method}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+        signal: AbortSignal.timeout(15000),
+      });
+      let data = {};
+      try { data = await res.json(); } catch { data = {}; }
+      if (res.ok && data.ok) return data;
+      const status = res.status;
+      lastErr = new Error(`Telegram ${method} failed: ${data.description || status}`);
+      const retryable = status === 429 || status >= 500;
+      if (!retryable || attempt === 2) throw lastErr;
+      await sleep(telegramRetryDelayMs({ status, data, attempt }));
+    } catch (e) {
+      if (e === lastErr) throw e;
+      lastErr = e;
+      if (attempt === 2) throw e;
+      await sleep(telegramRetryDelayMs({ status: 0, data: {}, attempt }));
+    }
+  }
+  throw lastErr || new Error(`Telegram ${method} failed`);
 }
 
 // ---------------------------------------------------------------------------
@@ -305,6 +341,7 @@ async function generateStudyCapsule({ apiKey, item, dateKey, cycle }) {
     '3. Give only exam-relevant facts: dates, names, places, articles, acts, numbers, Telangana-specific points.',
     `4. ${focusRule}`,
     '5. Never include topics outside Group-II/III/IV, TPBO or AE Civil syllabus.',
+    '6. Same topic may repeat ONLY with harder or new-angle questions. Exact repeats and same-level reworded repeats are banned. No All of the above / None of the above options. 4 distinct plausible options, one unambiguous answer.',
     'Return ONLY valid JSON (no markdown fences):',
     '{',
     `  "topicTitle": "${item.topic.slice(0, 56)}",`,
@@ -400,6 +437,74 @@ async function generateStudyCapsule({ apiKey, item, dateKey, cycle }) {
   };
 }
 
+
+// Static fallback bank: used ONLY when Gemini fails / duplicates exhaust.
+// Simple verified facts; each use is duplicate-checked vs asked history.
+const FALLBACK_MCQS = [
+  ['M20 concrete mix ratio is?', ['1:1.5:3','1:2:4','1:3:6','1:1:2'], 0, 'M20 = 1:1.5:3'],
+  ['DPC mainly stops?', ['Rising dampness','Rain noise','Heat','Cracks'], 0, 'DPC stops wall dampness'],
+  ['Standard brick size in India?', ['190x90x90 mm','200x100x100','230x110x70','150x75x75'], 0, 'Modular brick 190x90x90'],
+  ['IS 456 deals with?', ['Plain/RCC concrete','Steel','Soil','Roads'], 0, 'IS 456 = concrete code'],
+  ['Contour lines join points of?', ['Equal elevation','Equal slope','Equal area','Equal depth'], 0, 'Contour = equal height'],
+  ['Benchmark in levelling is?', ['Fixed reference point','Turning point','Staff point','Datum line'], 0, 'BM = known elevation'],
+  ['Camber in road is for?', ['Drainage','Speed','Grip only','Widening'], 0, 'Camber drains water'],
+  ['Telangana formation day?', ['2 June 2014','1 Nov 1956','15 Aug 1947','26 Jan 1950'], 0, 'Formed 2 June 2014'],
+  ['Operation Polo was in?', ['1948','1956','1969','2014'], 0, 'Police action 1948'],
+  ['First CM of Telangana?', ['K. Chandrashekar Rao','N. Chandrababu','Y.S. Rajasekhara','Kiran Kumar'], 0, 'KCR first CM'],
+  ['Article 370 related to?', ['Jammu & Kashmir','Telangana','Goa','Sikkim'], 0, 'Art 370 J&K'],
+  ['73rd Amendment relates to?', ['Panchayati Raj','Municipalities','GST','Education'], 0, '73rd = Panchayat'],
+  ['74th Amendment relates to?', ['Municipalities','Panchayat','GST','Judiciary'], 0, '74th = Municipality'],
+  ['RBI established in?', ['1935','1947','1950','1969'], 0, 'RBI 1935'],
+  ['Repo rate is set by?', ['RBI','SEBI','NITI Aayog','Finance Ministry'], 0, 'RBI sets repo'],
+  ['Godavari river origin?', ['Trimbakeshwar','Mahabaleshwar','Amarkantak','Coorg'], 0, 'Godavari Trimbak'],
+  ['Krishna river flows through?', ['Telangana','Rajasthan','Punjab','Assam'], 0, 'Krishna in Telangana'],
+  ['Charminar built by?', ['Quli Qutb Shah','Akbar','Aurangzeb','Salar Jung'], 0, 'Built 1591 Qutb Shah'],
+  ['Salar Jung was?', ['Diwan of Hyderabad','Nizam','Governor','CM'], 0, 'Salar Jung Diwan'],
+  ['Mulki rules related to?', ['Local jobs','Land tax','Water','Railways'], 0, 'Mulki = local jobs'],
+  ['Gentlemen Agreement year?', ['1956','1948','1969','2014'], 0, 'Agreement 1956'],
+  ['Unit of stress is?', ['N/mm2','kN','m','kg'], 0, 'Stress = force/area'],
+  ['Slump test measures?', ['Workability','Strength','Density','Setting'], 0, 'Slump = workability'],
+  ['Curing of concrete mainly for?', ['Hydration/strength','Colour','Weight','Speed'], 0, 'Curing aids hydration'],
+  ['Frog in brick helps?', ['Bonding mortar','Weight','Colour','Firing'], 0, 'Frog improves bond'],
+  ['Plinth level is?', ['Ground floor level','Roof level','Foundation base','Road level'], 0, 'Plinth = floor level'],
+  ['Septic tank works by?', ['Sedimentation','Filtration only','Boiling','Chlorination'], 0, 'Solids settle down'],
+  ['Gradient 1 in 100 means?', ['1 rise per 100 run','100 rise per 1','1 degree','100 m height'], 0, 'Rise/run ratio'],
+  ['Chain surveying suits?', ['Small flat area','Large hills','Sea','Forest dense'], 0, 'Chain for small area'],
+  ['Fundamental Rights are in?', ['Part III','Part IV','Part I','Part V'], 0, 'Rights Part III'],
+  ['DPSP are in?', ['Part IV','Part III','Part II','Part VI'], 0, 'DPSP Part IV'],
+  ['Preamble words socialist/secular added by?', ['42nd Amendment','44th','52nd','73rd'], 0, '42nd Amendment 1976'],
+  ['Hyderabad founded by?', ['Quli Qutb Shah','Asaf Jah I','Salar Jung','Akbar'], 0, 'Founded 1591'],
+  ['Kakatiya capital was?', ['Warangal','Hyderabad','Karimnagar','Nizamabad'], 0, 'Kakatiya Warangal'],
+  ['Ramappa temple is in?', ['Mulugu district','Hyderabad','Adilabad','Khammam'], 0, 'Ramappa Mulugu'],
+].map(([question, options, correctIndex, explanation]) => ({ question, options, correctIndex, explanation }));
+
+function buildFallbackCapsule({ topic, askedHashes }) {
+  const picked = [];
+  const seen = new Set(askedHashes);
+  for (const m of FALLBACK_MCQS) {
+    const h = questionHash(m.question);
+    if (seen.has(h)) continue;
+    seen.add(h);
+    // Rotate options so correct answer is not always A.
+    const shift = picked.length % 4;
+    const options = m.options.map((_, i) => m.options[(i + shift) % 4]);
+    const correctIndex = (m.correctIndex - shift + 4) % 4;
+    picked.push({ ...m, options, correctIndex });
+    if (picked.length === 5) break;
+  }
+  if (picked.length < 5) {
+    throw new Error(`Fallback question bank exhausted: only ${picked.length} new questions left, need 5. Add more fallback questions.`);
+  }
+  return {
+    topicTitle: `${topic.topic.slice(0, 48)} (fallback)`,
+    examTag: topic.exam,
+    keyPoints: picked.map((m) => m.explanation),
+    mcqs: picked,
+    memoryHook: 'Fallback hour: revise these 5 facts well.',
+    isFallback: true,
+  };
+}
+
 function formatCapsuleMessages(cap) {
   const letters = ['A', 'B', 'C', 'D'];
   const buildPlain = (kpList, mcqList, trick) => [
@@ -481,8 +586,14 @@ async function runStudyCapsuleMode({ apiKey, botToken, chatId, dryRun, writeDry,
     return;
   }
 
+  const slotId = getSlotId(ist);
+  const sentSlotsState = loadSentSlots();
+  if (shouldSkipSlot({ slotId, sentSlots: sentSlotsState.slots, forceSend, dryRun })) {
+    console.log(`Slot ${slotId} already sent. Skipping duplicate.`);
+    return;
+  }
   if (!apiKey) {
-    throw new Error('Missing GEMINI_API_KEY secret (required for study_capsule mode).');
+    console.warn('Missing GEMINI_API_KEY; will use static fallback questions.');
   }
 
   const state = loadCoveredState();
@@ -494,32 +605,33 @@ async function runStudyCapsuleMode({ apiKey, botToken, chatId, dryRun, writeDry,
 
   const askedState = loadAskedState();
   const askedHashes = new Set(askedState.asked.map((a) => a.hash));
-  let cap;
-  let attempts = 0;
-  while (true) {
-    attempts++;
-    const candidate = await generateStudyCapsule({
-      apiKey,
-      item: topic,
-      dateKey: ist.dateKey,
-      cycle: nextCycle,
-    });
-    const newHashes = candidate.mcqs.map((m) => questionHash(m.question));
-    const allNew = newHashes.every((h) => !askedHashes.has(h));
-    const distinct = new Set(newHashes).size === newHashes.length;
-    if (allNew && distinct) {
-      cap = candidate;
-      cap.mcqs.forEach((m, i) => {
-        askedHashes.add(newHashes[i]);
-        askedState.asked.push({ hash: newHashes[i], text: normalizeQuestionText(m.question), askedAt: new Date().toISOString() });
-      });
-      break;
-    }
-    if (attempts >= 5) {
-      throw new Error('Could not generate 5 non-duplicate questions after 5 attempts.');
+  let cap = null;
+  let lastGenErr = null;
+  if (apiKey) {
+    for (let attempts = 1; attempts <= 5 && !cap; attempts++) {
+      try {
+        const candidate = await generateStudyCapsule({
+          apiKey,
+          item: topic,
+          dateKey: ist.dateKey,
+          cycle: nextCycle,
+        });
+        const newHashes = candidate.mcqs.map((m) => questionHash(m.question));
+        const allNew = newHashes.every((h) => !askedHashes.has(h));
+        const distinct = new Set(newHashes).size === newHashes.length;
+        if (allNew && distinct) cap = candidate;
+        else lastGenErr = new Error('Duplicate questions generated.');
+      } catch (e) {
+        lastGenErr = e;
+        break; // all Gemini models already retried inside; go fallback
+      }
     }
   }
-  saveAskedState(askedState.asked);
+  if (!cap) {
+    console.warn(`Gemini capsule unavailable (${lastGenErr ? lastGenErr.message : 'no api key'}); using static fallback bank.`);
+    cap = buildFallbackCapsule({ topic, askedHashes });
+  }
+  const capHashes = cap.mcqs.map((m) => questionHash(m.question));
 
   const { plainMessage, htmlMessage, kpCount, mcqCount } = formatCapsuleMessages(cap);
 
@@ -537,6 +649,13 @@ async function runStudyCapsuleMode({ apiKey, botToken, chatId, dryRun, writeDry,
     });
     console.log(`Sent capsule [${topic.id}] "${cap.topicTitle}" (${plainMessage.length} chars) to Telegram.`);
   }
+  // Save asked history + slot ONLY after successful send (dry-run without writeDry returns above).
+  cap.mcqs.forEach((m, i) => {
+    askedState.asked.push({ hash: capHashes[i], text: normalizeQuestionText(m.question), askedAt: new Date().toISOString() });
+  });
+  saveAskedState(askedState.asked);
+  if (!sentSlotsState.slots.includes(slotId)) sentSlotsState.slots.push(slotId);
+  saveSentSlots(sentSlotsState.slots);
 
   // Record sent topic in covered_topics.json so topics never repeat until cycle ends
   const nowIso = new Date().toISOString();
@@ -877,7 +996,11 @@ async function main() {
   await runStudyCapsuleMode({ apiKey: geminiKey, botToken, chatId, dryRun, writeDry, forceSend, ist });
 }
 
-main().catch((err) => {
-  console.error('Hourly Telegram Bot failed:', err instanceof Error ? err.message : err);
-  process.exit(1);
-});
+export { getSlotId, shouldSkipSlot, buildFallbackCapsule, FALLBACK_MCQS, telegramCall, telegramRetryDelayMs, questionHash, formatCapsuleMessages, getIstClock };
+const isMain = process.argv[1] && path.resolve(process.argv[1]) === __filename;
+if (isMain) {
+  main().catch((err) => {
+    console.error('Hourly Telegram Bot failed:', err instanceof Error ? err.message : err);
+    process.exit(1);
+  });
+}
