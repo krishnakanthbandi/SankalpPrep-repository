@@ -3,7 +3,7 @@
   "cycle": 4,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-26T12:34:41.161Z",
+  "lastUpdated": "2026-12-26T13:35:18.748Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2299,6 +2299,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1969 Telangana Agitation, Mulki Rules & Six-Point Formula | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Mulki rules protect local jobs for Telangana people.\n2. 1969 agitation started for separate Telangana state.\n3. Ravindranath started a fast unto death in Khammam.\n4. All-Party Accord of 1969 tried to solve the crisis.\n5. Six-Point Formula came in 1973 to protect local rights.\n\nMEMORY TRICK: Mulki guards jobs, 69 brings f"
+    },
+    {
+      "id": "tp_03",
+      "topic": "Foundations, Plinth, DPC & Damp-Proofing Basics",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-26T13:35:18.748Z",
+      "cycle": 4,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Foundations, Plinth, DPC & Damp-Proofing Basics | EXAM: TPBO/AE\n\nKEY POINTS:\n1. DPC (stops wall dampness) is laid at plinth level.\n2. Standard thickness of DPC is usually 2.5 cm.\n3. Bitumen is commonly used as a damp-proof material.\n4. Plinth height is generally 450 mm above ground level.\n5. Shallow foundations depth is less than width.\n\nMEMORY TRICK: DP-45: DPC stops water, Plinth is 450mm high!\n\nMCQs:\nQ1. St"
     }
   ]
 }
