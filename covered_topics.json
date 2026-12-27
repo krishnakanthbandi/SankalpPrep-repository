@@ -3,7 +3,7 @@
   "cycle": 5,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-27T15:35:04.035Z",
+  "lastUpdated": "2026-12-27T16:35:03.983Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2683,6 +2683,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Cement, Bricks, Timber & Concrete Tech (IS 456 Basics) | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 456:2000 is used for plain and reinforced concrete.\n2. OPC 43 grade cement needs 28-day strength of 43 MPa.\n3. Standard brick size is 19cm x 9cm x 9cm in India.\n4. Water-cement ratio controls concrete strength directly.\n5. Initial setting time of OPC cement is 30 minutes min.\n\nMEMORY TRICK: IS 456 is concrete rule, 30 min"
+    },
+    {
+      "id": "hm_02",
+      "topic": "1948 Police Action (Operation Polo) & End of Nizam Rule",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-27T16:35:03.983Z",
+      "cycle": 5,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: 1948 Police Action (Operation Polo) & End of Nizam Rule | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Operation Polo began on Sept 13, 1948.\n2. Major General J.N. Chaudhuri led Indian forces.\n3. Nizam Mir Osman Ali Khan surrendered on Sept 17.\n4. Kasim Rizvi was the leader of the Razakars.\n5. Hyderabad state merged with Indian Union in 1948.\n\nMEMORY TRICK: Polo on Sept 13: Chaudhuri entered, Nizam surrendered Sept 1\n\nMCQs:"
     }
   ]
 }
