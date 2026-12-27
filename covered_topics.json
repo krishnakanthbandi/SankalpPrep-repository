@@ -3,7 +3,7 @@
   "cycle": 5,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-27T14:37:04.170Z",
+  "lastUpdated": "2026-12-27T15:35:04.035Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2666,6 +2666,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Telangana State Budget, Economy & Major Policy Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. TG 2026-27 budget focused on welfare and irrigation.\n2. Indiramma Indlu scheme got major fund allocation.\n3. Rythu Bharosa financial aid continued for farmers.\n4. State GSDP growth rate stays near national average.\n5. IT exports from Hyderabad crossed new milestones.\n\nMEMORY TRICK: Budget rules: Welfare first, then "
+    },
+    {
+      "id": "ae_01",
+      "topic": "Cement, Bricks, Timber & Concrete Tech (IS 456 Basics)",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-27T15:35:04.035Z",
+      "cycle": 5,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Cement, Bricks, Timber & Concrete Tech (IS 456 Basics) | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 456:2000 is used for plain and reinforced concrete.\n2. OPC 43 grade cement needs 28-day strength of 43 MPa.\n3. Standard brick size is 19cm x 9cm x 9cm in India.\n4. Water-cement ratio controls concrete strength directly.\n5. Initial setting time of OPC cement is 30 minutes min.\n\nMEMORY TRICK: IS 456 is concrete rule, 30 min"
     }
   ]
 }
