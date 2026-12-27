@@ -3,7 +3,7 @@
   "cycle": 5,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-27T11:37:35.466Z",
+  "lastUpdated": "2026-12-27T12:35:12.877Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2609,6 +2609,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Asaf Jahis (Nizams) & Salar Jung Reforms | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Nizam-ul-Mulk founded Asaf Jahi dynasty in 1724.\n2. Salar Jung I was the Prime Minister from 1853 to 1883.\n3. Salar Jung divided Hyderabad state into 5 districts.\n4. He replaced Persian with Urdu as court language.\n5. He established Darul Uloom high school in 1854.\n\nMEMORY TRICK: Salar Jung I (1853-83): 5 districts, Urdu court, Darul Ulo"
+    },
+    {
+      "id": "tp_01",
+      "topic": "Engineering Drawing, Scales, Lines & IS Symbols",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-27T12:35:12.877Z",
+      "cycle": 5,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Engineering Drawing, Scales, Lines & IS Symbols | EXAM: TPBO/AE\n\nKEY POINTS:\n1. IS 9609 guides engineering drawing practices.\n2. A0 drawing sheet size is 841 x 1189 mm.\n3. Border line width is 0.5 mm or more.\n4. Reduced scale is used for large buildings.\n5. Continuous thick line shows visible outlines.\n\nMEMORY TRICK: A zero is 841 by 1189 mm, thick lines show visible outlines.\n\nMCQs:\nQ1. What is the standard s"
     }
   ]
 }
