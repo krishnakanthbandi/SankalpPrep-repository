@@ -3,7 +3,7 @@
   "cycle": 4,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-27T03:34:58.128Z",
+  "lastUpdated": "2026-12-27T04:35:19.603Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2458,6 +2458,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Roofs, Trusses, Stairs, Doors & Municipal Building Rules | EXAM: TPBO\n\nKEY POINTS:\n1. Minimum width of stairs in residential buildings is 90 cm.\n2. Rise of a stair step is normally kept between 15 to 18 cm.\n3. Tread of a stair step should be at least 25 cm.\n4. King post truss is suitable for spans up to 8 meters.\n5. Queen post truss is used for spans from 8 to 12 meters.\n\nMEMORY TRICK: Stair rise 15-18cm, trea"
+    },
+    {
+      "id": "ca_06",
+      "topic": "Appointments, Reports, Indices & Rankings (Last 6 Months)",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-27T04:35:19.603Z",
+      "cycle": 4,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Appointments, Reports, Indices & Rankings (Last 6 Months) | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. TS ranked top in NITI Aayog export index 2026.\n2. India rank in Global Innovation Index 2026 is 38.\n3. TS new Chief Secretary took charge in July 2026.\n4. Swachh Survekshan 2026 top clean city is Indore.\n5. New CAG of India took office in September 2026.\n\nMEMORY TRICK: TS exports top, RBI changes, Innovation 38, "
     }
   ]
 }
