@@ -3,7 +3,7 @@
   "cycle": 5,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-27T16:35:03.983Z",
+  "lastUpdated": "2026-12-27T23:35:46.094Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2701,6 +2701,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1948 Police Action (Operation Polo) & End of Nizam Rule | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Operation Polo began on Sept 13, 1948.\n2. Major General J.N. Chaudhuri led Indian forces.\n3. Nizam Mir Osman Ali Khan surrendered on Sept 17.\n4. Kasim Rizvi was the leader of the Razakars.\n5. Hyderabad state merged with Indian Union in 1948.\n\nMEMORY TRICK: Polo on Sept 13: Chaudhuri entered, Nizam surrendered Sept 1\n\nMCQs:"
+    },
+    {
+      "id": "ec_01",
+      "topic": "Indian Economy: RBI, Repo Rate, Inflation & Union Budget",
+      "subject": "Economy",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-27T23:35:46.094Z",
+      "cycle": 5,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Economy: RBI, Repo Rate, Inflation & Union Budget | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. RBI established on April 1, 1935.\n2. RBI HQ shifted to Mumbai in 1937.\n3. Repo rate is the lending rate by RBI.\n4. CPI measures retail inflation in India.\n5. Union Budget presented on Feb 1 annually.\n6. First RBI Governor was Osborne Smith.\n\nMEMORY TRICK: RBI in 1935, Mumbai HQ, Feb 1 Budget, Repo pumps cash.\n\nMCQs:\nQ1. W"
     }
   ]
 }
