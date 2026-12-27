@@ -3,7 +3,7 @@
   "cycle": 4,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-27T00:34:31.850Z",
+  "lastUpdated": "2026-12-27T01:36:19.845Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2406,6 +2406,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Fluid Mechanics, Hydraulics & Soil Mechanics Basics | EXAM: AE\n\nKEY POINTS:\n1. Unit weight of water is 9.81 kN/m³ (standard density).\n2. Specific gravity of soil solids is generally 2.65.\n3. Void ratio (ratio of voids to solid volume) can exceed 1.\n4. Darcy's law governs water flow through porous soils.\n5. Reynolds number < 2000 means laminar pipe flow.\n\nMEMORY TRICK: Darcy loves flow, Reynolds checks pipe spe"
+    },
+    {
+      "id": "ec_02",
+      "topic": "Telangana Economy, Irrigation Projects & Agriculture",
+      "subject": "Economy",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-27T01:36:19.845Z",
+      "cycle": 4,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana Economy, Irrigation Projects & Agriculture | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Kaleshwaram Lift Irrigation is on Godavari River.\n2. Mission Kakatiya revived 46,531 village tanks.\n3. Rythu Bandhu gives investment support per acre.\n4. Palamuru-Ranga Reddy lifts water from Krishna.\n5. Mission Bhagiratha supplies safe drinking water.\n\nMEMORY TRICK: Kaleshwaram Godavari, Kakatiya Tanks, Bandhu Acres, Bima Li"
     }
   ]
 }
