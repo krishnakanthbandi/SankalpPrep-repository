@@ -3,7 +3,7 @@
   "cycle": 4,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-26T23:36:30.817Z",
+  "lastUpdated": "2026-12-27T00:34:31.850Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2390,6 +2390,22 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Satavahanas, Kakatiyas & Qutb Shahis of Telangana | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Simukha was the founder of the Satavahana dynasty.\n2. Kotilingal was an early Satavahana mint and town.\n3. Ganapatideva shifted the Kakatiya capital to Warangal.\n4. Rudramadevi ruled the Kakatiya kingdom as a warrior.\n5. Muhammad Quli Qutb Shah founded Hyderabad in 1591.\n\nMEMORY TRICK: Simukha started Satavahanas, Ganapati built"
+    },
+    {
+      "id": "ae_04",
+      "topic": "Fluid Mechanics, Hydraulics & Soil Mechanics Basics",
+      "subject": "AE/AEE Civil",
+      "exam": "AE",
+      "examTags": [
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-27T00:34:31.850Z",
+      "cycle": 4,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Fluid Mechanics, Hydraulics & Soil Mechanics Basics | EXAM: AE\n\nKEY POINTS:\n1. Unit weight of water is 9.81 kN/m³ (standard density).\n2. Specific gravity of soil solids is generally 2.65.\n3. Void ratio (ratio of voids to solid volume) can exceed 1.\n4. Darcy's law governs water flow through porous soils.\n5. Reynolds number < 2000 means laminar pipe flow.\n\nMEMORY TRICK: Darcy loves flow, Reynolds checks pipe spe"
     }
   ]
 }
