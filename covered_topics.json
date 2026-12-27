@@ -3,7 +3,7 @@
   "cycle": 4,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-27T06:36:48.170Z",
+  "lastUpdated": "2026-12-27T07:35:50.907Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2513,6 +2513,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Water Supply (IS 10500), Sewage, Highways & Estimation | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 10500:2012 sets Indian drinking water standards.\n2. Max permissible TDS (total dissolved solids) is 2000 mg/L.\n3. BOD (oxygen used by bacteria) standard value is 3 days at \n4. Camber (slope for drainage) in heavy rain roads is 2-3%.\n5. Plinth area estimation includes inner wall dimensions.\n\nMEMORY TRICK: IS water is 10500"
+    },
+    {
+      "id": "ge_03",
+      "topic": "Indian Geography: Monsoon, Rivers, Soils & Minerals",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-27T07:35:50.907Z",
+      "cycle": 4,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Geography: Monsoon, Rivers, Soils & Minerals | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Monsoon hits Kerala on June 1st.\n2. Godavari is South India's longest river.\n3. Krishna starts at Mahabaleshwar.\n4. Black soils suit cotton crops best.\n5. SCCL mines coal in Telangana.\n\nMEMORY TRICK: Monsoon June 1, Godavari longest, Black soil cotton.\n\nMCQs:\nQ1. Monsoon hits which Indian state first?\nA) Tamil Nadu | B"
     }
   ]
 }
