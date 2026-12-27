@@ -3,7 +3,7 @@
   "cycle": 5,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-27T13:39:22.786Z",
+  "lastUpdated": "2026-12-27T14:37:04.170Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2646,6 +2646,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Indian Constitution: Preamble, Fundamental Rights & DPSP | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Preamble amended only once by 42nd Amendment in 1976.\n2. Fundamental Rights borrowed from US Constitution, Part III\n3. Right to Property removed by 44th Amendment Act, 1978.\n4. DPSP borrowed from Ireland, listed in Part IV of Constitut\n5. Article 32 is the heart and soul of the Constitution.\n\nMEMORY TRICK: US give"
+    },
+    {
+      "id": "ca_02",
+      "topic": "Telangana State Budget, Economy & Major Policy Updates",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-27T14:37:04.170Z",
+      "cycle": 5,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana State Budget, Economy & Major Policy Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. TG 2026-27 budget focused on welfare and irrigation.\n2. Indiramma Indlu scheme got major fund allocation.\n3. Rythu Bharosa financial aid continued for farmers.\n4. State GSDP growth rate stays near national average.\n5. IT exports from Hyderabad crossed new milestones.\n\nMEMORY TRICK: Budget rules: Welfare first, then "
     }
   ]
 }
