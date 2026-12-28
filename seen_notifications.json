@@ -1,7 +1,11 @@
 {
-  "lastCheckedAt": "2026-12-27T07:54:31.535Z",
+  "lastCheckedAt": "2026-12-28T08:55:21.696Z",
   "lastStatus": "No new notification today",
   "lastFailedSites": [
+    {
+      "site": "tgpsc.gov.in",
+      "error": "HTTP 403"
+    },
     {
       "site": "cdma.telangana.gov.in",
       "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
