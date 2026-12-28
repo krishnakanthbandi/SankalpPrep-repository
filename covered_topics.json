@@ -3,7 +3,7 @@
   "cycle": 5,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-28T09:36:28.771Z",
+  "lastUpdated": "2026-12-28T10:37:52.623Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2901,6 +2901,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Parliament, State Legislature & 73rd/74th Local  (fallback) | EXAM: G2/G3/G4/TPBO\n\nKEY POINTS:\n1. BM = known elevation\n2. Camber drains water\n3. Formed 2 June 2014\n4. Police action 1948\n5. KCR first CM\n\nMEMORY TRICK: Fallback hour: revise these 5 facts well.\n\nMCQs:\nQ1. Benchmark in levelling is?\nA) Fixed reference point | B) Turning point | C) Staff point | D) Datum line\nAns: A — BM = known elevation\nQ2. Cambe"
+    },
+    {
+      "id": "ca_05",
+      "topic": "ISRO Missions, Science, Defence & Climate Updates",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-28T10:37:52.623Z",
+      "cycle": 5,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: ISRO Missions, Science, Defence & Climate Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. ISRO launched SSLV-D4 from Sriharikota in July 2026.\n2. India tested Agni-P missile successfully in August 2026.\n3. COP31 climate summit held in late 2026 (verify location).\n4. NRSC Hyderabad tracked monsoon patterns using RISAT data.\n5. NavIC expansion added L1 frequency satellites in Sep 2026.\n\nMEMORY TRICK: ISRO launc"
     }
   ]
 }
