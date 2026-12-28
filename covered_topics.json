@@ -3,7 +3,7 @@
   "cycle": 5,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-28T10:37:52.623Z",
+  "lastUpdated": "2026-12-28T11:35:42.056Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2921,6 +2921,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: ISRO Missions, Science, Defence & Climate Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. ISRO launched SSLV-D4 from Sriharikota in July 2026.\n2. India tested Agni-P missile successfully in August 2026.\n3. COP31 climate summit held in late 2026 (verify location).\n4. NRSC Hyderabad tracked monsoon patterns using RISAT data.\n5. NavIC expansion added L1 frequency satellites in Sep 2026.\n\nMEMORY TRICK: ISRO launc"
+    },
+    {
+      "id": "hm_05",
+      "topic": "Satavahanas, Kakatiyas & Qutb Shahis of Telangana",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-28T11:35:42.056Z",
+      "cycle": 5,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Satavahanas, Kakatiyas & Qutb Shahis of Telangana | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Satavahanas capital was Kotilingala in Karimnagar.\n2. Gautamiputra Satakarni ruled the vast empire.\n3. Kakatiya capital shifted from Hanumakonda to Warangal.\n4. Rudramadevi was the famous Kakatiya queen.\n5. Qutb Shahi dynasty founded Golconda in 1512.\n\nMEMORY TRICK: Sata-Kotilingala, Kaki-Warangal, Qutb-Golconda capitals!\n\nMCQs:"
     }
   ]
 }
