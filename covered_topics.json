@@ -3,7 +3,7 @@
   "cycle": 5,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-28T08:48:56.282Z",
+  "lastUpdated": "2026-12-28T09:36:28.771Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2882,6 +2882,25 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Surveying & Levelling: Chain, Compass, Benchmarks & Contours | EXAM: AE/TPBO\n\nKEY POINTS:\n1. Metric chain length is 20m or 30m long.\n2. A 20m chain has exactly 100 links.\n3. Fore bearing and back bearing differ by 180°.\n4. Benchmarks (known elevation points) use MSL datum.\n5. Contour lines connect points of equal elevation.\n\nMEMORY TRICK: Chain has 100 links, FB-BB is 180°, contours show slopes.\n\nMCQs:\nQ1. Wha"
+    },
+    {
+      "id": "po_02",
+      "topic": "Parliament, State Legislature & 73rd/74th Local Bodies",
+      "subject": "Indian Polity",
+      "exam": "G2/G3/G4/TPBO",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-28T09:36:28.771Z",
+      "cycle": 5,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Parliament, State Legislature & 73rd/74th Local  (fallback) | EXAM: G2/G3/G4/TPBO\n\nKEY POINTS:\n1. BM = known elevation\n2. Camber drains water\n3. Formed 2 June 2014\n4. Police action 1948\n5. KCR first CM\n\nMEMORY TRICK: Fallback hour: revise these 5 facts well.\n\nMCQs:\nQ1. Benchmark in levelling is?\nA) Fixed reference point | B) Turning point | C) Staff point | D) Datum line\nAns: A — BM = known elevation\nQ2. Cambe"
     }
   ]
 }
