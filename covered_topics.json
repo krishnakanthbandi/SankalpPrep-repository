@@ -3,7 +3,7 @@
   "cycle": 5,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-28T00:35:03.924Z",
+  "lastUpdated": "2026-12-28T01:35:10.527Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2739,6 +2739,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: National Schemes, New Acts, Bills & Cabinet Decisions | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Union Cabinet passed PM-Vikas scheme for artisans.\n2. Telangana launched Dalit Bandhu Phase-2 in July 2026.\n3. New Digital Data Protection rules set for 2026.\n4. Central govt approved Ken-Betwa river link update.\n5. Telangana cabinet approved new Industrial Policy 2026.\n\nMEMORY TRICK: PM-Vikas aids artisans, TS Indus"
+    },
+    {
+      "id": "tp_02",
+      "topic": "Brick Bonds, Stone Masonry & Mortar Ratios",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-28T01:35:10.527Z",
+      "cycle": 5,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Brick Bonds, Stone Masonry & Mortar Ratios | EXAM: TPBO/AE\n\nKEY POINTS:\n1. English bond uses alternate headers and stretchers.\n2. Flemish bond mixes header and stretcher in one course.\n3. Queen closer (half brick cut lengthwise) fits corners.\n4. Ashlar stone masonry has fine joints under 3mm thick.\n5. Rubble masonry uses rough stones with wide mortar joints.\n\nMEMORY TRICK: Eng: Header-Stretcher rows. Flemish: "
     }
   ]
 }
