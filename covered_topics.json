@@ -3,7 +3,7 @@
   "cycle": 5,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-28T07:35:54.426Z",
+  "lastUpdated": "2026-12-28T08:48:56.282Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2865,6 +2865,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Foundations, Plinth, DPC & Damp-Proofing Basics | EXAM: TPBO/AE\n\nKEY POINTS:\n1. Foundation transfers load safely to the subsoil.\n2. Plinth level is above ground level (at least 45cm).\n3. DPC (stops wall dampness) prevents moisture rise.\n4. Standard DPC thickness is 2.5 cm (1 inch).\n5. Bitumen is commonly used as a damp-proof material.\n\nMEMORY TRICK: FPDB: Four Pillars Drive Builders (Foundation, Plinth, DPC, \n"
+    },
+    {
+      "id": "ae_03",
+      "topic": "Surveying & Levelling: Chain, Compass, Benchmarks & Contours",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-28T08:48:56.282Z",
+      "cycle": 5,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Surveying & Levelling: Chain, Compass, Benchmarks & Contours | EXAM: AE/TPBO\n\nKEY POINTS:\n1. Metric chain length is 20m or 30m long.\n2. A 20m chain has exactly 100 links.\n3. Fore bearing and back bearing differ by 180°.\n4. Benchmarks (known elevation points) use MSL datum.\n5. Contour lines connect points of equal elevation.\n\nMEMORY TRICK: Chain has 100 links, FB-BB is 180°, contours show slopes.\n\nMCQs:\nQ1. Wha"
     }
   ]
 }
