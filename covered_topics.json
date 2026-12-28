@@ -3,7 +3,7 @@
   "cycle": 5,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-28T14:35:02.154Z",
+  "lastUpdated": "2026-12-28T15:34:47.329Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2991,6 +2991,22 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Telangana Society, Festivals, Art & Social Issues | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Bathukamma is a floral festival celebrated during Durgasht\n2. Bonalu festival is dedicated to Goddess Mahankali in Ashad\n3. Sammakka Saralamma Jatara is held biennially in Medaram, M\n4. Cheriyal scroll painting is a traditional folk art from Si\n5. Perini Thandavam is the ancient dance of warriors in Telan\n\nMEMORY TRICK: Bathukam"
+    },
+    {
+      "id": "tp_04",
+      "topic": "Roofs, Trusses, Stairs, Doors & Municipal Building Rules",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO",
+      "examTags": [
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-28T15:34:47.329Z",
+      "cycle": 5,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Roofs, Trusses, Stairs, Doors & Municipal Building Rules | EXAM: TPBO\n\nKEY POINTS:\n1. King post truss spans up to 8 meters.\n2. Queen post truss spans 8m to 12m.\n3. Stair pitch must be 25 to 40 degrees.\n4. Min stair width in TS rules is 1.0m.\n5. Standard door height is 2.1 meters.\n6. FSI (Floor Space Index) controls bulk.\n\nMEMORY TRICK: King 8m, Queen 12m, stair pitch 30, width 1m rule!\n\nMCQs:\nQ1. Max span for "
     }
   ]
 }
