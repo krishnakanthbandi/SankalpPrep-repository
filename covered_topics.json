@@ -3,7 +3,7 @@
   "cycle": 5,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-28T01:35:10.527Z",
+  "lastUpdated": "2026-12-28T02:35:35.104Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2756,6 +2756,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Brick Bonds, Stone Masonry & Mortar Ratios | EXAM: TPBO/AE\n\nKEY POINTS:\n1. English bond uses alternate headers and stretchers.\n2. Flemish bond mixes header and stretcher in one course.\n3. Queen closer (half brick cut lengthwise) fits corners.\n4. Ashlar stone masonry has fine joints under 3mm thick.\n5. Rubble masonry uses rough stones with wide mortar joints.\n\nMEMORY TRICK: Eng: Header-Stretcher rows. Flemish: "
+    },
+    {
+      "id": "hm_03",
+      "topic": "1956 Merger, SRC Report & Gentlemen's Agreement",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-28T02:35:35.104Z",
+      "cycle": 5,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: 1956 Merger, SRC Report & Gentlemen's Agreement | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. SRC recommended Hyderabad state retention with safeguards.\n2. Fazal Ali Commission submitted report on Dec 30, 1955.\n3. Gentlemen's Agreement signed on Feb 20, 1956.\n4. Burgula Ramakrishna Rao was Hyderabad CM before merger.\n5. Andhra Pradesh formed on Nov 1, 1956.\n\nMEMORY TRICK: SRC in 55, Deal in Feb 56, AP formed on Nov 1, 56!\n"
     }
   ]
 }
