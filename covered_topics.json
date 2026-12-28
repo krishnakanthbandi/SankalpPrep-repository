@@ -3,7 +3,7 @@
   "cycle": 5,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-28T11:35:42.056Z",
+  "lastUpdated": "2026-12-28T12:35:35.399Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -2939,6 +2939,22 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Satavahanas, Kakatiyas & Qutb Shahis of Telangana | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Satavahanas capital was Kotilingala in Karimnagar.\n2. Gautamiputra Satakarni ruled the vast empire.\n3. Kakatiya capital shifted from Hanumakonda to Warangal.\n4. Rudramadevi was the famous Kakatiya queen.\n5. Qutb Shahi dynasty founded Golconda in 1512.\n\nMEMORY TRICK: Sata-Kotilingala, Kaki-Warangal, Qutb-Golconda capitals!\n\nMCQs:"
+    },
+    {
+      "id": "ae_04",
+      "topic": "Fluid Mechanics, Hydraulics & Soil Mechanics Basics",
+      "subject": "AE/AEE Civil",
+      "exam": "AE",
+      "examTags": [
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-28T12:35:35.399Z",
+      "cycle": 5,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Fluid Mechanics, Hydraulics & Soil Mechanics Basics | EXAM: AE\n\nKEY POINTS:\n1. Specific gravity of soil solids is generally around 2.65.\n2. Unit weight of pure water is 9.81 kN/m3.\n3. Darcy's law applies to laminar flow in soils.\n4. Void ratio is the ratio of void to solid volume.\n5. Porosity is the ratio of void to total volume.\n\nMEMORY TRICK: DARCY law: velocity equals permeability times gradient (v = \n\nMCQs"
     }
   ]
 }
