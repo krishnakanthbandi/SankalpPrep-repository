@@ -3,7 +3,7 @@
   "cycle": 6,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-29T05:36:40.379Z",
+  "lastUpdated": "2026-12-29T06:36:16.266Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3158,6 +3158,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Asaf Jahis (Nizams) & Salar Jung Reforms (fallback) | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Art 370 J&K\n2. 73rd = Panchayat\n3. 74th = Municipality\n4. RBI 1935\n5. RBI sets repo\n\nMEMORY TRICK: Fallback hour: revise these 5 facts well.\n\nMCQs:\nQ1. Article 370 related to?\nA) Jammu & Kashmir | B) Telangana | C) Goa | D) Sikkim\nAns: A — Art 370 J&K\nQ2. 73rd Amendment relates to?\nA) Municipalities | B) GST | C) Education | D"
+    },
+    {
+      "id": "tp_01",
+      "topic": "Engineering Drawing, Scales, Lines & IS Symbols",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-29T06:36:16.266Z",
+      "cycle": 6,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Engineering Drawing, Scales, Lines & IS Symbols | EXAM: TPBO/AE\n\nKEY POINTS:\n1. SP 46 is the main IS code for drawing practice.\n2. Reduced scale is used for large objects like buildings.\n3. Continuous thick line is used for visible outlines.\n4. Center lines are drawn using thin chain long-dashed.\n5. RF is drawing size divided by real size.\n\nMEMORY TRICK: SP46 guides lines; RF is drawing size over real size.\n\nM"
     }
   ]
 }
