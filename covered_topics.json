@@ -3,7 +3,7 @@
   "cycle": 6,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-29T04:34:44.752Z",
+  "lastUpdated": "2026-12-29T05:36:40.379Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3140,6 +3140,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Telangana Welfare Schemes, Guarantees & Key G.O.s | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Mahalakshmi scheme gives free bus travel for women.\n2. Rythu Bharosa provides investment support to farmers.\n3. Indiramma Indlu allots houses for poor families.\n4. Cheyutha pensions raised to 4000 rupees per month.\n5. Yuvasakirana offers youth skill development cards.\n\nMEMORY TRICK: MR-CIYA: Mahalakshmi, Rythu, Cheyutha,"
+    },
+    {
+      "id": "hm_01",
+      "topic": "Asaf Jahis (Nizams) & Salar Jung Reforms",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-29T05:36:40.379Z",
+      "cycle": 6,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Asaf Jahis (Nizams) & Salar Jung Reforms (fallback) | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Art 370 J&K\n2. 73rd = Panchayat\n3. 74th = Municipality\n4. RBI 1935\n5. RBI sets repo\n\nMEMORY TRICK: Fallback hour: revise these 5 facts well.\n\nMCQs:\nQ1. Article 370 related to?\nA) Jammu & Kashmir | B) Telangana | C) Goa | D) Sikkim\nAns: A — Art 370 J&K\nQ2. 73rd Amendment relates to?\nA) Municipalities | B) GST | C) Education | D"
     }
   ]
 }
