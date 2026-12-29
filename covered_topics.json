@@ -3,7 +3,7 @@
   "cycle": 6,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-29T07:33:13.997Z",
+  "lastUpdated": "2026-12-29T08:36:25.933Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3195,6 +3195,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Indian Constitution: Preamble, Fundamental Rights & DPSP | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Preamble amended once by 42nd Amendment Act, 1976.\n2. Fundamental Rights borrowed from USA Constitution (Part II\n3. Article 21 guarantees Right to Life and Personal Liberty.\n4. Right to Property removed by 44th Amendment Act, 1978.\n5. DPSP borrowed from Ireland Constitution (Part IV).\n\nMEMORY TRICK: US gives FRs, "
+    },
+    {
+      "id": "ca_02",
+      "topic": "Telangana State Budget, Economy & Major Policy Updates",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-29T08:36:25.933Z",
+      "cycle": 6,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana State Budget, Economy & Major Policy Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. TS Budget focuses heavily on welfare and irrigation.\n2. Rythu Bharosa provides financial aid to farmers.\n3. Mahalakshmi scheme gives free travel for women.\n4. Indiramma Indlu allots houses for the poor.\n5. IT sector growth target set for Tier-2 cities.\n\nMEMORY TRICK: BRIM: Budget, Rythu, Indiramma, Mahalakshmi.\n\nMCQ"
     }
   ]
 }
