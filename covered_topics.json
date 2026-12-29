@@ -3,7 +3,7 @@
   "cycle": 6,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-29T09:34:46.128Z",
+  "lastUpdated": "2026-12-29T10:35:28.575Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3232,6 +3232,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Cement, Bricks, Timber & Concrete Tech (IS 456 Basics) | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 456:2000 governs plain and reinforced concrete.\n2. Standard brick size is 19x9x9 cm (modular brick).\n3. OPC 53 grade achieves 53 MPa strength in 28 days.\n4. Initial setting time of OPC is minimum 30 minutes.\n5. Final setting time of cement is maximum 10 hours.\n\nMEMORY TRICK: IS 456 needs 30 min initial set; Brick size is "
+    },
+    {
+      "id": "hm_02",
+      "topic": "1948 Police Action (Operation Polo) & End of Nizam Rule",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-29T10:35:28.575Z",
+      "cycle": 6,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: 1948 Police Action (Operation Polo) & End of Nizam Rule | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Operation Polo started on Sept 13, 1948.\n2. Major General J.N. Chaudhuri led Indian troops.\n3. Nizam surrendered on Sept 17, 1948.\n4. K.M. Munshi was India's agent in Hyderabad.\n5. Syed Ahmed El Edroos commanded Nizam's army.\n\nMEMORY TRICK: Polo in Sept 48: Chaudhuri fought, Nizam surrendered!\n\nMCQs:\nQ1. Operation Polo beg"
     }
   ]
 }
