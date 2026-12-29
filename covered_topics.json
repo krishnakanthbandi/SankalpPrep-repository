@@ -3,7 +3,7 @@
   "cycle": 5,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-29T00:35:06.636Z",
+  "lastUpdated": "2026-12-29T01:39:34.698Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3062,6 +3062,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Water Supply (IS 10500), Sewage, Highways & Estimation | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 10500:2012 sets drinking water standards.\n2. Desirable TDS (dissolved solids) limit is 500 mg/l.\n3. BOD (microbe oxygen demand) standard for sewage is 30 mg/l\n4. IRC (Indian Roads Congress) governs highway designs.\n5. Plinth area estimation includes exterior walls.\n\nMEMORY TRICK: IS ten-five-hundred water, IRC roads, Plin"
+    },
+    {
+      "id": "ge_03",
+      "topic": "Indian Geography: Monsoon, Rivers, Soils & Minerals",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-29T01:39:34.698Z",
+      "cycle": 5,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Geography: Monsoon, Rivers, Soils & Minerals | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Southwest monsoon hits Kerala coast by June 1.\n2. Godavari is India's second longest river after Ganga.\n3. Krishna river originates near Mahabaleshwar in Maharashtra\n4. Regur (Black cotton soil) covers most of Telangana.\n5. Singareni in Telangana is famous for coal mines.\n\nMEMORY TRICK: Southwest brings rain, Godavari "
     }
   ]
 }
