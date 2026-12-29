@@ -3,7 +3,7 @@
   "cycle": 6,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-29T13:36:39.055Z",
+  "lastUpdated": "2026-12-29T14:35:45.698Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3305,6 +3305,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Brick Bonds, Stone Masonry & Mortar Ratios | EXAM: TPBO/AE\n\nKEY POINTS:\n1. King closer (half brick cut lengthwise) is used in bonds.\n2. English bond has alternate courses of headers and stretche\n3. Flemish bond has alternate header and stretcher in same co\n4. Standard brick size with mortar is 20cm x 10cm x 10cm.\n5. Ashlar masonry uses finely dressed stones with thin joints\n\nMEMORY TRICK: English has full rows"
+    },
+    {
+      "id": "hm_03",
+      "topic": "1956 Merger, SRC Report & Gentlemen's Agreement",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-29T14:35:45.698Z",
+      "cycle": 6,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: 1956 Merger, SRC Report & Gentlemen's Agreement (fallback) | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Godavari Trimbak\n2. Krishna in Telangana\n3. Built 1591 Qutb Shah\n4. Salar Jung Diwan\n5. Mulki = local jobs\n\nMEMORY TRICK: Fallback hour: revise these 5 facts well.\n\nMCQs:\nQ1. Godavari river origin?\nA) Trimbakeshwar | B) Mahabaleshwar | C) Amarkantak | D) Coorg\nAns: A — Godavari Trimbak\nQ2. Krishna river flows through?\nA"
     }
   ]
 }
