@@ -1,9 +1,9 @@
 {
   "syllabusVersion": "tgpsc-5in1-v1",
-  "cycle": 5,
+  "cycle": 6,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-29T03:35:23.948Z",
+  "lastUpdated": "2026-12-29T04:34:44.752Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3120,6 +3120,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Secretarial Reasoning, Arithmetic, DI & Basic English | EXAM: G4/G2/G3\n\nKEY POINTS:\n1. BODMAS rule: Brackets, Orders, Div, Multi, Add, Sub.\n2. Percentage means per hundred (x% = x/100).\n3. Simple Interest SI = (P  R  T) / 100.\n4. Average = Sum of items / Number of items.\n5. Pie charts show data using circle sectors.\n6. Active voice focuses on the doer of action.\n\nMEMORY TRICK: BODMAS is boss: Brackets first, t"
+    },
+    {
+      "id": "ca_01",
+      "topic": "Telangana Welfare Schemes, Guarantees & Key G.O.s",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-29T04:34:44.752Z",
+      "cycle": 6,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana Welfare Schemes, Guarantees & Key G.O.s | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Mahalakshmi scheme gives free bus travel for women.\n2. Rythu Bharosa provides investment support to farmers.\n3. Indiramma Indlu allots houses for poor families.\n4. Cheyutha pensions raised to 4000 rupees per month.\n5. Yuvasakirana offers youth skill development cards.\n\nMEMORY TRICK: MR-CIYA: Mahalakshmi, Rythu, Cheyutha,"
     }
   ]
 }
