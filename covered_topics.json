@@ -3,7 +3,7 @@
   "cycle": 6,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-29T06:36:16.266Z",
+  "lastUpdated": "2026-12-29T07:33:13.997Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3175,6 +3175,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Engineering Drawing, Scales, Lines & IS Symbols | EXAM: TPBO/AE\n\nKEY POINTS:\n1. SP 46 is the main IS code for drawing practice.\n2. Reduced scale is used for large objects like buildings.\n3. Continuous thick line is used for visible outlines.\n4. Center lines are drawn using thin chain long-dashed.\n5. RF is drawing size divided by real size.\n\nMEMORY TRICK: SP46 guides lines; RF is drawing size over real size.\n\nM"
+    },
+    {
+      "id": "po_01",
+      "topic": "Indian Constitution: Preamble, Fundamental Rights & DPSP",
+      "subject": "Indian Polity",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-29T07:33:13.997Z",
+      "cycle": 6,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Constitution: Preamble, Fundamental Rights & DPSP | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Preamble amended once by 42nd Amendment Act, 1976.\n2. Fundamental Rights borrowed from USA Constitution (Part II\n3. Article 21 guarantees Right to Life and Personal Liberty.\n4. Right to Property removed by 44th Amendment Act, 1978.\n5. DPSP borrowed from Ireland Constitution (Part IV).\n\nMEMORY TRICK: US gives FRs, "
     }
   ]
 }
