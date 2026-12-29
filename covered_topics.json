@@ -3,7 +3,7 @@
   "cycle": 6,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-29T10:35:28.575Z",
+  "lastUpdated": "2026-12-29T11:34:54.229Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3250,6 +3250,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1948 Police Action (Operation Polo) & End of Nizam Rule | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Operation Polo started on Sept 13, 1948.\n2. Major General J.N. Chaudhuri led Indian troops.\n3. Nizam surrendered on Sept 17, 1948.\n4. K.M. Munshi was India's agent in Hyderabad.\n5. Syed Ahmed El Edroos commanded Nizam's army.\n\nMEMORY TRICK: Polo in Sept 48: Chaudhuri fought, Nizam surrendered!\n\nMCQs:\nQ1. Operation Polo beg"
+    },
+    {
+      "id": "ec_01",
+      "topic": "Indian Economy: RBI, Repo Rate, Inflation & Union Budget",
+      "subject": "Economy",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-29T11:34:54.229Z",
+      "cycle": 6,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Economy: RBI, Repo Rate, Inflation & Union Budget | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. RBI established on April 1, 1935, under RBI Act 1934.\n2. RBI headquarters moved from Calcutta to Mumbai in 1937.\n3. Repo rate is the interest RBI charges commercial banks.\n4. Inflation is measured by CPI (Consumer Price Index) in Ind\n5. Union Budget is presented under Article 112 of the Constit\n\nMEMORY TRICK: RBI in Mumba"
     }
   ]
 }
