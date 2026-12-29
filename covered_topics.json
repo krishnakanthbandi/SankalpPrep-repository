@@ -3,7 +3,7 @@
   "cycle": 5,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-29T01:39:34.698Z",
+  "lastUpdated": "2026-12-29T02:34:59.838Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3082,6 +3082,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Indian Geography: Monsoon, Rivers, Soils & Minerals | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Southwest monsoon hits Kerala coast by June 1.\n2. Godavari is India's second longest river after Ganga.\n3. Krishna river originates near Mahabaleshwar in Maharashtra\n4. Regur (Black cotton soil) covers most of Telangana.\n5. Singareni in Telangana is famous for coal mines.\n\nMEMORY TRICK: Southwest brings rain, Godavari "
+    },
+    {
+      "id": "sc_01",
+      "topic": "General Science, Human Diseases, Environment & Disasters",
+      "subject": "Science & G4 Aptitude",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-29T02:34:59.838Z",
+      "cycle": 5,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: General Science, Human Diseases, Environment & Disasters | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Wildlife Protection Act passed in 1972 in India.\n2. KBR National Park is located in Hyderabad, Telangana.\n3. Rabies is caused by a virus transmitted by dog bites.\n4. Bhopal Gas Tragedy occurred on December 3, 1984.\n5. Kawal Tiger Reserve is located in Adilabad, Telangana.\n\nMEMORY TRICK: KBR in Hyd, Kawal in Adilab"
     }
   ]
 }
