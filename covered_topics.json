@@ -3,7 +3,7 @@
   "cycle": 6,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-29T12:35:06.852Z",
+  "lastUpdated": "2026-12-29T13:36:39.055Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3288,6 +3288,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: National Schemes, New Acts, Bills & Cabinet Decisions | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. PM Surya Ghar scheme gives free solar power to homes.\n2. TS Indiramma Indlu scheme provides housing for the poor.\n3. National Green Hydrogen Mission boosts clean fuel tech.\n4. Union Cabinet approved major infrastructure projects.\n5. Telangana Cabinet revised welfare scheme guidelines.\n\nMEMORY TRICK: Surya gives power"
+    },
+    {
+      "id": "tp_02",
+      "topic": "Brick Bonds, Stone Masonry & Mortar Ratios",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-29T13:36:39.055Z",
+      "cycle": 6,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Brick Bonds, Stone Masonry & Mortar Ratios | EXAM: TPBO/AE\n\nKEY POINTS:\n1. King closer (half brick cut lengthwise) is used in bonds.\n2. English bond has alternate courses of headers and stretche\n3. Flemish bond has alternate header and stretcher in same co\n4. Standard brick size with mortar is 20cm x 10cm x 10cm.\n5. Ashlar masonry uses finely dressed stones with thin joints\n\nMEMORY TRICK: English has full rows"
     }
   ]
 }
