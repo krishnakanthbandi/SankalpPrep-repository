@@ -3,7 +3,7 @@
   "cycle": 5,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-28T23:36:33.640Z",
+  "lastUpdated": "2026-12-29T00:35:06.636Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3045,6 +3045,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1971–2014 Telangana Movement to Statehood Formation | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. 1969 agitation was followed by a silent cultural revival p\n2. 2001: K. Chandrashekar Rao launched TRS party for separate\n3. 2009: KCR went on a fast-unto-death for Telangana statehoo\n4. 2009: Srikrishna Committee was formed to study the issue.\n5. 2011: Million March (mass protest event) was held in Hyder\n\nMEMORY TRICK: 2001 TR"
+    },
+    {
+      "id": "ae_05",
+      "topic": "Water Supply (IS 10500), Sewage, Highways & Estimation",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-29T00:35:06.636Z",
+      "cycle": 5,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Water Supply (IS 10500), Sewage, Highways & Estimation | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 10500:2012 sets drinking water standards.\n2. Desirable TDS (dissolved solids) limit is 500 mg/l.\n3. BOD (microbe oxygen demand) standard for sewage is 30 mg/l\n4. IRC (Indian Roads Congress) governs highway designs.\n5. Plinth area estimation includes exterior walls.\n\nMEMORY TRICK: IS ten-five-hundred water, IRC roads, Plin"
     }
   ]
 }
