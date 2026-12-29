@@ -3,7 +3,7 @@
   "cycle": 6,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-29T15:35:03.007Z",
+  "lastUpdated": "2026-12-29T16:35:33.249Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3339,6 +3339,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Strength of Materials: Stress, Strain, SFD & BMD Basics | EXAM: AE\n\nKEY POINTS:\n1. Stress (internal resisting force) unit is N/mm².\n2. Strain (change in length per original) has no unit.\n3. Hooke's Law: Stress is directly proportional to strain.\n4. Young's modulus (stress-to-strain ratio) for steel is 2x10\n5. SFD (Shear Force Diagram) jump happens at point loads.\n\nMEMORY TRICK: Stress over Strain is Young's Mo"
+    },
+    {
+      "id": "ge_01",
+      "topic": "Telangana Geography: Districts, Rivers, Soils & Forests",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-29T16:35:33.249Z",
+      "cycle": 6,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana Geography: Districts, Rivers, Soils & Forests | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Telangana has 33 districts and Mulugu is the largest fores\n2. Godavari is the longest river flowing through Telangana.\n3. Krishna is the second major interstate river in Telangana.\n4. Red soils (Chalka soils) cover about 48% of Telangana area\n5. Kaleshwaram project is built on the Godavari at Medigadda.\n\nMEMORY TRI"
     }
   ]
 }
