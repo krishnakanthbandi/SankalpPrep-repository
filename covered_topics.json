@@ -3,7 +3,7 @@
   "cycle": 6,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-29T08:36:25.933Z",
+  "lastUpdated": "2026-12-29T09:34:46.128Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3215,6 +3215,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Telangana State Budget, Economy & Major Policy Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. TS Budget focuses heavily on welfare and irrigation.\n2. Rythu Bharosa provides financial aid to farmers.\n3. Mahalakshmi scheme gives free travel for women.\n4. Indiramma Indlu allots houses for the poor.\n5. IT sector growth target set for Tier-2 cities.\n\nMEMORY TRICK: BRIM: Budget, Rythu, Indiramma, Mahalakshmi.\n\nMCQ"
+    },
+    {
+      "id": "ae_01",
+      "topic": "Cement, Bricks, Timber & Concrete Tech (IS 456 Basics)",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-29T09:34:46.128Z",
+      "cycle": 6,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Cement, Bricks, Timber & Concrete Tech (IS 456 Basics) | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 456:2000 governs plain and reinforced concrete.\n2. Standard brick size is 19x9x9 cm (modular brick).\n3. OPC 53 grade achieves 53 MPa strength in 28 days.\n4. Initial setting time of OPC is minimum 30 minutes.\n5. Final setting time of cement is maximum 10 hours.\n\nMEMORY TRICK: IS 456 needs 30 min initial set; Brick size is "
     }
   ]
 }
