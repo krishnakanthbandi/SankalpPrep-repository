@@ -3,7 +3,7 @@
   "cycle": 6,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-30T14:34:49.802Z",
+  "lastUpdated": "2026-12-30T15:35:10.172Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3651,6 +3651,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: General Science, Human Diseases, Environment & Disasters | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Rabies virus attacks the central nervous system.\n2. Vitamin C deficiency causes Scurvy disease.\n3. Bhopal Gas Tragedy occurred on Dec 3, 1984.\n4. Telangana's state bird is Pala Pitta (Indian Roller).\n5. The Air Act was enacted in India in 1981.\n6. Minamata disease is caused by Mercury poisoning.\n\nMEMORY TRICK: Rab"
+    },
+    {
+      "id": "g4_01",
+      "topic": "Secretarial Reasoning, Arithmetic, DI & Basic English",
+      "subject": "Science & G4 Aptitude",
+      "exam": "G4/G2/G3",
+      "examTags": [
+        "G4",
+        "G2",
+        "G3"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-30T15:35:10.172Z",
+      "cycle": 6,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Secretarial Reasoning, Arithmetic, DI & Basic English | EXAM: G4/G2/G3\n\nKEY POINTS:\n1. Arithmetic includes percentages, ratios, and averages.\n2. Data Interpretation involves reading bar charts and tables.\n3. Secretarial reasoning tests coding, blood relations, series.\n4. Basic English covers synonyms, antonyms, and grammar.\n5. DI graphs show data visually for quick calculation.\n6. BODMAS rule is essential for "
     }
   ]
 }
