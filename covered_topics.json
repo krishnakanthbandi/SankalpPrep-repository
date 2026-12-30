@@ -3,7 +3,7 @@
   "cycle": 6,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-30T03:35:11.082Z",
+  "lastUpdated": "2026-12-30T04:35:12.837Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3450,6 +3450,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Parliament, State Legislature & 73rd/74th Local Bodies | EXAM: G2/G3/G4/TPBO\n\nKEY POINTS:\n1. Art 79: Parliament has Lok Sabha, Rajya Sabha, and Preside\n2. Art 168: State Legislature has Vidhan Sabha and Parishad.\n3. 73rd Amendment 1992 added Panchayats (Part IX, Art 243).\n4. 74th Amendment 1992 added Municipalities (Part IX-A).\n5. Telangana Legislative Council has 40 members.\n\nMEMORY TRICK: Art 79 Parliament, "
+    },
+    {
+      "id": "ca_05",
+      "topic": "ISRO Missions, Science, Defence & Climate Updates",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-30T04:35:12.837Z",
+      "cycle": 6,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: ISRO Missions, Science, Defence & Climate Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. ISRO launched SPADEX for space docking technology.\n2. Mission Divyastra tested Agni-5 MIRV missile.\n3. COP29 climate summit was held in Baku, Azerbaijan.\n4. ISRO launched Proba-3 using PSLV-C60 rocket.\n5. DRDO tested Hypersonic Tech Demonstrator successfully.\n\nMEMORY TRICK: ISRO docks in space, Agni guards land, Baku tal"
     }
   ]
 }
