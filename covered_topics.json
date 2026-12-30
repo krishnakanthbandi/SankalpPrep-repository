@@ -1,9 +1,9 @@
 {
   "syllabusVersion": "tgpsc-5in1-v1",
-  "cycle": 6,
+  "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-30T15:35:10.172Z",
+  "lastUpdated": "2026-12-30T16:35:06.992Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3669,6 +3669,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Secretarial Reasoning, Arithmetic, DI & Basic English | EXAM: G4/G2/G3\n\nKEY POINTS:\n1. Arithmetic includes percentages, ratios, and averages.\n2. Data Interpretation involves reading bar charts and tables.\n3. Secretarial reasoning tests coding, blood relations, series.\n4. Basic English covers synonyms, antonyms, and grammar.\n5. DI graphs show data visually for quick calculation.\n6. BODMAS rule is essential for "
+    },
+    {
+      "id": "ca_01",
+      "topic": "Telangana Welfare Schemes, Guarantees & Key G.O.s",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-30T16:35:06.992Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana Welfare Schemes, Guarantees & Key G.O. (fallback) | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Agreement 1956\n2. Stress = force/area\n3. Slump = workability\n4. Curing aids hydration\n5. Frog improves bond\n\nMEMORY TRICK: Fallback hour: revise these 5 facts well.\n\nMCQs:\nQ1. Gentlemen Agreement year?\nA) 1956 | B) 1948 | C) 1969 | D) 2014\nAns: A — Agreement 1956\nQ2. Unit of stress is?\nA) kN | B) m | C) kg | D)"
     }
   ]
 }
