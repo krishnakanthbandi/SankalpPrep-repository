@@ -3,7 +3,7 @@
   "cycle": 6,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-30T05:35:19.918Z",
+  "lastUpdated": "2026-12-30T06:36:17.872Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3488,6 +3488,22 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Satavahanas, Kakatiyas & Qutb Shahis of Telangana | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Satavahanas capital was Kotilingala in Karimnagar.\n2. Simukha was the founder of Satavahana dynasty.\n3. Kakatiya Rudramadevi ruled from Warangal fort.\n4. Ganapathi Deva shifted capital to Orugallu.\n5. Qutb Shahis built Golconda fort in Hyderabad.\n\nMEMORY TRICK: Koti Satas, Oruga Kakatiyas, Golconda Qutb Shahis!\n\nMCQs:\nQ1. Who fo"
+    },
+    {
+      "id": "ae_04",
+      "topic": "Fluid Mechanics, Hydraulics & Soil Mechanics Basics",
+      "subject": "AE/AEE Civil",
+      "exam": "AE",
+      "examTags": [
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-30T06:36:17.872Z",
+      "cycle": 6,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Fluid Mechanics, Hydraulics & Soil Mechanics Basics | EXAM: AE\n\nKEY POINTS:\n1. Specific gravity of soil solids is generally 2.65.\n2. Void ratio can be greater than 1.0.\n3. Dynamic viscosity unit in SI is Ns/m².\n4. Pascal's law states pressure acts equally.\n5. Reynolds number below 2000 means laminar flow.\n6. Porosity is always less than 100%.\n\nMEMORY TRICK: Void ratio can exceed 1, but porosity is under 100%!\n"
     }
   ]
 }
