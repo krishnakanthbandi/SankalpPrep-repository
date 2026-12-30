@@ -3,7 +3,7 @@
   "cycle": 6,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-30T12:35:03.483Z",
+  "lastUpdated": "2026-12-30T13:35:32.237Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3611,6 +3611,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Water Supply (IS 10500), Sewage, Highways & Estimation | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 10500 drinking water pH limit is 6.5 to 8.5.\n2. Max permissible TDS limit in water is 500 mg/L.\n3. IRC recommends camber of 2 to 3 percent for CC roads.\n4. Sewer self-cleansing velocity should be at least 0.6 m/s.\n5. Plinth area estimation includes the outer wall area.\n\nMEMORY TRICK: IS pH 6.5-8.5, TDS 500, Camber 2-3%, S"
+    },
+    {
+      "id": "ge_03",
+      "topic": "Indian Geography: Monsoon, Rivers, Soils & Minerals",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-30T13:35:32.237Z",
+      "cycle": 6,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Geography: Monsoon, Rivers, Soils & Minerals | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Southwest monsoon brings rainfall to India from June to Se\n2. Godavari originates at Trimbakeshwar, length is 1465 km.\n3. Krishna river flows through Maharashtra, Karnataka, Telang\n4. Black cotton soil (Regur) is best for growing cotton in Te\n5. Singareni Collieries in Telangana is famous for coal minin\n\nMEMORY TRICK: "
     }
   ]
 }
