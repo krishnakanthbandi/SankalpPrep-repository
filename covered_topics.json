@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-31T02:35:10.138Z",
+  "lastUpdated": "2026-12-31T03:35:51.641Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3764,6 +3764,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Telangana State Budget, Economy & Major Policy Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. TS 2026-27 total budget outlay is approx 2.9 Lakh Crores.\n2. Highest allocation given to Agriculture and Irrigation sec\n3. Rythu Bharosa scheme provides investment support to farmer\n4. Mahalakshmi scheme offers free travel for women in RTC bus\n5. Indiramma Indlu scheme provides financial aid for houses.\n\nMEMORY TRIC"
+    },
+    {
+      "id": "ae_01",
+      "topic": "Cement, Bricks, Timber & Concrete Tech (IS 456 Basics)",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-31T03:35:51.641Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Cement, Bricks, Timber & Concrete Tech (IS 456 Basics) | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 456:2000 is used for plain and reinforced concrete.\n2. OPC 53 grade achieves 53 MPa strength in 28 days.\n3. Standard brick size in India is 19x9x9 cm.\n4. DPC (stops moisture rise) is vital in brick walls.\n5. Timber moisture content for building should be 12%.\n\nMEMORY TRICK: IS 456 is concrete Bible; Brick is 19x9x9; M20 i"
     }
   ]
 }
