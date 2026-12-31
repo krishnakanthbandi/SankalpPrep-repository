@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-31T12:34:50.435Z",
+  "lastUpdated": "2026-12-31T13:35:08.248Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3946,6 +3946,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1969 Telangana Agitation, Mulki Rules & Six-Point Formula | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. 1969 Agitation started demanding separate Telangana state.\n2. Ravindranath started a fast unto death in Khammam in 1969.\n3. TPS party was formed by Chenna Reddy in 1969.\n4. Mulki rules protect local jobs for Hyderabad natives.\n5. Six-Point Formula came in 1973 to solve job disputes.\n\nMEMORY TRICK: Khammam fast (1969) led"
+    },
+    {
+      "id": "tp_03",
+      "topic": "Foundations, Plinth, DPC & Damp-Proofing Basics",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-31T13:35:08.248Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Foundations, Plinth, DPC & Damp-Proofing Basics | EXAM: TPBO/AE\n\nKEY POINTS:\n1. DPC (stops moisture rise) is laid at plinth level.\n2. Minimum thickness of concrete DPC is 2.5 cm.\n3. Bitumen felt is commonly used as a flexible DPC.\n4. Plinth height is normally 450 mm above ground.\n5. IS 3067 gives provisions for damp-proofing.\n\nMEMORY TRICK: DPC at plinth stops dampness; bitumen blocks rising moisture\n\nMCQs:\nQ1"
     }
   ]
 }
