@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-31T03:35:51.641Z",
+  "lastUpdated": "2026-12-31T04:35:30.853Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3781,6 +3781,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Cement, Bricks, Timber & Concrete Tech (IS 456 Basics) | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 456:2000 is used for plain and reinforced concrete.\n2. OPC 53 grade achieves 53 MPa strength in 28 days.\n3. Standard brick size in India is 19x9x9 cm.\n4. DPC (stops moisture rise) is vital in brick walls.\n5. Timber moisture content for building should be 12%.\n\nMEMORY TRICK: IS 456 is concrete Bible; Brick is 19x9x9; M20 i"
+    },
+    {
+      "id": "hm_02",
+      "topic": "1948 Police Action (Operation Polo) & End of Nizam Rule",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-31T04:35:30.853Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: 1948 Police Action (Operation Polo) & End of Niz (fallback) | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Plinth = floor level\n2. Solids settle down\n3. Rise/run ratio\n4. Chain for small area\n5. Rights Part III\n\nMEMORY TRICK: Fallback hour: revise these 5 facts well.\n\nMCQs:\nQ1. Plinth level is?\nA) Ground floor level | B) Roof level | C) Foundation base | D) Road level\nAns: A — Plinth = floor level\nQ2. Septic tank works by?\n"
     }
   ]
 }
