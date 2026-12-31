@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-30T23:35:47.416Z",
+  "lastUpdated": "2026-12-31T00:34:44.835Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3707,6 +3707,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Asaf Jahis (Nizams) & Salar Jung Reforms | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Nizam-ul-Mulk founded Asaf Jahi dynasty in 1724.\n2. Salar Jung I was Prime Minister from 1853 to 1883.\n3. Salar Jung divided Hyderabad state into districts.\n4. He introduced postal system and reformed currency.\n5. Salar Jung established Anglo-Vernacular schools.\n\nMEMORY TRICK: Salar Jung fixed districts, postal system, and schools in 18\n"
+    },
+    {
+      "id": "tp_01",
+      "topic": "Engineering Drawing, Scales, Lines & IS Symbols",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-31T00:34:44.835Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Engineering Drawing, Scales, Lines & IS Symbols | EXAM: TPBO/AE\n\nKEY POINTS:\n1. SP 46:2003 is the Bureau of Indian Standards drawing code.\n2. Continuous thick line is used for visible outlines and edg\n3. Dashed lines (thin) are used for hidden edges and boundari\n4. RF < 1 (Reducing scale) is used for large objects.\n5. Representative Fraction (RF) is drawing size over actual s\n\nMEMORY TRICK: THICK for visible, "
     }
   ]
 }
