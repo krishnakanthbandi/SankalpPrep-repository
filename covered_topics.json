@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-31T13:35:08.248Z",
+  "lastUpdated": "2026-12-31T14:34:38.560Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3963,6 +3963,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Foundations, Plinth, DPC & Damp-Proofing Basics | EXAM: TPBO/AE\n\nKEY POINTS:\n1. DPC (stops moisture rise) is laid at plinth level.\n2. Minimum thickness of concrete DPC is 2.5 cm.\n3. Bitumen felt is commonly used as a flexible DPC.\n4. Plinth height is normally 450 mm above ground.\n5. IS 3067 gives provisions for damp-proofing.\n\nMEMORY TRICK: DPC at plinth stops dampness; bitumen blocks rising moisture\n\nMCQs:\nQ1"
+    },
+    {
+      "id": "ae_03",
+      "topic": "Surveying & Levelling: Chain, Compass, Benchmarks & Contours",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-31T14:34:38.560Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Surveying & Levelling: Chain, Compass, Benchmarks & Contours | EXAM: AE/TPBO\n\nKEY POINTS:\n1. Metric chain length is 20m or 30m long.\n2. Tally marks are placed at every 5m length.\n3. Compass surveying uses Whole Circle Bearing.\n4. Benchmarks use GTS (Great Trigonometrical Survey).\n5. Contour lines of different elevations never cross.\n\nMEMORY TRICK: Metric chains are 20m/30m; Contours close together mean stee\n\nM"
     }
   ]
 }
