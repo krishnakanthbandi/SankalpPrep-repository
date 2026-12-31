@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-31T05:36:21.587Z",
+  "lastUpdated": "2026-12-31T06:36:08.517Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3817,6 +3817,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Indian Economy: RBI, Repo Rate, Inflation & Unio (fallback) | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. DPSP Part IV\n2. 42nd Amendment 1976\n3. Founded 1591\n4. Kakatiya Warangal\n5. Ramappa Mulugu\n\nMEMORY TRICK: Fallback hour: revise these 5 facts well.\n\nMCQs:\nQ1. DPSP are in?\nA) Part IV | B) Part III | C) Part II | D) Part VI\nAns: A — DPSP Part IV\nQ2. Preamble words socialist/secular added by?\nA) 44th | B) 52nd | C) 73rd "
+    },
+    {
+      "id": "ca_03",
+      "topic": "National Schemes, New Acts, Bills & Cabinet Decisions",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-31T06:36:08.517Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: National Schemes, New Acts, Bills & Cabinet Decisions | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. PM Surya Ghar scheme allots rooftop solar for 1 Cr homes.\n2. Telangana launched Indiramma Indlu for poor housing in 202\n3. Digital Personal Data Protection Act fully enforced in 202\n4. Union Cabinet approved One Nation One Election bill in 202\n5. PM E-Drive scheme launched for electric vehicle promotion.\n\nMEMORY TRIC"
     }
   ]
 }
