@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-31T14:34:38.560Z",
+  "lastUpdated": "2026-12-31T15:34:58.873Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3980,6 +3980,25 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Surveying & Levelling: Chain, Compass, Benchmarks & Contours | EXAM: AE/TPBO\n\nKEY POINTS:\n1. Metric chain length is 20m or 30m long.\n2. Tally marks are placed at every 5m length.\n3. Compass surveying uses Whole Circle Bearing.\n4. Benchmarks use GTS (Great Trigonometrical Survey).\n5. Contour lines of different elevations never cross.\n\nMEMORY TRICK: Metric chains are 20m/30m; Contours close together mean stee\n\nM"
+    },
+    {
+      "id": "po_02",
+      "topic": "Parliament, State Legislature & 73rd/74th Local Bodies",
+      "subject": "Indian Polity",
+      "exam": "G2/G3/G4/TPBO",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-31T15:34:58.873Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Parliament, State Legislature & 73rd/74th Local Bodies | EXAM: G2/G3/G4/TPBO\n\nKEY POINTS:\n1. Parliament has Lok Sabha, Rajya Sabha & President (Art 79)\n2. State Legislature has Vidhan Sabha & Vidhan Parishad.\n3. 73rd Amendment Act 1992 added Panchayats (Part IX).\n4. 74th Amendment Act 1992 added Municipalities (Part IX-A).\n5. Telangana Legislative Council has 40 members.\n\nMEMORY TRICK: 73 is Village (Part 9), "
     }
   ]
 }
