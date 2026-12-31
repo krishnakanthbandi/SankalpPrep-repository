@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-31T04:35:30.853Z",
+  "lastUpdated": "2026-12-31T05:36:21.587Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3799,6 +3799,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1948 Police Action (Operation Polo) & End of Niz (fallback) | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Plinth = floor level\n2. Solids settle down\n3. Rise/run ratio\n4. Chain for small area\n5. Rights Part III\n\nMEMORY TRICK: Fallback hour: revise these 5 facts well.\n\nMCQs:\nQ1. Plinth level is?\nA) Ground floor level | B) Roof level | C) Foundation base | D) Road level\nAns: A — Plinth = floor level\nQ2. Septic tank works by?\n"
+    },
+    {
+      "id": "ec_01",
+      "topic": "Indian Economy: RBI, Repo Rate, Inflation & Union Budget",
+      "subject": "Economy",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-31T05:36:21.587Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Economy: RBI, Repo Rate, Inflation & Unio (fallback) | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. DPSP Part IV\n2. 42nd Amendment 1976\n3. Founded 1591\n4. Kakatiya Warangal\n5. Ramappa Mulugu\n\nMEMORY TRICK: Fallback hour: revise these 5 facts well.\n\nMCQs:\nQ1. DPSP are in?\nA) Part IV | B) Part III | C) Part II | D) Part VI\nAns: A — DPSP Part IV\nQ2. Preamble words socialist/secular added by?\nA) 44th | B) 52nd | C) 73rd "
     }
   ]
 }
