@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2026-12-30T08:45:18.940Z",
+  "lastCheckedAt": "2026-12-31T08:41:39.478Z",
   "lastStatus": "No new notification today",
   "lastFailedSites": [
     {
@@ -21,6 +21,10 @@
     {
       "site": "upsc.gov.in",
       "error": "HTTP 403"
+    },
+    {
+      "site": "ibps.in",
+      "error": "fetch failed (ERR_SSL_UNEXPECTED_MESSAGE)"
     },
     {
       "site": "rrbcdg.gov.in",
