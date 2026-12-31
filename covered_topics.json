@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-31T09:34:58.509Z",
+  "lastUpdated": "2026-12-31T10:35:39.941Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3888,6 +3888,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Strength of Materials: Stress, Strain, SFD & BMD Basics | EXAM: AE\n\nKEY POINTS:\n1. Stress is internal resistance per unit area (N/mm²).\n2. Strain is change in length over original length.\n3. Hooke's law: Stress is proportional to strain.\n4. Young's modulus is normal stress over normal strain.\n5. SFD shows shear force changes along the beam span.\n\nMEMORY TRICK: Hooke loves stress by strain; SFD jumps, BMD bends"
+    },
+    {
+      "id": "ge_01",
+      "topic": "Telangana Geography: Districts, Rivers, Soils & Forests",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-31T10:35:39.941Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana Geography: Districts, Rivers, Soils & Forests | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Telangana has 33 districts and Mulugu is the largest.\n2. Hyderabad is the smallest district by area in TS.\n3. Godavari is the longest river flowing in Telangana.\n4. Krishna river basin covers southern Telangana districts.\n5. Red soils (Chalka) cover most parts of Telangana.\n\nMEMORY TRICK: Godavari is long, Red soil"
     }
   ]
 }
