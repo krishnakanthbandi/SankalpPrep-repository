@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-31T01:35:11.880Z",
+  "lastUpdated": "2026-12-31T02:35:10.138Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3744,6 +3744,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Indian Constitution: Preamble, Fundamental Rights & DPSP | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Preamble amended once by 42nd Amendment Act, 1976.\n2. Fundamental Rights borrowed from USA Constitution, Part II\n3. Right to Property removed by 44th Amendment Act, 1978.\n4. DPSP borrowed from Ireland, Part IV, Articles 36-51.\n5. Article 32 is the heart and soul of the Constitution.\n\nMEMORY TRICK: FRs from USA (Pa"
+    },
+    {
+      "id": "ca_02",
+      "topic": "Telangana State Budget, Economy & Major Policy Updates",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2026-12-31T02:35:10.138Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana State Budget, Economy & Major Policy Updates | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. TS 2026-27 total budget outlay is approx 2.9 Lakh Crores.\n2. Highest allocation given to Agriculture and Irrigation sec\n3. Rythu Bharosa scheme provides investment support to farmer\n4. Mahalakshmi scheme offers free travel for women in RTC bus\n5. Indiramma Indlu scheme provides financial aid for houses.\n\nMEMORY TRIC"
     }
   ]
 }
