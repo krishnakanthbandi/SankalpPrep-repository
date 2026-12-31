@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-31T06:36:08.517Z",
+  "lastUpdated": "2026-12-31T07:35:37.165Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -3837,6 +3837,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: National Schemes, New Acts, Bills & Cabinet Decisions | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. PM Surya Ghar scheme allots rooftop solar for 1 Cr homes.\n2. Telangana launched Indiramma Indlu for poor housing in 202\n3. Digital Personal Data Protection Act fully enforced in 202\n4. Union Cabinet approved One Nation One Election bill in 202\n5. PM E-Drive scheme launched for electric vehicle promotion.\n\nMEMORY TRIC"
+    },
+    {
+      "id": "tp_02",
+      "topic": "Brick Bonds, Stone Masonry & Mortar Ratios",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2026-12-31T07:35:37.165Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Brick Bonds, Stone Masonry & Mortar Ratios | EXAM: TPBO/AE\n\nKEY POINTS:\n1. English bond uses alternate headers and stretchers.\n2. Flemish bond uses alternate header/stretcher in same cours\n3. Ashlar masonry uses finely dressed stone blocks.\n4. Rubble masonry uses rough or semi-dressed stones.\n5. Brick masonry standard mortar ratio is generally 1:6.\n\nMEMORY TRICK: English alt headers; Flemish mix same course!\n\n"
     }
   ]
 }
