@@ -1,9 +1,9 @@
 {
   "syllabusVersion": "tgpsc-5in1-v1",
-  "cycle": 7,
+  "cycle": 8,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-01T09:34:46.040Z",
+  "lastUpdated": "2027-01-01T10:34:48.892Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4218,6 +4218,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Secretarial Reasoning, Arithmetic, DI & Basic English | EXAM: G4/G2/G3\n\nKEY POINTS:\n1. BODMAS rule solves arithmetic operations sequentially.\n2. Average is sum of items divided by total items count.\n3. Bar graphs in DI represent data using rectangular bars.\n4. Synonyms are words having similar or identical meanings.\n5. Blood relations test family tree connection patterns.\n6. Coding-decoding replaces letters wi"
+    },
+    {
+      "id": "ca_01",
+      "topic": "Telangana Welfare Schemes, Guarantees & Key G.O.s",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2027-01-01T10:34:48.892Z",
+      "cycle": 8,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana Welfare Schemes, Guarantees & Key G.O.s | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Maha Lakshmi scheme gives free bus travel for women in TS.\n2. Rythu Bharosa offers investment support to farmers annuall\n3. Indiramma Indlu provides financial aid for house building.\n4. Cheyutha pension provides Rs 4000 monthly to eligible poor\n5. Rajiv Aarogyasri health scheme limit raised to Rs 10 Lakhs\n\nMEMORY TRICK: "
     }
   ]
 }
