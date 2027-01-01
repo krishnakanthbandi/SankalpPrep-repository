@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-01T07:35:56.037Z",
+  "lastUpdated": "2027-01-01T08:35:04.458Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4180,6 +4180,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Indian Geography: Monsoon, Rivers, Soils & Minerals | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Southwest Monsoon enters India via Kerala by June 1.\n2. Godavari is India's 2nd longest river after Ganga.\n3. Telangana region is largely covered by red soils.\n4. Singareni in Telangana is famous for coal mines.\n5. Krishna river flows through Maharashtra and AP.\n\nMEMORY TRICK: Godavari starts at Trimbak; Singareni give"
+    },
+    {
+      "id": "sc_01",
+      "topic": "General Science, Human Diseases, Environment & Disasters",
+      "subject": "Science & G4 Aptitude",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2027-01-01T08:35:04.458Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: General Science, Human Diseases, Environment & Disasters | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Rabies virus affects the central nervous system.\n2. Bhopal Gas Tragedy occurred on Dec 3, 1984.\n3. National Disaster Management Act passed in 2005.\n4. Vitamin C deficiency causes scurvy disease.\n5. Chipko Movement started in Uttarakhand in 1973.\n\nMEMORY TRICK: Haritha Haram trees save us from Bhopal gas and rabies"
     }
   ]
 }
