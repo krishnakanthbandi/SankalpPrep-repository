@@ -3,7 +3,7 @@
   "cycle": 8,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-01T12:34:45.157Z",
+  "lastUpdated": "2027-01-01T13:34:41.495Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4273,6 +4273,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Engineering Drawing, Scales, Lines & IS Symbols | EXAM: TPBO/AE\n\nKEY POINTS:\n1. IS 9609 governs technical drawing practices in India.\n2. Representative Fraction (RF) = Drawing size / Actual size.\n3. Plain scales show two units like meters and decimeters.\n4. Diagonal scales show three units using principle of diagon\n5. Continuous thick lines (Type A) used for visible outlines.\n\nMEMORY TRICK: Plain scale shows t"
+    },
+    {
+      "id": "po_01",
+      "topic": "Indian Constitution: Preamble, Fundamental Rights & DPSP",
+      "subject": "Indian Polity",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2027-01-01T13:34:41.495Z",
+      "cycle": 8,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Constitution: Preamble, Fundamental Rights & DPSP | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Preamble amended once by 42nd Amendment Act in 1976.\n2. Fundamental Rights borrowed from US Constitution, Part III\n3. Article 21 guarantees Right to Life and Personal Liberty.\n4. DPSP borrowed from Ireland, listed in Part IV of law.\n5. Article 40 deals with organization of village panchayats.\n\nMEMORY TRICK: US gav"
     }
   ]
 }
