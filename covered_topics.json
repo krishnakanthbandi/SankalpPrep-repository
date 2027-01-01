@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-01T03:34:55.843Z",
+  "lastUpdated": "2027-01-01T04:35:37.514Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4105,6 +4105,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Roofs, Trusses, Stairs, Doors & Municipal Building Rules | EXAM: TPBO\n\nKEY POINTS:\n1. King post truss spans up to 8 meters safely.\n2. Queen post truss spans between 8 to 12 meters.\n3. Minimum stair width for public buildings is 1.5m.\n4. Maximum riser height in residential stairs is 19cm.\n5. Minimum tread width in residential stairs is 27cm.\n\nMEMORY TRICK: King 8, Queen 12; Riser 19, Tread 27 for safe stairs!\n\n"
+    },
+    {
+      "id": "ca_06",
+      "topic": "Appointments, Reports, Indices & Rankings (Last 6 Months)",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2027-01-01T04:35:37.514Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Appointments, Reports, Indices & Rankings (Last 6 Months) | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. New Chief Secretary of Telangana appointed in late 2026.\n2. NITI Aayog released the SDG India Index report.\n3. Telangana ranked top in recent tech skill growth report.\n4. UPSC Chairman took charge under constitutional norms.\n5. RBI monetary policy committee updated member list.\n\nMEMORY TRICK: TS Chief, NITI rank,"
     }
   ]
 }
