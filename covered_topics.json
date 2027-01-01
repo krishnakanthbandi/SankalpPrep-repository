@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-01T02:35:04.100Z",
+  "lastUpdated": "2027-01-01T03:34:55.843Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4089,6 +4089,22 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Telangana Society, Festivals, Art & Social Issues | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Bathukamma is celebrated during Durgashtami for 9 days.\n2. Bonalu is a state festival held in Ashada masam.\n3. Cherial Scroll Painting is famous in Siddipet district.\n4. Nirmal toys are made of Poniki wood in Adilabad.\n5. Perini Thandavam is the traditional dance of Telangana.\n\nMEMORY TRICK: Bathukamma is 9 days, Bonalu in Ashad"
+    },
+    {
+      "id": "tp_04",
+      "topic": "Roofs, Trusses, Stairs, Doors & Municipal Building Rules",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO",
+      "examTags": [
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2027-01-01T03:34:55.843Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Roofs, Trusses, Stairs, Doors & Municipal Building Rules | EXAM: TPBO\n\nKEY POINTS:\n1. King post truss spans up to 8 meters safely.\n2. Queen post truss spans between 8 to 12 meters.\n3. Minimum stair width for public buildings is 1.5m.\n4. Maximum riser height in residential stairs is 19cm.\n5. Minimum tread width in residential stairs is 27cm.\n\nMEMORY TRICK: King 8, Queen 12; Riser 19, Tread 27 for safe stairs!\n\n"
     }
   ]
 }
