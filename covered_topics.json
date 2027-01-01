@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-01T06:36:07.439Z",
+  "lastUpdated": "2027-01-01T07:35:56.037Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4160,6 +4160,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Water Supply (IS 10500), Sewage, Highways & Estimation | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 10500 sets drinking water standards for India.\n2. Acceptable turbidity limit in water is 1 NTU.\n3. Camber (cross slope) drains rain water off roads.\n4. BOD test takes 5 days at 20°C temperature.\n5. Plinth area estimation includes external walls.\n\nMEMORY TRICK: IS 10500 checks water; 5 days BOD; Camber drains rain fast.\n\nM"
+    },
+    {
+      "id": "ge_03",
+      "topic": "Indian Geography: Monsoon, Rivers, Soils & Minerals",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2027-01-01T07:35:56.037Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Geography: Monsoon, Rivers, Soils & Minerals | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Southwest Monsoon enters India via Kerala by June 1.\n2. Godavari is India's 2nd longest river after Ganga.\n3. Telangana region is largely covered by red soils.\n4. Singareni in Telangana is famous for coal mines.\n5. Krishna river flows through Maharashtra and AP.\n\nMEMORY TRICK: Godavari starts at Trimbak; Singareni give"
     }
   ]
 }
