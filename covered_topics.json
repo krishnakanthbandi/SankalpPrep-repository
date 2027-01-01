@@ -3,7 +3,7 @@
   "cycle": 8,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-01T10:34:48.892Z",
+  "lastUpdated": "2027-01-01T12:14:48.507Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4238,6 +4238,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Telangana Welfare Schemes, Guarantees & Key G.O.s | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Maha Lakshmi scheme gives free bus travel for women in TS.\n2. Rythu Bharosa offers investment support to farmers annuall\n3. Indiramma Indlu provides financial aid for house building.\n4. Cheyutha pension provides Rs 4000 monthly to eligible poor\n5. Rajiv Aarogyasri health scheme limit raised to Rs 10 Lakhs\n\nMEMORY TRICK: "
+    },
+    {
+      "id": "hm_01",
+      "topic": "Asaf Jahis (Nizams) & Salar Jung Reforms",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2027-01-01T12:14:48.507Z",
+      "cycle": 8,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Asaf Jahis (Nizams) & Salar Jung Reforms (fallback) | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. M15 = 1:2:4\n2. IST of OPC = 30 min\n3. Cement bag = 50 kg\n4. IS 800 = steel\n5. Theodolite measures angles\n\nMEMORY TRICK: Fallback hour: revise these 5 facts well.\n\nMCQs:\nQ1. M15 concrete nominal mix ratio is?\nA) 1:3:6 | B) 1:2:4 | C) 1:1.5:3 | D) 1:1:2\nAns: B — M15 = 1:2:4\nQ2. Initial setting time of OPC is not less than?\nA) 30"
     }
   ]
 }
