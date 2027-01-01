@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-01T08:35:04.458Z",
+  "lastUpdated": "2027-01-01T09:34:46.040Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4200,6 +4200,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: General Science, Human Diseases, Environment & Disasters | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Rabies virus affects the central nervous system.\n2. Bhopal Gas Tragedy occurred on Dec 3, 1984.\n3. National Disaster Management Act passed in 2005.\n4. Vitamin C deficiency causes scurvy disease.\n5. Chipko Movement started in Uttarakhand in 1973.\n\nMEMORY TRICK: Haritha Haram trees save us from Bhopal gas and rabies"
+    },
+    {
+      "id": "g4_01",
+      "topic": "Secretarial Reasoning, Arithmetic, DI & Basic English",
+      "subject": "Science & G4 Aptitude",
+      "exam": "G4/G2/G3",
+      "examTags": [
+        "G4",
+        "G2",
+        "G3"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2027-01-01T09:34:46.040Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Secretarial Reasoning, Arithmetic, DI & Basic English | EXAM: G4/G2/G3\n\nKEY POINTS:\n1. BODMAS rule solves arithmetic operations sequentially.\n2. Average is sum of items divided by total items count.\n3. Bar graphs in DI represent data using rectangular bars.\n4. Synonyms are words having similar or identical meanings.\n5. Blood relations test family tree connection patterns.\n6. Coding-decoding replaces letters wi"
     }
   ]
 }
