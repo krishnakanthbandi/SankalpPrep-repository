@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-01T00:35:28.814Z",
+  "lastUpdated": "2027-01-01T01:35:01.546Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4053,6 +4053,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Fluid Mechanics, Hydraulics & Soil Mechanics Basics | EXAM: AE\n\nKEY POINTS:\n1. Water specific weight is 9.81 kN/m³ at 4°C.\n2. Dynamic viscosity unit is Pascal-second (Pa.s).\n3. Laminar pipe flow Reynolds number limit is 2000.\n4. Void ratio (ratio of voids to solids) can exceed 1.\n5. Porosity (voids volume to total volume) is under 1.\n\nMEMORY TRICK: Viscosity resists flow, voids hold water in soil pores.\n\nMCQs:"
+    },
+    {
+      "id": "ec_02",
+      "topic": "Telangana Economy, Irrigation Projects & Agriculture",
+      "subject": "Economy",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2027-01-01T01:35:01.546Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana Economy, Irrigation Projects & Agriculture | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Kaleshwaram is world's largest lift irrigation project.\n2. Mission Kakatiya restored 46,531 minor irrigation tanks.\n3. Rythu Bandhu scheme gives investment support per acre.\n4. Mission Bhagiratha provides safe drinking tap water.\n5. Palamuru-Rangareddy lift scheme irrigates southern TS.\n\nMEMORY TRICK: Kaleshwaram lifts water;"
     }
   ]
 }
