@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-01T05:35:34.042Z",
+  "lastUpdated": "2027-01-01T06:36:07.439Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4143,6 +4143,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1971–2014 Telangana Movement to Statehood Formation | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. 2001: KCR founded Telangana Rashtra Samithi (TRS).\n2. 2009: KCR launched a historic fast-unto-death.\n3. Dec 9, 2009: Centre announced statehood process.\n4. 2011: Million March held at Tank Bund in Hyderabad.\n5. Feb 2014: Parliament passed AP Reorganization Act.\n\nMEMORY TRICK: 2001 TRS, 2009 Fast, 2011 Million March, 2014 New S"
+    },
+    {
+      "id": "ae_05",
+      "topic": "Water Supply (IS 10500), Sewage, Highways & Estimation",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2027-01-01T06:36:07.439Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Water Supply (IS 10500), Sewage, Highways & Estimation | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 10500 sets drinking water standards for India.\n2. Acceptable turbidity limit in water is 1 NTU.\n3. Camber (cross slope) drains rain water off roads.\n4. BOD test takes 5 days at 20°C temperature.\n5. Plinth area estimation includes external walls.\n\nMEMORY TRICK: IS 10500 checks water; 5 days BOD; Camber drains rain fast.\n\nM"
     }
   ]
 }
