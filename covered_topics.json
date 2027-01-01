@@ -3,7 +3,7 @@
   "cycle": 7,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2026-12-31T23:35:04.230Z",
+  "lastUpdated": "2027-01-01T00:35:28.814Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4037,6 +4037,22 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Satavahanas, Kakatiyas & Qutb Shahis of Telangana | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Satavahana capital shifted to Kotilingala in Karimnagar.\n2. Gautamiputra Satakarni revived the Satavahana power.\n3. Kakatiya Rudramadevi ruled from Orugallu (Warangal).\n4. Ganapathi Deva built Ramappa Temple in Mulugu district.\n5. Qutb Shahi dynasty founded by Sultan Quli in 1512 AD.\n\nMEMORY TRICK: SKQ: Kotilingala (Satavahana),"
+    },
+    {
+      "id": "ae_04",
+      "topic": "Fluid Mechanics, Hydraulics & Soil Mechanics Basics",
+      "subject": "AE/AEE Civil",
+      "exam": "AE",
+      "examTags": [
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2027-01-01T00:35:28.814Z",
+      "cycle": 7,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Fluid Mechanics, Hydraulics & Soil Mechanics Basics | EXAM: AE\n\nKEY POINTS:\n1. Water specific weight is 9.81 kN/m³ at 4°C.\n2. Dynamic viscosity unit is Pascal-second (Pa.s).\n3. Laminar pipe flow Reynolds number limit is 2000.\n4. Void ratio (ratio of voids to solids) can exceed 1.\n5. Porosity (voids volume to total volume) is under 1.\n\nMEMORY TRICK: Viscosity resists flow, voids hold water in soil pores.\n\nMCQs:"
     }
   ]
 }
