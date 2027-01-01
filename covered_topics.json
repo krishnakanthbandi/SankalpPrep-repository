@@ -3,7 +3,7 @@
   "cycle": 8,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-01T14:34:53.016Z",
+  "lastUpdated": "2027-01-01T15:35:33.794Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4313,6 +4313,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Telangana State Budget, Economy & Major Policy U (fallback) | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. State bird: Indian Roller\n2. Kaleshwaram on Godavari\n3. Art 21 = life/liberty\n4. GST from 1 July 2017\n5. Force in newtons\n\nMEMORY TRICK: Fallback hour: revise these 5 facts well.\n\nMCQs:\nQ1. Telangana state bird is?\nA) Peacock | B) Indian Roller | C) Parrot | D) Koel\nAns: B — State bird: Indian Roller\nQ2. Kalesh"
+    },
+    {
+      "id": "ae_01",
+      "topic": "Cement, Bricks, Timber & Concrete Tech (IS 456 Basics)",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2027-01-01T15:35:33.794Z",
+      "cycle": 8,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Cement, Bricks, Timber & Concrete Tech (IS 456 Basics) | EXAM: AE/TPBO\n\nKEY POINTS:\n1. IS 456:2000 is the code for plain and reinforced concrete.\n2. OPC 53 grade means 53 MPa strength at 28 days.\n3. Standard brick size is 19cm x 9cm x 9cm in India.\n4. Bulking of sand increases volume due to surface moisture.\n5. Minimum cement in R.C.C. as per IS 456 is 300 kg/m³.\n\nMEMORY TRICK: IS 456 needs 300kg cement; Brick"
     }
   ]
 }
