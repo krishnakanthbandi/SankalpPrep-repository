@@ -376,7 +376,7 @@ async function generateStudyCapsule({ apiKey, item, dateKey, cycle }) {
             model,
             input: prompt,
             generation_config: {
-              temperature: 0.2,
+              temperature: 0.7,
               thinking_level: 'medium',
             },
           }),
@@ -476,6 +476,16 @@ const FALLBACK_MCQS = [
   ['Hyderabad founded by?', ['Quli Qutb Shah','Asaf Jah I','Salar Jung','Akbar'], 0, 'Founded 1591'],
   ['Kakatiya capital was?', ['Warangal','Hyderabad','Karimnagar','Nizamabad'], 0, 'Kakatiya Warangal'],
   ['Ramappa temple is in?', ['Mulugu district','Hyderabad','Adilabad','Khammam'], 0, 'Ramappa Mulugu'],
+  ['M15 concrete nominal mix ratio is?', ['1:3:6','1:2:4','1:1.5:3','1:1:2'], 1, 'M15 = 1:2:4'],
+  ['Initial setting time of OPC is not less than?', ['10 min','30 min','60 min','90 min'], 1, 'IST of OPC = 30 min'],
+  ['One bag of cement weighs?', ['40 kg','45 kg','50 kg','55 kg'], 2, 'Cement bag = 50 kg'],
+  ['IS 800 is the code for?', ['Concrete','Steel structures','Soil','Masonry'], 1, 'IS 800 = steel'],
+  ['Theodolite measures?', ['Distance only','Angles','Elevation only','Area'], 1, 'Theodolite measures angles'],
+  ['Telangana state bird is?', ['Peacock','Indian Roller','Parrot','Koel'], 1, 'State bird: Indian Roller'],
+  ['Kaleshwaram project is on which river?', ['Krishna','Godavari','Manjira','Tungabhadra'], 1, 'Kaleshwaram on Godavari'],
+  ['Article 21 protects?', ['Life and personal liberty','Property','Trade','Vote'], 0, 'Art 21 = life/liberty'],
+  ['GST was launched in India on?', ['1 Apr 2017','1 Jul 2017','15 Aug 2017','1 Jan 2018'], 1, 'GST from 1 July 2017'],
+  ['SI unit of force is?', ['Joule','Newton','Watt','Pascal'], 1, 'Force in newtons'],
 ].map(([question, options, correctIndex, explanation]) => ({ question, options, correctIndex, explanation }));
 
 function buildFallbackCapsule({ topic, askedHashes }) {
