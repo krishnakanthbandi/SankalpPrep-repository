@@ -3,7 +3,7 @@
   "cycle": 8,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-02T09:34:50.666Z",
+  "lastUpdated": "2027-01-02T10:34:34.657Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4512,6 +4512,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Foundations, Plinth, DPC & Damp-Proofing Basics | EXAM: TPBO/AE\n\nKEY POINTS:\n1. DPC (stops wall dampness) is laid at plinth level.\n2. Minimum DPC thickness using rich concrete is 25mm.\n3. Bitumen is commonly used as a flexible DPC material.\n4. Shallow foundations transfer loads near the surface.\n5. Pile foundations are deep foundations for weak soils.\n\nMEMORY TRICK: DPC at plinth stops damp, bitumen seals the "
+    },
+    {
+      "id": "ae_03",
+      "topic": "Surveying & Levelling: Chain, Compass, Benchmarks & Contours",
+      "subject": "AE/AEE Civil",
+      "exam": "AE/TPBO",
+      "examTags": [
+        "AE",
+        "TPBO"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2027-01-02T10:34:34.657Z",
+      "cycle": 8,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Surveying & Levelling: Chain, Compass, Benchmarks & Contours | EXAM: AE/TPBO\n\nKEY POINTS:\n1. Metric chains are available in 20m and 30m lengths.\n2. Compass surveying measures magnetic bearings of lines.\n3. Benchmarks (known elevations) provide level references.\n4. Contour lines connect points of equal ground elevation.\n5. A 20m metric chain consists of 100 links total.\n\nMEMORY TRICK: Chain measures length, Com"
     }
   ]
 }
