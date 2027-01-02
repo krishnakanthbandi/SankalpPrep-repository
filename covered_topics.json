@@ -3,7 +3,7 @@
   "cycle": 8,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-01T23:35:24.865Z",
+  "lastUpdated": "2027-01-02T00:35:31.957Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4348,6 +4348,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1948 Police Action (Operation Polo) & End of Nizam Rule | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Operation Polo started on September 13, 1948.\n2. Major General J.N. Chaudhuri led the army action.\n3. Nizam Mir Osman Ali Khan surrendered on Sept 17, 1948.\n4. M.K. Vellodi became the first Chief Minister in 1950.\n5. Hyderabad state merged with the Indian Union.\n\nMEMORY TRICK: Polo 48: Chaudhuri led, Nizam surrendered on S"
+    },
+    {
+      "id": "ec_01",
+      "topic": "Indian Economy: RBI, Repo Rate, Inflation & Union Budget",
+      "subject": "Economy",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2027-01-02T00:35:31.957Z",
+      "cycle": 8,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Indian Economy: RBI, Repo Rate, Inflation & Budget | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. RBI set up on 1 April 1935 under RBI Act 1934.\n2. RBI headquarters shifted to Mumbai in 1937.\n3. Repo rate is the rate RBI lends to banks.\n4. Inflation is measured by CPI.\n5. Union Budget is under Article 112.\n\nMEMORY TRICK: RBI 1935 lends at Repo; Budget is Article 112!\n\nMCQs:\nQ1. When was the RBI established?\nA) 1 April 1935 "
     }
   ]
 }
