@@ -3,7 +3,7 @@
   "cycle": 8,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-02T02:34:51.542Z",
+  "lastUpdated": "2027-01-02T03:35:09.965Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4403,6 +4403,24 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Brick Bonds, Stone Masonry & Mortar Ratios | EXAM: TPBO/AE\n\nKEY POINTS:\n1. English bond uses alternate header and stretcher courses.\n2. Flemish bond mixes header and stretcher in one course.\n3. Queen closer is half brick cut lengthwise for corners.\n4. Ashlar stone masonry has fine joints under 3mm thick.\n5. Standard actual brick size is 19x9x9 cm.\n\nMEMORY TRICK: English alternates rows; Flemish mixes in one ro"
+    },
+    {
+      "id": "hm_03",
+      "topic": "1956 Merger, SRC Report & Gentlemen's Agreement",
+      "subject": "History & Telangana Movement",
+      "exam": "G2/G3/G4",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2027-01-02T03:35:09.965Z",
+      "cycle": 8,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: 1956 Merger, SRC Report & Gentlemen's Agreement | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. SRC (States Reorganization Commission) formed in 1953.\n2. SRC rejected the merger of Telangana and Andhra in 1955.\n3. Gentlemen's Agreement signed on Feb 20, 1956.\n4. Leaders signed it at Hyderabad House in New Delhi.\n5. Andhra Pradesh state was formed on Nov 1, 1956.\n\nMEMORY TRICK: SRC said no, leaders said yes, Nov 1 1956 brough"
     }
   ]
 }
