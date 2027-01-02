@@ -3,7 +3,7 @@
   "cycle": 8,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-02T04:34:54.330Z",
+  "lastUpdated": "2027-01-02T06:56:01.857Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4437,6 +4437,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Strength of Materials: Stress, Strain, SFD & BMD Basics | EXAM: AE\n\nKEY POINTS:\n1. Stress is internal resisting force per unit area.\n2. Strain is change in length to original length.\n3. Hooke's law: Stress is proportional to strain.\n4. Young's Modulus E is ratio of stress to strain.\n5. SFD (Shear Force Diagram) shows internal shear.\n\nMEMORY TRICK: Hooke loves Stress over Strain; SFD cuts, BMD bends!\n\nMCQs:\nQ1."
+    },
+    {
+      "id": "ge_01",
+      "topic": "Telangana Geography: Districts, Rivers, Soils & Forests",
+      "subject": "Geography & Society",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2027-01-02T06:56:01.857Z",
+      "cycle": 8,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Telangana Geography: Districts, Rivers, Soils & Forests | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. Telangana has 33 districts and 6 multi-zones.\n2. Godavari and Krishna are the two major rivers.\n3. Red soils (Chalka/Dubba) cover most of the state.\n4. Mulugu district has the maximum forest cover.\n5. Nagarjuna Sagar dam is built on Krishna river.\n\nMEMORY TRICK: 33 districts, Godavari-Krishna rivers, Red soils, Mul"
     }
   ]
 }
