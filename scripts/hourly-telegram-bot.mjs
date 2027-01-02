@@ -316,7 +316,7 @@ function selectNextSyllabusTopic(state) {
   return { topic: state.syllabus[0], nextCycle: state.cycle + 1, wrapped: true };
 }
 
-async function generateStudyCapsule({ apiKey, item, dateKey, cycle }) {
+async function generateStudyCapsule({ apiKey, item, dateKey, cycle, avoidQuestions = [] }) {
   const sixMonthsAgo = getSixMonthsAgoKey(dateKey);
   const isCurrentAffairs = item.subject === 'Current Affairs';
   const isHistory = item.subject === 'History & Telangana Movement';
@@ -358,6 +358,7 @@ async function generateStudyCapsule({ apiKey, item, dateKey, cycle }) {
     '  ]',
     '}',
     'Counts: 5-7 keyPoints, 1 memoryHook, EXACTLY 5 mcqs with verified correctIndex (0=A, 1=B, 2=C, 3=D). Make sure all 5 questions are distinct.',
+    ...(avoidQuestions.length ? ['ALREADY ASKED - do NOT repeat or reword any of these; pick different facts/angles:', ...avoidQuestions.slice(-120).map((q) => `- ${q}`)] : []),
   ].join('\n');
 
   const models = ['gemini-3.5-flash-lite', 'gemini-2.5-flash', 'gemini-2.0-flash'];
@@ -486,6 +487,67 @@ const FALLBACK_MCQS = [
   ['Article 21 protects?', ['Life and personal liberty','Property','Trade','Vote'], 0, 'Art 21 = life/liberty'],
   ['GST was launched in India on?', ['1 Apr 2017','1 Jul 2017','15 Aug 2017','1 Jan 2018'], 1, 'GST from 1 July 2017'],
   ['SI unit of force is?', ['Joule','Newton','Watt','Pascal'], 1, 'Force in newtons'],
+  // Bank expanded 2 Jan 2027 after exhaustion (run #290): 60 more verified facts.
+  ['M10 concrete nominal mix ratio is?', ['1:3:6','1:2:4','1:1.5:3','1:4:8'], 0, 'M10 = 1:3:6'],
+  ['M25 concrete nominal mix ratio is?', ['1:1:2','1:1.5:3','1:2:4','1:3:6'], 0, 'M25 = 1:1:2'],
+  ['Final setting time of OPC is not more than?', ['300 min','600 min','30 min','120 min'], 1, 'FST of OPC max 600 min'],
+  ['IS 383 deals with?', ['Aggregates','Cement','Steel','Bricks'], 0, 'IS 383 = aggregates'],
+  ['IS 1077 deals with?', ['Clay bricks','Concrete','Soil','Timber'], 0, 'IS 1077 = clay bricks'],
+  ['Fineness of cement is tested by?', ['Vicat','Sieve/Blain','Slump cone','Le Chatelier'], 1, 'Fineness by sieve'],
+  ['Soundness of cement is tested by?', ['Vicat','Le Chatelier','Slump','Cube test'], 1, 'Soundness: Le Chatelier'],
+  ['Compressive strength test uses cube of size?', ['100 mm','150 mm','200 mm','70.7 mm'], 1, 'Cube 150 mm side'],
+  ['Water-cement ratio mainly controls?', ['Strength','Colour','Weight','Setting colour'], 0, 'Lower w/c, more strength'],
+  ['Honeycombing in concrete is due to?', ['Poor compaction','More curing','Extra cement','Low slump only'], 0, 'Poor compaction voids'],
+  ['Minimum cover for RCC slab (mild) is?', ['15 mm','20 mm','40 mm','75 mm'], 1, 'Slab cover 20 mm'],
+  ['Lap length in tension for Fe415 is about?', ['30d','40d','47d','60d'], 2, 'Ld tension ~47d Fe415'],
+  ['Stirrups in a beam mainly resist?', ['Shear','Bending','Torsion only','Axial load'], 0, 'Stirrups resist shear'],
+  ['One-way slab spans mainly in?', ['One direction','Two directions','Diagonal','Circular'], 0, 'Ly/Lx > 2 one-way'],
+  ['Two-way slab condition is Ly/Lx?', ['> 2','< 2','= 4','> 5'], 1, 'Ly/Lx < 2 two-way'],
+  ['Safe bearing capacity is measured in?', ['kN/m2','kN','m','kg'], 0, 'SBC in kN/m2'],
+  ['Black cotton soil is known for?', ['Swelling/shrinkage','High bearing','No cracks','Sand content'], 0, 'Expansive clay soil'],
+  ['Standard Proctor test finds?', ['Max dry density','Permeability','Shear strength','Liquid limit'], 0, 'OMC and MDD'],
+  ['Atterberg limits relate to?', ['Soil consistency','Concrete','Steel','Roads'], 0, 'LL, PL of soil'],
+  ['Unit weight of RCC is taken as?', ['24 kN/m3','25 kN/m3','20 kN/m3','18 kN/m3'], 1, 'RCC = 25 kN/m3'],
+  ['Unit weight of plain concrete is?', ['24 kN/m3','25 kN/m3','16 kN/m3','12 kN/m3'], 0, 'PCC = 24 kN/m3'],
+  ['Density of steel is?', ['7850 kg/m3','2500 kg/m3','1000 kg/m3','1440 kg/m3'], 0, 'Steel 7850 kg/m3'],
+  ['Density of cement is?', ['1440 kg/m3','7850 kg/m3','1000 kg/m3','2500 kg/m3'], 0, 'Cement 1440 kg/m3'],
+  ['1 hectare equals?', ['10000 m2','1000 m2','4047 m2','100 m2'], 0, '1 ha = 10000 m2'],
+  ['1 acre is about?', ['4047 m2','10000 m2','1000 m2','2500 m2'], 0, 'Acre ~4047 m2'],
+  ['Contour interval depends on?', ['Scale and terrain','Colour','North direction','Chain length'], 0, 'Scale/terrain decide CI'],
+  ['Rise and fall method is used in?', ['Levelling','Chaining','Compass','Plane table'], 0, 'Levelling calculations'],
+  ['Height of instrument method checks by?', ['Sum BS - Sum FS','Area','Bearing','Slope'], 0, 'Arithmetic check BS-FS'],
+  ['Magnetic bearing is measured from?', ['Magnetic north','True north','South','East'], 0, 'From magnetic north'],
+  ['Whole circle bearing ranges?', ['0-360 deg','0-90 deg','0-180 deg','90-270 deg'], 0, 'WCB 0 to 360'],
+  ['Fore bearing and back bearing differ by?', ['180 deg','90 deg','45 deg','360 deg'], 0, 'FB-BB = 180 deg'],
+  ['Local attraction affects?', ['Compass readings','Levelling','Chaining','Area'], 0, 'Disturbs needle'],
+  ['Plane table surveying is best for?', ['Small-scale maps','Underground','Long tunnels','Sea survey'], 0, 'Graphical small maps'],
+  ['Tacheometry is used for?', ['Distance/elevation','Angles only','Area only','Bearing'], 0, 'Stadia distance/height'],
+  ['Superelevation is provided on?', ['Curves','Straight roads','Bridges only','Footpaths'], 0, 'Banking on curves'],
+  ['IRC is related to?', ['Roads','Railways','Buildings','Dams'], 0, 'Indian Roads Congress'],
+  ['Bitumen is obtained from?', ['Petroleum','Coal only','Limestone','Clay'], 0, 'Petroleum product'],
+  ['WBM stands for?', ['Water Bound Macadam','Wet Bitumen Mix','Wide Base Material','Water Brick Masonry'], 0, 'Water Bound Macadam'],
+  ['Minimum width of a residential street (local) is about?', ['9 m','3 m','30 m','60 m'], 0, 'Local street ~9 m'],
+  ['FSI/FAR controls?', ['Built-up area','Height only','Parking','Road width'], 0, 'Floor area ratio'],
+  ['Setback in building rules means?', ['Open space from boundary','Extra floor','Parking bay','Stair width'], 0, 'Leave open margin'],
+  ['Telangana Municipalities Act year?', ['2019','2014','1956','2020'], 0, 'Municipalities Act 2019'],
+  ['GHMC stands for?', ['Greater Hyderabad Municipal Corp','Greater Hyderabad Metro Council','Govt Housing Municipal Corp','Greater Hyderabad Management Corp'], 0, 'Greater Hyderabad MC'],
+  ['DTCP in Telangana relates to?', ['Town and Country Planning','Transport','Tourism','Taxes'], 0, 'Director Town/Country Plan'],
+  ['First Governor of Telangana was?', ['E.S.L. Narasimhan','Tamilisai Soundararajan','K. Chandrashekar Rao','N. Chandrababu Naidu'], 0, 'Narasimhan first Governor'],
+  ['Telangana Legislative Assembly seats are?', ['119','175','294','60'], 0, '119 Assembly seats'],
+  ['Telangana Lok Sabha seats are?', ['17','25','42','7'], 0, '17 Lok Sabha seats'],
+  ['Rajya Sabha seats from Telangana are?', ['7','17','12','5'], 0, '7 Rajya Sabha seats'],
+  ['Bathukamma is a festival of?', ['Flowers','Harvest only','Fire','Rain'], 0, 'Floral festival'],
+  ['Bonalu is dedicated to goddess?', ['Mahakali','Lakshmi','Saraswati','Durga only'], 0, 'Bonalu for Mahakali'],
+  ['Sammakka Saralamma Jatara is held at?', ['Medaram','Warangal city','Hyderabad','Nizamabad'], 0, 'Medaram Jatara'],
+  ['Nagarjuna Sagar dam is on?', ['Krishna','Godavari','Manjira','Bhima'], 0, 'On Krishna river'],
+  ['Srisailam dam is on which river?', ['Krishna','Godavari','Tungabhadra','Penna'], 0, 'Srisailam on Krishna'],
+  ['Singareni Collieries mines?', ['Coal','Iron','Gold','Limestone'], 0, 'Coal mining company'],
+  ['Article 356 relates to?', ['President Rule','Emergency war','Finance','Election'], 0, 'State emergency'],
+  ['Article 368 deals with?', ['Constitution amendment','Citizenship','Courts','Finance'], 0, 'Amendment procedure'],
+  ['Finance Commission is appointed every?', ['5 years','3 years','10 years','6 years'], 0, 'Every 5 years'],
+  ['CAG is appointed by?', ['President','PM','Parliament','Chief Justice'], 0, 'Appointed by President'],
+  ['NITI Aayog was formed in?', ['2015','2014','2016','2019'], 0, 'Formed 1 Jan 2015'],
+  ['Right to Education Act came into force in?', ['2010','2005','2009','2015'], 0, 'RTE effective 2010'],
 ].map(([question, options, correctIndex, explanation]) => ({ question, options, correctIndex, explanation }));
 
 function buildFallbackCapsule({ topic, askedHashes }) {
@@ -625,6 +687,7 @@ async function runStudyCapsuleMode({ apiKey, botToken, chatId, dryRun, writeDry,
           item: topic,
           dateKey: ist.dateKey,
           cycle: nextCycle,
+          avoidQuestions: askedState.asked.map((a) => a.text).filter(Boolean),
         });
         const newHashes = candidate.mcqs.map((m) => questionHash(m.question));
         const allNew = newHashes.every((h) => !askedHashes.has(h));
