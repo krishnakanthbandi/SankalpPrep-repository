@@ -3,7 +3,7 @@
   "cycle": 8,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-02T09:04:23.927Z",
+  "lastUpdated": "2027-01-02T09:34:50.666Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4495,6 +4495,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: 1969 Telangana Agitation, Mulki Rules & Six-Point Formula | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. Mulki rules protect local jobs in Hyderabad state.\n2. 1969 agitation started for separate Telangana state.\n3. Ravindranath started a fast-unto-death in Khammam.\n4. Prime Minister Indira Gandhi announced 8-point plan.\n5. Six-Point Formula came in 1973 to solve disputes.\n\nMEMORY TRICK: Mulki means local jobs; 1969 agitatio"
+    },
+    {
+      "id": "tp_03",
+      "topic": "Foundations, Plinth, DPC & Damp-Proofing Basics",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2027-01-02T09:34:50.666Z",
+      "cycle": 8,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Foundations, Plinth, DPC & Damp-Proofing Basics | EXAM: TPBO/AE\n\nKEY POINTS:\n1. DPC (stops wall dampness) is laid at plinth level.\n2. Minimum DPC thickness using rich concrete is 25mm.\n3. Bitumen is commonly used as a flexible DPC material.\n4. Shallow foundations transfer loads near the surface.\n5. Pile foundations are deep foundations for weak soils.\n\nMEMORY TRICK: DPC at plinth stops damp, bitumen seals the "
     }
   ]
 }
