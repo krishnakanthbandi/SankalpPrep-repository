@@ -3,7 +3,7 @@
   "cycle": 8,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-02T00:35:31.957Z",
+  "lastUpdated": "2027-01-02T01:35:09.301Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4366,6 +4366,26 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: Indian Economy: RBI, Repo Rate, Inflation & Budget | EXAM: G2/G3/G4\n\nKEY POINTS:\n1. RBI set up on 1 April 1935 under RBI Act 1934.\n2. RBI headquarters shifted to Mumbai in 1937.\n3. Repo rate is the rate RBI lends to banks.\n4. Inflation is measured by CPI.\n5. Union Budget is under Article 112.\n\nMEMORY TRICK: RBI 1935 lends at Repo; Budget is Article 112!\n\nMCQs:\nQ1. When was the RBI established?\nA) 1 April 1935 "
+    },
+    {
+      "id": "ca_03",
+      "topic": "National Schemes, New Acts, Bills & Cabinet Decisions",
+      "subject": "Current Affairs",
+      "exam": "G2/G3/G4/TPBO/AE",
+      "examTags": [
+        "G2",
+        "G3",
+        "G4",
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": true,
+      "status": "Sent",
+      "sentAt": "2027-01-02T01:35:09.301Z",
+      "cycle": 8,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: National Schemes, New Acts, Bills & Cabinet Decisions | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. 1. PM Dhan-Dhanya scheme launched in Aug 2026 for farm aid\n2. 2. TS Indiramma Indlu housing updated in October 2026.\n3. 3. National Green Energy Bill passed in September 2026.\n4. 4. Union Cabinet approved Semi-Conductor Phase-2 in Nov 20\n5. 5. TS Rythu Bharosa revised guidelines issued in August 20\n\nMEMORY TRICK: PM-"
     }
   ]
 }
