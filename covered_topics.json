@@ -3,7 +3,7 @@
   "cycle": 8,
   "totalTopics": 30,
   "weakAreaWeightPct": 40,
-  "lastUpdated": "2027-01-02T01:35:09.301Z",
+  "lastUpdated": "2027-01-02T02:34:51.542Z",
   "syllabus": [
     {
       "id": "ca_01",
@@ -4386,6 +4386,23 @@
       "revisedAt": null,
       "masteredAt": null,
       "messagePreview": "TOPIC: National Schemes, New Acts, Bills & Cabinet Decisions | EXAM: G2/G3/G4/TPBO/AE\n\nKEY POINTS:\n1. 1. PM Dhan-Dhanya scheme launched in Aug 2026 for farm aid\n2. 2. TS Indiramma Indlu housing updated in October 2026.\n3. 3. National Green Energy Bill passed in September 2026.\n4. 4. Union Cabinet approved Semi-Conductor Phase-2 in Nov 20\n5. 5. TS Rythu Bharosa revised guidelines issued in August 20\n\nMEMORY TRICK: PM-"
+    },
+    {
+      "id": "tp_02",
+      "topic": "Brick Bonds, Stone Masonry & Mortar Ratios",
+      "subject": "TPBO Paper-II",
+      "exam": "TPBO/AE",
+      "examTags": [
+        "TPBO",
+        "AE"
+      ],
+      "isWeakArea": false,
+      "status": "Sent",
+      "sentAt": "2027-01-02T02:34:51.542Z",
+      "cycle": 8,
+      "revisedAt": null,
+      "masteredAt": null,
+      "messagePreview": "TOPIC: Brick Bonds, Stone Masonry & Mortar Ratios | EXAM: TPBO/AE\n\nKEY POINTS:\n1. English bond uses alternate header and stretcher courses.\n2. Flemish bond mixes header and stretcher in one course.\n3. Queen closer is half brick cut lengthwise for corners.\n4. Ashlar stone masonry has fine joints under 3mm thick.\n5. Standard actual brick size is 19x9x9 cm.\n\nMEMORY TRICK: English alternates rows; Flemish mixes in one ro"
     }
   ]
 }
